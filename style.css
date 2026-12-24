@@ -133,6 +133,16 @@ h2 { font-size: 1.2rem; margin: 2rem 0 .75rem; }
   scroll-snap-type: x proximity;
 }
 .shots a { flex: none; scroll-snap-align: start; }
+/* широкий скриншот (обрезанный виджет): на всю ширину карточки */
+.shot-wide { display: block; margin-top: .6rem; }
+.shot-wide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #000;
+}
 .shots img {
   display: block;
   height: 210px;

@@ -10,6 +10,9 @@ from PIL import Image
 SITE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(SITE, "assets", "thumbs")
 TARGET_H = 640
+# Широкие изображения (напр. обрезанный виджет SysLine 1080x138) масштабируем
+# не по высоте, а по ширине, иначе миниатюра выходит в тысячи пикселей.
+MAX_W = 1000
 
 SOURCES = {
     "minislauncher": "io.github.agaruppa.minislauncher",
@@ -30,7 +33,11 @@ for slug, pkg in SOURCES.items():
         src = os.path.join(d, f)
         im = Image.open(src).convert("RGB")
         w = max(1, round(im.width * TARGET_H / im.height))
-        im = im.resize((w, TARGET_H), Image.LANCZOS)
+        if w > MAX_W:
+            h = max(1, round(im.height * MAX_W / im.width))
+            im = im.resize((MAX_W, h), Image.LANCZOS)
+        else:
+            im = im.resize((w, TARGET_H), Image.LANCZOS)
         name = "%s-%s.jpg" % (slug, os.path.splitext(f)[0])
         im.save(os.path.join(OUT, name), "JPEG", quality=82, optimize=True, progressive=True)
         print("thumb", name, im.size, os.path.getsize(os.path.join(OUT, name)))
