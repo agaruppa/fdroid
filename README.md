@@ -1,7 +1,17 @@
+English | [Русский](README.ru.md)
+
 # agaruppa F-Droid repository
 
 Own, self-hosted **F-Droid repository for all apps by agaruppa**. Served by GitHub Pages from the
 `gh-pages` branch; the published files live in `repo/`.
+
+Landing page: <https://agaruppa.github.io/fdroid/>
+
+## Add this repository to F-Droid
+
+1. Open **F-Droid → Settings → Repositories → +**.
+2. Paste the repository address below and tap **Add**.
+3. Confirm the fingerprint shown by the client.
 
 ## Repository URL
 
@@ -9,7 +19,7 @@ Own, self-hosted **F-Droid repository for all apps by agaruppa**. Served by GitH
 https://agaruppa.github.io/fdroid/repo
 ```
 
-F-Droid → **Settings → Repositories → +** → paste the URL → confirm the fingerprint:
+Confirm the fingerprint shown by the client:
 
 ```
 Repo signing key (SHA-256):
@@ -21,9 +31,17 @@ shown when installing an app (for My News: `5175dc6b921a50712e70872c71f4fc6c085e
 
 ## Apps in this repository
 
-| Package | App | Latest |
-|---|---|---|
-| `com.agaruppa.mynews` | My News — magazine-style RSS reader (GPL-3.0) | 0.5.46 (54) |
+Versions are taken from [`repo/index-v1.json`](https://agaruppa.github.io/fdroid/repo/index-v1.json)
+(the live index served by the repository).
+
+| Package | App | Latest | Source |
+|---|---|---|---|
+| `io.github.agaruppa.minislauncher` | **Minis Launcher** — minimalist, fast Android launcher (GPL-3.0) | 1.0.22 (23) | [agaruppa/minis-launcher](https://github.com/agaruppa/minis-launcher) |
+| `com.agaruppa.mynews` | **My News** — magazine-style RSS reader (GPL-3.0) | 0.5.54 (62) | [agaruppa/mynews](https://github.com/agaruppa/mynews) |
+| `com.minis.sysline` | **SysLine** — live system-numbers home-screen widget (GPL-3.0) | 4.1 (5) | [agaruppa/sysline](https://github.com/agaruppa/sysline) |
+
+Each app's own page in this repository: <https://agaruppa.github.io/fdroid/repo/> — the client
+shows the same index, with the newest `versionCode` offered for installation.
 
 ## Layout
 
@@ -93,15 +111,15 @@ Notes:
    License: GPL-3.0-only
    AuthorName: agaruppa
    AuthorEmail: agaruppa@users.noreply.github.com
-   SourceCode: https://github.com/agaruppa/minislauncher
-   IssueTracker: https://github.com/agaruppa/minislauncher/issues
+   SourceCode: https://github.com/agaruppa/minis-launcher
+   IssueTracker: https://github.com/agaruppa/minis-launcher/issues
    AutoName: Minis Launcher
    Summary: <one line, <= 80 chars>
    Description: |-
      <paragraphs>
    RepoType: git
-   Repo: https://github.com/agaruppa/minislauncher.git
-   Binaries: https://github.com/agaruppa/minislauncher/releases/download/v%v/minislauncher-%v.apk
+   Repo: https://github.com/agaruppa/minis-launcher.git
+   Binaries: https://github.com/agaruppa/minis-launcher/releases/download/v%v/minis-launcher-%v.apk
    Builds:
      - versionName: 1.0.0
        versionCode: 1
@@ -118,7 +136,7 @@ Notes:
    cd /var/minis/shared/mynews/fdroid
    export PATH=/usr/lib/jvm/java-17-openjdk/bin:/opt/android-sdk/build-tools/36.0.0:$PATH
    export JAVA_HOME=/usr/lib/jvm/java-17-openjdk
-   cp /path/to/minislauncher-1.0.0.apk repo/
+   cp /path/to/minis-launcher-1.0.0.apk repo/
    fdroid update && sh publish.sh
    ```
 
