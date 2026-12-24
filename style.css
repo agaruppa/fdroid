@@ -101,6 +101,20 @@ body {
 
 .hint { font-size: .88rem; color: var(--muted); margin: .75rem 0 0; }
 
+/* объявление: приложений нет в официальном каталоге F-Droid */
+.notice {
+  margin: 0 0 1.25rem;
+  padding: .75rem .95rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  font-size: .84rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.notice p { margin: 0; }
+
 .btn {
   display: inline-block;
   padding: .6rem 1.05rem;
