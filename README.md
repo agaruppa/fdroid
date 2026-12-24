@@ -23,9 +23,9 @@ shown when installing an app (for My News: `5175dc6b921a50712e70872c71f4fc6c085e
 
 | Package | App | Latest |
 |---|---|---|
-| `com.agaruppa.mynews` | My News — magazine-style RSS reader (GPL-3.0) | 0.5.46 (54) |
-| `io.github.agaruppa.minislauncher` | Minis Launcher — fast, minimal home screen launcher (GPL-3.0) | 1.0.13 (14) |
-| `com.minis.sysline` | SysLine — home-screen widget with RAM/CPU/battery/uptime lines (GPL-3.0) | 4.0 (4) |
+| `com.agaruppa.mynews` | My News — magazine-style RSS reader (GPL-3.0) | 0.5.49 (57) |
+| `io.github.agaruppa.minislauncher` | Minis Launcher — fast, minimal home screen launcher (GPL-3.0) | 1.0.22 (23) |
+| `com.minis.sysline` | SysLine — home-screen widget with RAM/CPU/battery/uptime lines (GPL-3.0) | 4.1 (5) |
 
 ## Layout
 
