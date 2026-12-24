@@ -1,23 +1,137 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>agaruppa — F-Droid repository</title>
-<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:3rem auto;padding:0 1rem;line-height:1.5}
-code{background:#f2f2f2;padding:.1rem .3rem;border-radius:3px;word-break:break-all}
-table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.3rem .6rem;text-align:left}</style></head>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>agaruppa — личный F-Droid репозиторий</title>
+<meta name="description" content="Личный F-Droid репозиторий agaruppa: Minis Launcher, My News и SysLine. Как добавить репозиторий в F-Droid и скачать APK.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/icon-minislauncher.png">
+</head>
 <body>
-<h1>agaruppa — own F-Droid repository</h1>
-<p>Signed F-Droid repository for apps by agaruppa.</p>
-<p>Add this URL in F-Droid → Settings → Repositories:</p>
-<p><code>https://agaruppa.github.io/fdroid/repo</code></p>
-<p>Repo signing key (SHA-256):<br><code>5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF</code></p>
-<table><tr><th>Package</th><th>App</th><th>Version</th></tr>
-<tr><td><code>com.agaruppa.mynews</code></td><td>My News — magazine-style RSS reader</td><td>0.5.49 (57)</td></tr>
-<tr><td><code>io.github.agaruppa.minislauncher</code></td><td>Minis Launcher — minimal home screen</td><td>1.0.22 (23)</td></tr>
-<tr><td><code>com.minis.sysline</code></td><td>SysLine — home-screen widget with RAM/CPU/battery/uptime lines</td><td>4.1 (5)</td></tr></table>
-<ul>
-<li><a href="repo/index.html">Repository page (generated)</a></li>
-<li><a href="repo/index-v1.json">index-v1.json</a></li>
-<li><a href="repo/index-v1.jar">index-v1.jar</a></li>
-<li><a href="README.md">README — how to add a new version or a new app</a></li>
-</ul>
-</body></html>
+<header class="hero">
+  <h1>F-Droid репозиторий agaruppa</h1>
+  <p class="lead">Личный подписанный F-Droid репозиторий: три приложения — Minis Launcher, My News и SysLine.</p>
+  <p class="lead-en" lang="en">Personal signed F-Droid repository of agaruppa — three apps: Minis Launcher, My News and SysLine.</p>
+
+  <div class="addbox">
+    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF">Добавить в F-Droid</a>
+    <a class="qr" href="repo/index.png" title="QR-код репозитория"><img src="repo/index.png" width="150" height="150" alt="QR-код: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF"></a>
+  </div>
+  <p class="hint">Кнопка открывает F-Droid на телефоне. QR можно отсканировать в F-Droid: <b>Настройки → Репозитории → Сканировать QR</b>.</p>
+</header>
+
+<main>
+<section class="steps">
+  <h2>Как установить — три шага</h2>
+  <ol>
+    <li><b>Добавьте репозиторий.</b> Нажмите кнопку «Добавить в F-Droid» на телефоне с установленным F-Droid — или отсканируйте QR-код в F-Droid: <b>Настройки → Репозитории → Сканировать QR</b> (либо вручную: <b>Настройки → Репозитории → +</b> и вставьте адрес из раздела «Технические подробности» внизу).</li>
+    <li><b>Обновите список.</b> В F-Droid откройте вкладку «Обновления» и потяните вниз — репозиторий обновится, приложения появятся в списке.</li>
+    <li><b>Установите приложение.</b> Найдите нужное приложение в F-Droid и нажмите «Установить». Дальше обновления будут приходить как обычно, вместе с остальными репозиториями.</li>
+  </ol>
+  <p class="nofdroid">F-Droid нет? APK можно скачать напрямую с GitHub:
+    <a href="https://github.com/agaruppa/minis-launcher/releases/latest">Minis Launcher</a>,
+    <a href="https://github.com/agaruppa/mynews/releases/latest">My News</a>,
+    <a href="https://github.com/agaruppa/sysline/releases/latest">SysLine</a>.
+    <span class="muted">При установке APK вручную Android попросит разрешить установку из этого источника.</span>
+  </p>
+</section>
+
+<h2 class="apps-title">Приложения в репозитории</h2>
+
+<article class="app" id="minis-launcher">
+  <div class="app-head">
+    <img class="icon" src="assets/icon-minislauncher.png" width="72" height="72" alt="">
+    <div>
+      <h3>Minis Launcher</h3>
+      <p class="pkg"><code>io.github.agaruppa.minislauncher</code></p>
+      <p class="ver">Версия <span class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.22 (23)</span></p>
+    </div>
+  </div>
+  <p class="desc">Минималистичный лаунчер для Android: быстрый список приложений, поиск, вертикальная лента и настройки под одну руку. Форк OpenLauncher, GPL-3.0.</p>
+  <p class="links">
+    <a class="btn" href="https://github.com/agaruppa/minis-launcher/releases/latest">Скачать APK</a>
+    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-launcher">Исходники</a>
+  </p>
+  <div class="shots">
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/1.png"><img src="assets/thumbs/minislauncher-1.jpg" width="281" height="640" alt="Minis Launcher — список приложений"></a>
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/2.png"><img src="assets/thumbs/minislauncher-2.jpg" width="281" height="640" alt="Minis Launcher — экран приложений"></a>
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/3.png"><img src="assets/thumbs/minislauncher-3.jpg" width="281" height="640" alt="Minis Launcher — панель"></a>
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/4_app_shortcuts.png"><img src="assets/thumbs/minislauncher-4_app_shortcuts.jpg" width="288" height="640" alt="Minis Launcher — ярлыки приложений"></a>
+  </div>
+</article>
+
+<article class="app" id="mynews">
+  <div class="app-head">
+    <img class="icon" src="assets/icon-mynews.png" width="72" height="72" alt="">
+    <div>
+      <h3>My News</h3>
+      <p class="pkg"><code>com.agaruppa.mynews</code></p>
+      <p class="ver">Версия <span class="ver-num" data-pkg="com.agaruppa.mynews">0.5.49 (57)</span></p>
+    </div>
+  </div>
+  <p class="desc">RSS-ридер в журнальном стиле: крупные иллюстрированные карточки, режим чтения «как в журнале», синхронизация с Feedbin, FreshRSS и Miniflux или ленты прямо на устройстве. Форк Capy Reader, GPL-3.0.</p>
+  <p class="links">
+    <a class="btn" href="https://github.com/agaruppa/mynews/releases/latest">Скачать APK</a>
+    <a class="btn btn-ghost" href="https://github.com/agaruppa/mynews">Исходники</a>
+  </p>
+  <div class="shots">
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/list_light.png"><img src="assets/thumbs/mynews-list_light.jpg" width="288" height="640" alt="My News — список статей, светлая тема"></a>
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/article_light.png"><img src="assets/thumbs/mynews-article_light.jpg" width="288" height="640" alt="My News — статья, светлая тема"></a>
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/list_dark.png"><img src="assets/thumbs/mynews-list_dark.jpg" width="288" height="640" alt="My News — список статей, тёмная тема"></a>
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/article_dark.png"><img src="assets/thumbs/mynews-article_dark.jpg" width="288" height="640" alt="My News — статья, тёмная тема"></a>
+  </div>
+</article>
+
+<article class="app" id="sysline">
+  <div class="app-head">
+    <img class="icon" src="assets/icon-sysline.png" width="72" height="72" alt="">
+    <div>
+      <h3>SysLine</h3>
+      <p class="pkg"><code>com.minis.sysline</code></p>
+      <p class="ver">Версия <span class="ver-num" data-pkg="com.minis.sysline">4.1 (5)</span></p>
+    </div>
+  </div>
+  <p class="desc">Виджет на домашний экран: строки с занятой памятью, загрузкой CPU, батареей, трафиком и uptime. Без разрешений, без интернета и без рекламы. GPL-3.0.</p>
+  <p class="links">
+    <a class="btn" href="https://github.com/agaruppa/sysline/releases/latest">Скачать APK</a>
+    <a class="btn btn-ghost" href="https://github.com/agaruppa/sysline">Исходники</a>
+  </p>
+  <div class="shots">
+    <a href="repo/com.minis.sysline/en-US/phoneScreenshots/1.png"><img src="assets/thumbs/sysline-1.jpg" width="281" height="640" alt="SysLine — виджет на домашнем экране"></a>
+  </div>
+</article>
+
+<section class="tech">
+  <h2>Технические подробности</h2>
+  <p>Адрес репозитория (для добавления вручную в F-Droid: <b>Настройки → Репозитории → +</b>):<br>
+    <code class="url">https://agaruppa.github.io/fdroid/repo</code></p>
+  <p>Отпечаток ключа подписи репозитория (SHA-256) — сверьте его в F-Droid после добавления:<br>
+    <code class="fp">5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF</code></p>
+  <p>Файлы индекса и служебные ссылки:</p>
+  <ul>
+    <li><a href="repo/index.html">repo/index.html</a> — страница репозитория, сгенерированная fdroidserver</li>
+    <li><a href="repo/index-v1.json">repo/index-v1.json</a> · <a href="repo/index-v1.jar">repo/index-v1.jar</a> — индекс v1 (подписанный)</li>
+    <li><a href="repo/index-v2.json">repo/index-v2.json</a> — индекс v2</li>
+    <li><a href="repo/index.xml">repo/index.xml</a> — старый XML-индекс</li>
+    <li><a href="repo/index.png">repo/index.png</a> — QR-код репозитория</li>
+    <li><a href="README.md">README.md</a> — как выпускается новая версия и как добавить приложение</li>
+  </ul>
+  <table>
+    <thead><tr><th>Package</th><th>App</th><th>Version</th></tr></thead>
+    <tbody>
+      <tr><td><code>com.agaruppa.mynews</code></td><td>My News — magazine-style RSS reader</td><td class="ver-num" data-pkg="com.agaruppa.mynews">0.5.49 (57)</td></tr>
+      <tr><td><code>io.github.agaruppa.minislauncher</code></td><td>Minis Launcher — minimal home screen</td><td class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.22 (23)</td></tr>
+      <tr><td><code>com.minis.sysline</code></td><td>SysLine — home-screen widget with RAM/CPU/battery/uptime lines</td><td class="ver-num" data-pkg="com.minis.sysline">4.1 (5)</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">Все приложения распространяются под GNU GPL-3.0, исходный код — в перечисленных выше репозиториях GitHub. APK в этом репозитории подписаны ключом автора.</p>
+</section>
+</main>
+
+<footer>
+  <p>agaruppa · <a href="https://github.com/agaruppa/fdroid">исходники сайта и репозитория на GitHub</a></p>
+</footer>
+</body>
+</html>

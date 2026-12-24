@@ -1,0 +1,172 @@
+/* agaruppa F-Droid repo — верхняя страница. Только локальные файлы, без внешних шрифтов и CDN. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #1b1d21;
+  --muted: #5c636e;
+  --card: #f6f7f9;
+  --line: #dfe3e8;
+  --accent: #1f6feb;
+  --accent-fg: #ffffff;
+  --radius: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14161a;
+    --fg: #e8eaed;
+    --muted: #9aa2ae;
+    --card: #1d2026;
+    --line: #2c3138;
+    --accent: #4d8ef7;
+    --accent-fg: #0b1220;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.hero, main, footer {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.hero { padding-top: 1.75rem; }
+.hero h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .5rem; }
+.lead { margin: 0 0 .25rem; font-size: 1.02rem; }
+.lead-en { margin: 0 0 1.1rem; font-size: .92rem; color: var(--muted); }
+
+.addbox {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.qr {
+  display: block;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  line-height: 0;
+}
+.qr img { display: block; width: 150px; height: 150px; }
+
+.hint { font-size: .88rem; color: var(--muted); margin: .75rem 0 0; }
+
+.btn {
+  display: inline-block;
+  padding: .6rem 1.05rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .95rem;
+}
+.btn:hover { border-color: var(--accent); }
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+  font-size: 1.02rem;
+  padding: .75rem 1.3rem;
+}
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-ghost { background: transparent; }
+
+h2 { font-size: 1.2rem; margin: 2rem 0 .75rem; }
+.apps-title { margin-top: 2.25rem; }
+
+.steps ol { margin: 0; padding-left: 1.3rem; }
+.steps li { margin-bottom: .55rem; }
+
+.nofdroid {
+  margin: 1rem 0 0;
+  padding: .8rem .9rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: .95rem;
+}
+.muted { color: var(--muted); }
+
+.app {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.app-head { display: flex; gap: .9rem; align-items: center; }
+.app-head .icon {
+  width: 72px; height: 72px;
+  border-radius: 16px;
+  flex: none;
+  background: #fff;
+}
+.app h3 { margin: 0; font-size: 1.15rem; }
+.pkg { margin: .1rem 0 0; font-size: .8rem; color: var(--muted); }
+.pkg code { font-size: .8rem; word-break: break-all; }
+.ver { margin: .1rem 0 0; font-size: .88rem; color: var(--muted); }
+.desc { margin: .75rem 0 .75rem; }
+.links { display: flex; gap: .6rem; flex-wrap: wrap; margin: 0 0 .9rem; }
+
+.shots {
+  display: flex;
+  gap: .6rem;
+  overflow-x: auto;
+  padding-bottom: .35rem;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x proximity;
+}
+.shots a { flex: none; scroll-snap-align: start; }
+.shots img {
+  display: block;
+  height: 210px;
+  width: auto;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.tech { margin-top: 2rem; border-top: 1px solid var(--line); padding-top: .25rem; }
+.tech code {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: .1rem .3rem;
+  border-radius: 5px;
+  font-size: .85rem;
+}
+.tech .fp, .tech .url { word-break: break-all; }
+.tech ul { padding-left: 1.2rem; font-size: .95rem; }
+.tech a { color: var(--accent); }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+td, th { border: 1px solid var(--line); padding: .35rem .5rem; text-align: left; vertical-align: top; }
+td code { border: 0; background: transparent; padding: 0; }
+
+footer {
+  margin-top: 2rem;
+  padding-bottom: 2rem;
+  font-size: .85rem;
+  color: var(--muted);
+}
+footer a { color: var(--accent); }
+
+@media (min-width: 640px) {
+  .hero h1 { font-size: 2.1rem; }
+  .shots img { height: 260px; }
+  .app { padding: 1.25rem; }
+}
