@@ -43,9 +43,45 @@ body {
 }
 
 .hero { padding-top: 1.75rem; }
-.hero h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .5rem; }
-.lead { margin: 0 0 .25rem; font-size: 1.02rem; }
-.lead-en { margin: 0 0 1.1rem; font-size: .92rem; color: var(--muted); }
+.hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .5rem .75rem;
+  margin-bottom: .5rem;
+}
+.hero-top h1 { flex: 1 1 auto; min-width: 0; }
+.hero h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; }
+.lead { margin: 0 0 1.1rem; font-size: 1.02rem; }
+
+/* переключатель языка RU / EN */
+.lang {
+  display: inline-flex;
+  flex: none;
+  margin-top: .2rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--card);
+}
+.lang[hidden] { display: none; }
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  padding: .3rem .65rem;
+  cursor: pointer;
+  line-height: 1.3;
+}
+.lang-btn:hover { color: var(--fg); }
+.lang-btn[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
 
 .addbox {
   display: flex;
@@ -165,7 +201,9 @@ h2 { font-size: 1.2rem; margin: 2rem 0 .75rem; }
 .tech a { color: var(--accent); }
 table { border-collapse: collapse; width: 100%; font-size: .88rem; }
 td, th { border: 1px solid var(--line); padding: .35rem .5rem; text-align: left; vertical-align: top; }
-td code { border: 0; background: transparent; padding: 0; }
+td code { border: 0; background: transparent; padding: 0; word-break: break-all; }
+/* колонка с именем пакета шире, чтобы код ломался реже */
+table th:first-child, table td:first-child { width: 44%; }
 
 footer {
   margin-top: 2rem;

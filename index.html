@@ -1,44 +1,53 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en" data-lang="en"
+      data-title-en="agaruppa — personal F-Droid repository"
+      data-title-ru="agaruppa — личный F-Droid репозиторий"
+      data-desc-en="Personal F-Droid repository of agaruppa: Minis Launcher, My News and SysLine. How to add the repository to F-Droid and download the APK."
+      data-desc-ru="Личный F-Droid репозиторий agaruppa: Minis Launcher, My News и SysLine. Как добавить репозиторий в F-Droid и скачать APK.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>agaruppa — личный F-Droid репозиторий</title>
-<meta name="description" content="Личный F-Droid репозиторий agaruppa: Minis Launcher, My News и SysLine. Как добавить репозиторий в F-Droid и скачать APK.">
+<title>agaruppa — personal F-Droid repository</title>
+<meta name="description" content="Personal F-Droid repository of agaruppa: Minis Launcher, My News and SysLine. How to add the repository to F-Droid and download the APK.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="assets/icon-minislauncher.png">
 </head>
 <body>
 <header class="hero">
-  <h1>F-Droid репозиторий agaruppa</h1>
-  <p class="lead">Личный подписанный F-Droid репозиторий: три приложения — Minis Launcher, My News и SysLine.</p>
-  <p class="lead-en" lang="en">Personal signed F-Droid repository of agaruppa — three apps: Minis Launcher, My News and SysLine.</p>
+  <div class="hero-top">
+    <h1 data-en="agaruppa F-Droid repository" data-ru="F-Droid репозиторий agaruppa">agaruppa F-Droid repository</h1>
+    <nav class="lang" id="lang-switch" hidden aria-label="Language / Язык">
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+    </nav>
+  </div>
+  <p class="lead" data-en="Personal signed F-Droid repository: three apps — Minis Launcher, My News and SysLine." data-ru="Личный подписанный F-Droid репозиторий: три приложения — Minis Launcher, My News и SysLine.">Personal signed F-Droid repository: three apps — Minis Launcher, My News and SysLine.</p>
 
   <div class="addbox">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF">Добавить в F-Droid</a>
-    <a class="qr" href="repo/index.png" title="QR-код репозитория"><img src="repo/index.png" width="150" height="150" alt="QR-код: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF"></a>
+    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</a>
+    <a class="qr" href="repo/index.png" data-title-en="Repository QR code" data-title-ru="QR-код репозитория" title="Repository QR code"><img src="repo/index.png" width="150" height="150" data-alt-en="QR code: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" data-alt-ru="QR-код: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" alt="QR code: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF"></a>
   </div>
-  <p class="hint">Кнопка открывает F-Droid на телефоне. QR можно отсканировать в F-Droid: <b>Настройки → Репозитории → Сканировать QR</b>.</p>
+  <p class="hint" data-en="The button opens F-Droid on your phone. The QR code can be scanned in F-Droid: <b>Settings → Repositories → Scan QR</b>." data-ru="Кнопка открывает F-Droid на телефоне. QR можно отсканировать в F-Droid: <b>Настройки → Репозитории → Сканировать QR</b>.">The button opens F-Droid on your phone. The QR code can be scanned in F-Droid: <b>Settings → Repositories → Scan QR</b>.</p>
 </header>
 
 <main>
 <section class="steps">
-  <h2>Как установить — три шага</h2>
+  <h2 data-en="How to install — three steps" data-ru="Как установить — три шага">How to install — three steps</h2>
   <ol>
-    <li><b>Добавьте репозиторий.</b> Нажмите кнопку «Добавить в F-Droid» на телефоне с установленным F-Droid — или отсканируйте QR-код в F-Droid: <b>Настройки → Репозитории → Сканировать QR</b> (либо вручную: <b>Настройки → Репозитории → +</b> и вставьте адрес из раздела «Технические подробности» внизу).</li>
-    <li><b>Обновите список.</b> В F-Droid откройте вкладку «Обновления» и потяните вниз — репозиторий обновится, приложения появятся в списке.</li>
-    <li><b>Установите приложение.</b> Найдите нужное приложение в F-Droid и нажмите «Установить». Дальше обновления будут приходить как обычно, вместе с остальными репозиториями.</li>
+    <li data-en="<b>Add the repository.</b> Tap the “Add to F-Droid” button on the phone with F-Droid installed — or scan the QR code in F-Droid: <b>Settings → Repositories → Scan QR</b> (or manually: <b>Settings → Repositories → +</b> and paste the address from “Technical details” below)." data-ru="<b>Добавьте репозиторий.</b> Нажмите кнопку «Добавить в F-Droid» на телефоне с установленным F-Droid — или отсканируйте QR-код в F-Droid: <b>Настройки → Репозитории → Сканировать QR</b> (либо вручную: <b>Настройки → Репозитории → +</b> и вставьте адрес из раздела «Технические подробности» внизу)."><b>Add the repository.</b> Tap the “Add to F-Droid” button on the phone with F-Droid installed — or scan the QR code in F-Droid: <b>Settings → Repositories → Scan QR</b> (or manually: <b>Settings → Repositories → +</b> and paste the address from “Technical details” below).</li>
+    <li data-en="<b>Refresh the list.</b> In F-Droid open the “Updates” tab and pull down — the repository refreshes and the apps appear in the list." data-ru="<b>Обновите список.</b> В F-Droid откройте вкладку «Обновления» и потяните вниз — репозиторий обновится, приложения появятся в списке."><b>Refresh the list.</b> In F-Droid open the “Updates” tab and pull down — the repository refreshes and the apps appear in the list.</li>
+    <li data-en="<b>Install the app.</b> Find the app in F-Droid and tap “Install”. After that, updates arrive as usual, together with your other repositories." data-ru="<b>Установите приложение.</b> Найдите нужное приложение в F-Droid и нажмите «Установить». Дальше обновления будут приходить как обычно, вместе с остальными репозиториями."><b>Install the app.</b> Find the app in F-Droid and tap “Install”. After that, updates arrive as usual, together with your other repositories.</li>
   </ol>
-  <p class="nofdroid">F-Droid нет? APK можно скачать напрямую с GitHub:
+  <p class="nofdroid"><span data-en="No F-Droid? The APK can be downloaded directly from GitHub:" data-ru="F-Droid нет? APK можно скачать напрямую с GitHub:">No F-Droid? The APK can be downloaded directly from GitHub:</span>
     <a href="https://github.com/agaruppa/minis-launcher/releases/latest">Minis Launcher</a>,
     <a href="https://github.com/agaruppa/mynews/releases/latest">My News</a>,
     <a href="https://github.com/agaruppa/sysline/releases/latest">SysLine</a>.
-    <span class="muted">При установке APK вручную Android попросит разрешить установку из этого источника.</span>
+    <span class="muted" data-en="When installing an APK manually, Android will ask you to allow installation from that source." data-ru="При установке APK вручную Android попросит разрешить установку из этого источника.">When installing an APK manually, Android will ask you to allow installation from that source.</span>
   </p>
 </section>
 
-<h2 class="apps-title">Приложения в репозитории</h2>
+<h2 class="apps-title" data-en="Apps in this repository" data-ru="Приложения в репозитории">Apps in this repository</h2>
 
 <article class="app" id="minis-launcher">
   <div class="app-head">
@@ -46,19 +55,19 @@
     <div>
       <h3>Minis Launcher</h3>
       <p class="pkg"><code>io.github.agaruppa.minislauncher</code></p>
-      <p class="ver">Версия <span class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.22 (23)</span></p>
+      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.22 (23)</span></p>
     </div>
   </div>
-  <p class="desc">Минималистичный лаунчер для Android: быстрый список приложений, поиск, вертикальная лента и настройки под одну руку. Форк OpenLauncher, GPL-3.0.</p>
+  <p class="desc" data-en="A minimal Android launcher: fast app list, search, a vertical rail and one-handed settings. A fork of OpenLauncher, GPL-3.0." data-ru="Минималистичный лаунчер для Android: быстрый список приложений, поиск, вертикальная лента и настройки под одну руку. Форк OpenLauncher, GPL-3.0.">A minimal Android launcher: fast app list, search, a vertical rail and one-handed settings. A fork of OpenLauncher, GPL-3.0.</p>
   <p class="links">
-    <a class="btn" href="https://github.com/agaruppa/minis-launcher/releases/latest">Скачать APK</a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-launcher">Исходники</a>
+    <a class="btn" href="https://github.com/agaruppa/minis-launcher/releases/latest" data-en="Download APK" data-ru="Скачать APK">Download APK</a>
+    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-launcher" data-en="Source code" data-ru="Исходники">Source code</a>
   </p>
   <div class="shots">
-    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/1.png"><img src="assets/thumbs/minislauncher-1.jpg" width="281" height="640" alt="Minis Launcher — список приложений"></a>
-    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/2.png"><img src="assets/thumbs/minislauncher-2.jpg" width="281" height="640" alt="Minis Launcher — экран приложений"></a>
-    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/3.png"><img src="assets/thumbs/minislauncher-3.jpg" width="281" height="640" alt="Minis Launcher — панель"></a>
-    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/4_app_shortcuts.png"><img src="assets/thumbs/minislauncher-4_app_shortcuts.jpg" width="288" height="640" alt="Minis Launcher — ярлыки приложений"></a>
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/1.png"><img src="assets/thumbs/minislauncher-1.jpg" width="281" height="640" data-alt-en="Minis Launcher — app list" data-alt-ru="Minis Launcher — список приложений" alt="Minis Launcher — app list"></a>
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/2.png"><img src="assets/thumbs/minislauncher-2.jpg" width="281" height="640" data-alt-en="Minis Launcher — apps screen" data-alt-ru="Minis Launcher — экран приложений" alt="Minis Launcher — apps screen"></a>
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/3.png"><img src="assets/thumbs/minislauncher-3.jpg" width="281" height="640" data-alt-en="Minis Launcher — panel" data-alt-ru="Minis Launcher — панель" alt="Minis Launcher — panel"></a>
+    <a href="repo/io.github.agaruppa.minislauncher/en-US/phoneScreenshots/4_app_shortcuts.png"><img src="assets/thumbs/minislauncher-4_app_shortcuts.jpg" width="288" height="640" data-alt-en="Minis Launcher — app shortcuts" data-alt-ru="Minis Launcher — ярлыки приложений" alt="Minis Launcher — app shortcuts"></a>
   </div>
 </article>
 
@@ -68,19 +77,19 @@
     <div>
       <h3>My News</h3>
       <p class="pkg"><code>com.agaruppa.mynews</code></p>
-      <p class="ver">Версия <span class="ver-num" data-pkg="com.agaruppa.mynews">0.5.53 (61)</span></p>
+      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="com.agaruppa.mynews">0.5.53 (61)</span></p>
     </div>
   </div>
-  <p class="desc">RSS-ридер в журнальном стиле: крупные иллюстрированные карточки, режим чтения «как в журнале», синхронизация с Feedbin, FreshRSS и Miniflux или ленты прямо на устройстве. Форк Capy Reader, GPL-3.0.</p>
+  <p class="desc" data-en="Magazine-style RSS reader: large illustrated cards, a reader laid out like a magazine page, sync via Feedbin, FreshRSS or Miniflux, or feeds kept right on the device. A fork of Capy Reader, GPL-3.0." data-ru="RSS-ридер в журнальном стиле: крупные иллюстрированные карточки, режим чтения «как в журнале», синхронизация с Feedbin, FreshRSS и Miniflux или ленты прямо на устройстве. Форк Capy Reader, GPL-3.0.">Magazine-style RSS reader: large illustrated cards, a reader laid out like a magazine page, sync via Feedbin, FreshRSS or Miniflux, or feeds kept right on the device. A fork of Capy Reader, GPL-3.0.</p>
   <p class="links">
-    <a class="btn" href="https://github.com/agaruppa/mynews/releases/latest">Скачать APK</a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/mynews">Исходники</a>
+    <a class="btn" href="https://github.com/agaruppa/mynews/releases/latest" data-en="Download APK" data-ru="Скачать APK">Download APK</a>
+    <a class="btn btn-ghost" href="https://github.com/agaruppa/mynews" data-en="Source code" data-ru="Исходники">Source code</a>
   </p>
   <div class="shots">
-    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/list_light.png"><img src="assets/thumbs/mynews-list_light.jpg" width="288" height="640" alt="My News — список статей, светлая тема"></a>
-    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/article_light.png"><img src="assets/thumbs/mynews-article_light.jpg" width="288" height="640" alt="My News — статья, светлая тема"></a>
-    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/list_dark.png"><img src="assets/thumbs/mynews-list_dark.jpg" width="288" height="640" alt="My News — список статей, тёмная тема"></a>
-    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/article_dark.png"><img src="assets/thumbs/mynews-article_dark.jpg" width="288" height="640" alt="My News — статья, тёмная тема"></a>
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/list_light.png"><img src="assets/thumbs/mynews-list_light.jpg" width="288" height="640" data-alt-en="My News — article list, light theme" data-alt-ru="My News — список статей, светлая тема" alt="My News — article list, light theme"></a>
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/article_light.png"><img src="assets/thumbs/mynews-article_light.jpg" width="288" height="640" data-alt-en="My News — article, light theme" data-alt-ru="My News — статья, светлая тема" alt="My News — article, light theme"></a>
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/list_dark.png"><img src="assets/thumbs/mynews-list_dark.jpg" width="288" height="640" data-alt-en="My News — article list, dark theme" data-alt-ru="My News — список статей, тёмная тема" alt="My News — article list, dark theme"></a>
+    <a href="repo/com.agaruppa.mynews/en-US/phoneScreenshots/article_dark.png"><img src="assets/thumbs/mynews-article_dark.jpg" width="288" height="640" data-alt-en="My News — article, dark theme" data-alt-ru="My News — статья, тёмная тема" alt="My News — article, dark theme"></a>
   </div>
 </article>
 
@@ -90,49 +99,113 @@
     <div>
       <h3>SysLine</h3>
       <p class="pkg"><code>com.minis.sysline</code></p>
-      <p class="ver">Версия <span class="ver-num" data-pkg="com.minis.sysline">4.1 (5)</span></p>
+      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="com.minis.sysline">4.1 (5)</span></p>
     </div>
   </div>
-  <p class="desc">Виджет на домашний экран: строки с занятой памятью, загрузкой CPU, батареей, трафиком и uptime. Без разрешений, без интернета и без рекламы. GPL-3.0.</p>
+  <p class="desc" data-en="A home-screen widget: lines with memory used, CPU load, battery, traffic and uptime. No permissions, no internet access and no ads. GPL-3.0." data-ru="Виджет на домашний экран: строки с занятой памятью, загрузкой CPU, батареей, трафиком и uptime. Без разрешений, без интернета и без рекламы. GPL-3.0.">A home-screen widget: lines with memory used, CPU load, battery, traffic and uptime. No permissions, no internet access and no ads. GPL-3.0.</p>
   <p class="links">
-    <a class="btn" href="https://github.com/agaruppa/sysline/releases/latest">Скачать APK</a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/sysline">Исходники</a>
+    <a class="btn" href="https://github.com/agaruppa/sysline/releases/latest" data-en="Download APK" data-ru="Скачать APK">Download APK</a>
+    <a class="btn btn-ghost" href="https://github.com/agaruppa/sysline" data-en="Source code" data-ru="Исходники">Source code</a>
   </p>
   <div class="shots">
-    <a href="repo/com.minis.sysline/en-US/phoneScreenshots/1.png"><img src="assets/thumbs/sysline-1.jpg" width="281" height="640" alt="SysLine — виджет на домашнем экране"></a>
+    <a href="repo/com.minis.sysline/en-US/phoneScreenshots/1.png"><img src="assets/thumbs/sysline-1.jpg" width="281" height="640" data-alt-en="SysLine — home-screen widget" data-alt-ru="SysLine — виджет на домашнем экране" alt="SysLine — home-screen widget"></a>
   </div>
-  <a class="shot-wide" href="repo/com.minis.sysline/en-US/phoneScreenshots/2.png"><img src="assets/thumbs/sysline-2.jpg" width="1000" height="128" alt="SysLine — виджет крупным планом"></a>
+  <a class="shot-wide" href="repo/com.minis.sysline/en-US/phoneScreenshots/2.png"><img src="assets/thumbs/sysline-2.jpg" width="1000" height="128" data-alt-en="SysLine — widget close-up" data-alt-ru="SysLine — виджет крупным планом" alt="SysLine — widget close-up"></a>
 </article>
 
 <section class="tech">
-  <h2>Технические подробности</h2>
-  <p>Адрес репозитория (для добавления вручную в F-Droid: <b>Настройки → Репозитории → +</b>):<br>
+  <h2 data-en="Technical details" data-ru="Технические подробности">Technical details</h2>
+  <p><span data-en="Repository address (to add it manually in F-Droid: <b>Settings → Repositories → +</b>):" data-ru="Адрес репозитория (для добавления вручную в F-Droid: <b>Настройки → Репозитории → +</b>):">Repository address (to add it manually in F-Droid: <b>Settings → Repositories → +</b>):</span><br>
     <code class="url">https://agaruppa.github.io/fdroid/repo</code></p>
-  <p>Отпечаток ключа подписи репозитория (SHA-256) — сверьте его в F-Droid после добавления:<br>
+  <p><span data-en="Repository signing key fingerprint (SHA-256) — verify it in F-Droid after adding:" data-ru="Отпечаток ключа подписи репозитория (SHA-256) — сверьте его в F-Droid после добавления:">Repository signing key fingerprint (SHA-256) — verify it in F-Droid after adding:</span><br>
     <code class="fp">5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF</code></p>
-  <p>Файлы индекса и служебные ссылки:</p>
+  <p data-en="Index files and service links:" data-ru="Файлы индекса и служебные ссылки:">Index files and service links:</p>
   <ul>
-    <li><a href="repo/index.html">repo/index.html</a> — страница репозитория, сгенерированная fdroidserver</li>
-    <li><a href="repo/index-v1.json">repo/index-v1.json</a> · <a href="repo/index-v1.jar">repo/index-v1.jar</a> — индекс v1 (подписанный)</li>
-    <li><a href="repo/index-v2.json">repo/index-v2.json</a> — индекс v2</li>
-    <li><a href="repo/index.xml">repo/index.xml</a> — старый XML-индекс</li>
-    <li><a href="repo/index.png">repo/index.png</a> — QR-код репозитория</li>
-    <li><a href="README.md">README.md</a> — как выпускается новая версия и как добавить приложение</li>
+    <li><a href="repo/index.html">repo/index.html</a> — <span data-en="the repository page generated by fdroidserver" data-ru="страница репозитория, сгенерированная fdroidserver">the repository page generated by fdroidserver</span></li>
+    <li><a href="repo/index-v1.json">repo/index-v1.json</a> · <a href="repo/index-v1.jar">repo/index-v1.jar</a> — <span data-en="index v1 (signed)" data-ru="индекс v1 (подписанный)">index v1 (signed)</span></li>
+    <li><a href="repo/index-v2.json">repo/index-v2.json</a> — <span data-en="index v2" data-ru="индекс v2">index v2</span></li>
+    <li><a href="repo/index.xml">repo/index.xml</a> — <span data-en="the legacy XML index" data-ru="старый XML-индекс">the legacy XML index</span></li>
+    <li><a href="repo/index.png">repo/index.png</a> — <span data-en="repository QR code" data-ru="QR-код репозитория">repository QR code</span></li>
+    <li><a href="README.md">README.md</a> — <span data-en="how a new version is published and how to add an app" data-ru="как выпускается новая версия и как добавить приложение">how a new version is published and how to add an app</span></li>
   </ul>
   <table>
-    <thead><tr><th>Package</th><th>App</th><th>Version</th></tr></thead>
+    <thead><tr><th data-en="Package" data-ru="Пакет">Package</th><th data-en="App" data-ru="Приложение">App</th><th data-en="Version" data-ru="Версия">Version</th></tr></thead>
     <tbody>
-      <tr><td><code>com.agaruppa.mynews</code></td><td>My News — magazine-style RSS reader</td><td class="ver-num" data-pkg="com.agaruppa.mynews">0.5.53 (61)</td></tr>
-      <tr><td><code>io.github.agaruppa.minislauncher</code></td><td>Minis Launcher — minimal home screen</td><td class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.22 (23)</td></tr>
-      <tr><td><code>com.minis.sysline</code></td><td>SysLine — home-screen widget with RAM/CPU/battery/uptime lines</td><td class="ver-num" data-pkg="com.minis.sysline">4.1 (5)</td></tr>
+      <tr><td><code>com.agaruppa.mynews</code></td><td><span data-en="My News — magazine-style RSS reader" data-ru="My News — RSS-ридер в журнальном стиле">My News — magazine-style RSS reader</span></td><td class="ver-num" data-pkg="com.agaruppa.mynews">0.5.53 (61)</td></tr>
+      <tr><td><code>io.github.agaruppa.minislauncher</code></td><td><span data-en="Minis Launcher — minimal home screen" data-ru="Minis Launcher — минималистичный домашний экран">Minis Launcher — minimal home screen</span></td><td class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.22 (23)</td></tr>
+      <tr><td><code>com.minis.sysline</code></td><td><span data-en="SysLine — home-screen widget with RAM/CPU/battery/uptime lines" data-ru="SysLine — виджет с показателями RAM/CPU/батареи/uptime">SysLine — home-screen widget with RAM/CPU/battery/uptime lines</span></td><td class="ver-num" data-pkg="com.minis.sysline">4.1 (5)</td></tr>
     </tbody>
   </table>
-  <p class="muted">Все приложения распространяются под GNU GPL-3.0, исходный код — в перечисленных выше репозиториях GitHub. APK в этом репозитории подписаны ключом автора.</p>
+  <p class="muted" data-en="All apps are released under GNU GPL-3.0; the source code is in the GitHub repositories listed above. The APKs in this repository are signed with the author's key." data-ru="Все приложения распространяются под GNU GPL-3.0, исходный код — в перечисленных выше репозиториях GitHub. APK в этом репозитории подписаны ключом автора.">All apps are released under GNU GPL-3.0; the source code is in the GitHub repositories listed above. The APKs in this repository are signed with the author's key.</p>
 </section>
 </main>
 
 <footer>
-  <p>agaruppa · <a href="https://github.com/agaruppa/fdroid">исходники сайта и репозитория на GitHub</a></p>
+  <p>agaruppa · <a href="https://github.com/agaruppa/fdroid" data-en="source of the site and the repository on GitHub" data-ru="исходники сайта и репозитория на GitHub">source of the site and the repository on GitHub</a></p>
 </footer>
+
+<script>
+(function () {
+  var KEY = 'fdroid-lang';
+  var root = document.documentElement;
+
+  function stored() {
+    try {
+      var v = localStorage.getItem(KEY);
+      return (v === 'ru' || v === 'en') ? v : null;
+    } catch (e) { return null; }
+  }
+  function save(lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+
+  function apply(lang) {
+    var ru = lang === 'ru';
+    root.setAttribute('lang', ru ? 'ru' : 'en');
+    root.setAttribute('data-lang', ru ? 'ru' : 'en');
+    document.title = root.getAttribute(ru ? 'data-title-ru' : 'data-title-en');
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute('content', root.getAttribute(ru ? 'data-desc-ru' : 'data-desc-en'));
+
+    var texts = document.querySelectorAll('[data-en][data-ru]');
+    for (var i = 0; i < texts.length; i++) {
+      var el = texts[i];
+      el.innerHTML = el.getAttribute(ru ? 'data-ru' : 'data-en');
+    }
+    var imgs = document.querySelectorAll('[data-alt-en][data-alt-ru]');
+    for (var j = 0; j < imgs.length; j++) {
+      var im = imgs[j];
+      im.setAttribute('alt', im.getAttribute(ru ? 'data-alt-ru' : 'data-alt-en'));
+    }
+    var titled = document.querySelectorAll('[data-title-en][data-title-ru]');
+    for (var k = 0; k < titled.length; k++) {
+      var te = titled[k];
+      te.setAttribute('title', te.getAttribute(ru ? 'data-title-ru' : 'data-title-en'));
+    }
+    var btns = document.querySelectorAll('.lang-btn');
+    for (var b = 0; b < btns.length; b++) {
+      var on = btns[b].getAttribute('data-lang') === (ru ? 'ru' : 'en');
+      btns[b].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+
+  var box = document.getElementById('lang-switch');
+  apply(stored() || 'en');
+  if (box) {
+    box.hidden = false;
+    box.addEventListener('click', function (ev) {
+      var node = ev.target;
+      while (node && node !== box && !(node.getAttribute && node.getAttribute('data-lang'))) {
+        node = node.parentNode;
+      }
+      if (!node || node === box || !node.getAttribute) return;
+      var lang = node.getAttribute('data-lang');
+      if (lang !== 'ru' && lang !== 'en') return;
+      apply(lang);
+      save(lang);
+    });
+  }
+})();
+</script>
 </body>
 </html>
