@@ -1,0 +1,84 @@
+{
+  "repo": {
+    "timestamp": 1798292546000
+  },
+  "packages": {
+    "com.tachibana.downloader": {
+      "metadata": {
+        "lastUpdated": 1798292546000
+      },
+      "versions": {
+        "b7b996f77b5fcb9758174bc0897959cf283c05c2425d83ccadc37539e1b8d24d": {
+          "added": 1798292546000,
+          "file": {
+            "name": "/DM-2.2.3.apk",
+            "sha256": "b7b996f77b5fcb9758174bc0897959cf283c05c2425d83ccadc37539e1b8d24d",
+            "size": 9432280
+          },
+          "manifest": {
+            "versionName": "2.2.3",
+            "versionCode": 22,
+            "usesSdk": {
+              "minSdkVersion": 21,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.QUICKBOOT_POWERON"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "com.tachibana.downloader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
