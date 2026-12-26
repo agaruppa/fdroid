@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798291417000,
+    "timestamp": 1798291835000,
     "version": 20002,
     "name": "agaruppa",
     "icon": "icon.png",
@@ -22,8 +22,8 @@
       "categories": [
         "Internet"
       ],
-      "suggestedVersionName": "2.2.1",
-      "suggestedVersionCode": "20",
+      "suggestedVersionName": "2.2.2",
+      "suggestedVersionCode": "21",
       "description": "Minis Downloader (DM) is a free, open-source Android download manager in the\nunified Minis App Suite design.\n\nFeatures:\n* Multi-threaded background downloads with pause/resume, queue & speed limits\n* Remote control by AI agents via MCP / local HTTP JSON API on 127.0.0.1 with Bearer token\n* Unified 2-level Minis settings hub (Light, Dark, AMOLED Black themes)\n* Android Storage Access Framework (SAF) directory selection, battery & Wi-Fi rules\n* Built-in browser with bookmarks and ad blocking\n\nLicensed under GNU GPL-3.0-only (based on Download Navi, reworked and maintained by agaruppa).",
       "issueTracker": "https://github.com/agaruppa/minis-downloader/issues",
       "license": "GPL-3.0-only",
@@ -31,9 +31,9 @@
       "summary": "Open-source Android download manager with remote AI agent control via MCP",
       "webSite": "https://agaruppa.github.io/fdroid/#minis-downloader",
       "added": 1798289959000,
-      "icon": "com.tachibana.downloader.20.png",
+      "icon": "com.tachibana.downloader.21.png",
       "packageName": "com.tachibana.downloader",
-      "lastUpdated": 1798291417000,
+      "lastUpdated": 1798291835000,
       "localized": {
         "en-US": {
           "icon": "icon_uo8YGhl1A-irPvMUSbEM78Zmrnh14HE6g5NWeE18tEM=.png",
@@ -771,6 +771,82 @@
       }
     ],
     "com.tachibana.downloader": [
+      {
+        "added": 1798291835000,
+        "apkName": "DM-2.2.2.apk",
+        "hash": "50cd032d4b3ee8c80dd431527bb3a3470706cdbab5810a1498ef3134ae995686",
+        "hashType": "sha256",
+        "minSdkVersion": 21,
+        "packageName": "com.tachibana.downloader",
+        "sig": "c0476bf6e8b5634f11b1f15d9bdf9c7b",
+        "signer": "7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d",
+        "size": 9432280,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUICKBOOT_POWERON",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "com.android.launcher.permission.INSTALL_SHORTCUT",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "com.tachibana.downloader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 21,
+        "versionName": "2.2.2"
+      },
       {
         "added": 1798291417000,
         "apkName": "DM-2.2.1.apk",

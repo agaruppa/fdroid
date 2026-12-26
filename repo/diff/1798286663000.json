@@ -3,7 +3,7 @@
     "description": {
       "en-US": "Personal F-Droid repository of agaruppa: Minis Launcher, Minis News, Minis Weather and SysLine.\nAll apps are GPL-3.0, source code on GitHub, APKs signed by the author."
     },
-    "timestamp": 1798291417000
+    "timestamp": 1798291835000
   },
   "packages": {
     "com.minis.sysline": {
@@ -159,7 +159,7 @@
           "Internet"
         ],
         "issueTracker": "https://github.com/agaruppa/minis-downloader/issues",
-        "lastUpdated": 1798291417000,
+        "lastUpdated": 1798291835000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/agaruppa/minis-downloader",
         "webSite": "https://agaruppa.github.io/fdroid/#minis-downloader",
@@ -184,6 +184,76 @@
         "preferredSigner": "7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d"
       },
       "versions": {
+        "50cd032d4b3ee8c80dd431527bb3a3470706cdbab5810a1498ef3134ae995686": {
+          "added": 1798291835000,
+          "file": {
+            "name": "/DM-2.2.2.apk",
+            "sha256": "50cd032d4b3ee8c80dd431527bb3a3470706cdbab5810a1498ef3134ae995686",
+            "size": 9432280
+          },
+          "manifest": {
+            "versionName": "2.2.2",
+            "versionCode": 21,
+            "usesSdk": {
+              "minSdkVersion": 21,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.QUICKBOOT_POWERON"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "com.tachibana.downloader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "650f28b3d07191ff6bfc9484f19d3e9e0eb00d69bc1e8c9c121b24c8c4d93e82": {
           "added": 1798291417000,
           "file": {

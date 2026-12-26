@@ -14,7 +14,7 @@
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1798291419020,
+  "endTimestamp": 1798291836769,
   "failedBuilds": {},
   "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
   "keytool": "/usr/lib/jvm/default-java/bin/keytool",
@@ -22,14 +22,14 @@
   "noPackages": [],
   "noUpdateCheck": [],
   "stages": {
-    "delete_disabled_builds": 1798291417134,
-    "index.make repo": 1798291417439,
-    "prepare_apps repo": 1798291417430,
-    "process_apks": 1798291417135,
-    "read_added_date_from_all_apks": 1798291417430,
-    "remove_apks": 1798291417429,
-    "scan_repo_files": 1798291417429
+    "delete_disabled_builds": 1798291834879,
+    "index.make repo": 1798291835185,
+    "prepare_apps repo": 1798291835176,
+    "process_apks": 1798291834879,
+    "read_added_date_from_all_apks": 1798291835175,
+    "remove_apks": 1798291835175,
+    "scan_repo_files": 1798291835175
   },
-  "startTimestamp": 1798309417000,
+  "startTimestamp": 1798309834000,
   "subcommand": "update"
 }
