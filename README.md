@@ -42,7 +42,8 @@ Versions are taken from [`repo/index-v1.json`](https://agaruppa.github.io/fdroid
 | `com.minis.weather` | **Minis Weather** — open-source weather: 10-day interactive charts, radar, ECCC alerts (GPL-3.0) | 1.0.23 (24) | [agaruppa/minis-weather](https://github.com/agaruppa/minis-weather) |
 | `io.github.agaruppa.minisnews` | **Minis News** — magazine-style RSS/Atom reader with translation and fullscreen mode (GPL-3.0) | 0.1.5 (6) | [agaruppa/minisnews](https://github.com/agaruppa/minisnews) |
 | `com.tachibana.downloader` | **Minis Downloader (DM)** — open-source download manager with remote AI agent control via MCP (GPL-3.0) | 2.2 (19) | [agaruppa/minis-downloader](https://github.com/agaruppa/minis-downloader) |
-| `io.github.agaruppa.miniswiki` | **Minis Wiki** — offline Kiwix ZIM search & reader with ONNX translation (GPL-3.0) | 0.2.0 (3) | [agaruppa/minis-wiki](https://github.com/agaruppa/minis-wiki) |
+| `io.github.agaruppa.miniswiki` | **Minis Wiki** — offline Kiwix ZIM search & reader with ONNX translation (GPL-3.0) | 0.2.2 (5) | [agaruppa/minis-wiki](https://github.com/agaruppa/minis-wiki) |
+| `io.github.agaruppa.miniscrm` | **Minis CRM** — offline SQLite CRM with MCP server & Google Sheets dispatch board (GPL-3.0) | 0.1.3 (4) | [agaruppa/minis-crm](https://github.com/agaruppa/minis-crm) |
 
 Each app's own page in this repository: <https://agaruppa.github.io/fdroid/repo/> — the client
 shows the same index, with the newest `versionCode` offered for installation.
