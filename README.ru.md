@@ -37,9 +37,10 @@ Repo signing key (SHA-256):
 
 | Пакет | Приложение | Актуальная версия | Исходники |
 |---|---|---|---|
-| `io.github.agaruppa.minislauncher` | **Minis Launcher** — минималистичный быстрый лаунчер для Android (GPL-3.0) | 1.0.22 (23) | [agaruppa/minis-launcher](https://github.com/agaruppa/minis-launcher) |
-| `com.agaruppa.mynews` | **My News** — RSS-читалка в журнальном стиле (GPL-3.0) | 0.5.54 (62) | [agaruppa/mynews](https://github.com/agaruppa/mynews) |
+| `io.github.agaruppa.minislauncher` | **Minis Launcher** — минималистичный быстрый лаунчер для Android (GPL-3.0) | 1.0.23 (24) | [agaruppa/minis-launcher](https://github.com/agaruppa/minis-launcher) |
+| `com.agaruppa.mynews` | **My News** — RSS-читалка в журнальном стиле (GPL-3.0) | 0.5.58 (66) | [agaruppa/mynews](https://github.com/agaruppa/mynews) |
 | `com.minis.sysline` | **SysLine** — виджет на главный экран с живыми системными числами (GPL-3.0) | 4.1 (5) | [agaruppa/sysline](https://github.com/agaruppa/sysline) |
+| `com.minis.weather` | **Minis Weather** — открытая погода: интерактивные графики на 10 дней, радар, предупреждения ECCC (GPL-3.0) | 1.0.22 (23) | [agaruppa/minis-weather](https://github.com/agaruppa/minis-weather) |
 
 Страницы приложений в этом репозитории: <https://agaruppa.github.io/fdroid/repo/> — клиент видит
 тот же индекс и предлагает к установке самый новый `versionCode`.
