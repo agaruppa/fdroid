@@ -1,0 +1,53 @@
+{
+  "repo": {
+    "timestamp": 1798290972000
+  },
+  "packages": {
+    "com.minis.weather": {
+      "metadata": {
+        "webSite": null,
+        "lastUpdated": 1798290972000
+      },
+      "versions": {
+        "7470d35e4093e30ce52c690cf79f632449028d36acb56973806417ae8d4dd8d4": {
+          "added": 1798290972000,
+          "file": {
+            "name": "/MinisWeather-1.0.24.apk",
+            "sha256": "7470d35e4093e30ce52c690cf79f632449028d36acb56973806417ae8d4dd8d4",
+            "size": 2850596
+          },
+          "manifest": {
+            "versionName": "1.0.24",
+            "versionCode": 25,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "fd36a3927e2a6bf6519bc90449fa72c4206c4a10692402f499f57e4d54ae288f"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

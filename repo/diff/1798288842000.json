@@ -1,1 +1,185 @@
-{"repo": {"timestamp": 1798289959000}, "packages": {"com.minis.sysline": {"metadata": {"lastUpdated": 1798289959000}, "versions": {"62748567e0f39127aff9fab21a82f995965d3ed5931978be197191facee7c30b": {"added": 1798289959000, "file": {"name": "/sysline-4.7.apk", "sha256": "62748567e0f39127aff9fab21a82f995965d3ed5931978be197191facee7c30b", "size": 1742593}, "manifest": {"versionName": "4.7", "versionCode": 11, "usesSdk": {"minSdkVersion": 26, "targetSdkVersion": 34}, "signer": {"sha256": ["c617a62f787b63f2c9d8608613649d006132b0164a3fc93a64f569ba5f294cff"]}}}}}, "com.tachibana.downloader": {"metadata": {"added": 1798289959000, "categories": ["Internet"], "issueTracker": "https://github.com/agaruppa/minis-downloader/issues", "lastUpdated": 1798289959000, "license": "GPL-3.0-only", "sourceCode": "https://github.com/agaruppa/minis-downloader", "webSite": "https://agaruppa.github.io/fdroid/#minis-downloader", "authorEmail": "agaruppa@users.noreply.github.com", "authorName": "agaruppa", "name": {"en-US": "Minis Downloader"}, "summary": {"en-US": "Open-source Android download manager with remote AI agent control via MCP"}, "description": {"en-US": "Minis Downloader (DM) is a free, open-source Android download manager in the\nunified Minis App Suite design.\n\nFeatures:\n* Multi-threaded background downloads with pause/resume, queue & speed limits\n* Remote control by AI agents via MCP / local HTTP JSON API on 127.0.0.1 with Bearer token\n* Unified 2-level Minis settings hub (Light, Dark, AMOLED Black themes)\n* Android Storage Access Framework (SAF) directory selection, battery & Wi-Fi rules\n* Built-in browser with bookmarks and ad blocking\n\nLicensed under GNU GPL-3.0-only (based on Download Navi, reworked and maintained by agaruppa)."}, "icon": {"en-US": {"name": "/com.tachibana.downloader/en-US/icon_uo8YGhl1A-irPvMUSbEM78Zmrnh14HE6g5NWeE18tEM=.png", "sha256": "ba8f181a197503e8ab3ef31449b10cefc666ae7875e0713a839356784d7cb443", "size": 67662}}, "preferredSigner": "7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d"}, "versions": {"8daf26c4cea7ae8b04bd06bf58377269ef89ba0d5cc93a48f8cc0609eaeba668": {"added": 1798289959000, "file": {"name": "/DM-2.2.apk", "sha256": "8daf26c4cea7ae8b04bd06bf58377269ef89ba0d5cc93a48f8cc0609eaeba668", "size": 9432280}, "manifest": {"versionName": "2.2", "versionCode": 19, "usesSdk": {"minSdkVersion": 21, "targetSdkVersion": 36}, "signer": {"sha256": ["7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d"]}, "usesPermission": [{"name": "android.permission.INTERNET"}, {"name": "android.permission.ACCESS_NETWORK_STATE"}, {"name": "android.permission.RECEIVE_BOOT_COMPLETED"}, {"name": "android.permission.QUICKBOOT_POWERON"}, {"name": "android.permission.VIBRATE"}, {"name": "com.android.launcher.permission.INSTALL_SHORTCUT"}, {"name": "android.permission.FOREGROUND_SERVICE"}, {"name": "android.permission.ACCESS_WIFI_STATE"}, {"name": "android.permission.WAKE_LOCK"}, {"name": "android.permission.READ_EXTERNAL_STORAGE", "maxSdkVersion": 32}, {"name": "android.permission.WRITE_EXTERNAL_STORAGE", "maxSdkVersion": 28}, {"name": "android.permission.POST_NOTIFICATIONS"}, {"name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"}, {"name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"}, {"name": "com.tachibana.downloader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"}]}}}}}}
+{
+  "repo": {
+    "timestamp": 1798290972000
+  },
+  "packages": {
+    "com.minis.sysline": {
+      "metadata": {
+        "lastUpdated": 1798289959000
+      },
+      "versions": {
+        "62748567e0f39127aff9fab21a82f995965d3ed5931978be197191facee7c30b": {
+          "added": 1798289959000,
+          "file": {
+            "name": "/sysline-4.7.apk",
+            "sha256": "62748567e0f39127aff9fab21a82f995965d3ed5931978be197191facee7c30b",
+            "size": 1742593
+          },
+          "manifest": {
+            "versionName": "4.7",
+            "versionCode": 11,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "c617a62f787b63f2c9d8608613649d006132b0164a3fc93a64f569ba5f294cff"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "com.minis.weather": {
+      "metadata": {
+        "webSite": null,
+        "lastUpdated": 1798290972000
+      },
+      "versions": {
+        "7470d35e4093e30ce52c690cf79f632449028d36acb56973806417ae8d4dd8d4": {
+          "added": 1798290972000,
+          "file": {
+            "name": "/MinisWeather-1.0.24.apk",
+            "sha256": "7470d35e4093e30ce52c690cf79f632449028d36acb56973806417ae8d4dd8d4",
+            "size": 2850596
+          },
+          "manifest": {
+            "versionName": "1.0.24",
+            "versionCode": 25,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "fd36a3927e2a6bf6519bc90449fa72c4206c4a10692402f499f57e4d54ae288f"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.tachibana.downloader": {
+      "metadata": {
+        "added": 1798289959000,
+        "categories": [
+          "Internet"
+        ],
+        "issueTracker": "https://github.com/agaruppa/minis-downloader/issues",
+        "lastUpdated": 1798289959000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/agaruppa/minis-downloader",
+        "webSite": "https://agaruppa.github.io/fdroid/#minis-downloader",
+        "authorEmail": "agaruppa@users.noreply.github.com",
+        "authorName": "agaruppa",
+        "name": {
+          "en-US": "Minis Downloader"
+        },
+        "summary": {
+          "en-US": "Open-source Android download manager with remote AI agent control via MCP"
+        },
+        "description": {
+          "en-US": "Minis Downloader (DM) is a free, open-source Android download manager in the\nunified Minis App Suite design.\n\nFeatures:\n* Multi-threaded background downloads with pause/resume, queue & speed limits\n* Remote control by AI agents via MCP / local HTTP JSON API on 127.0.0.1 with Bearer token\n* Unified 2-level Minis settings hub (Light, Dark, AMOLED Black themes)\n* Android Storage Access Framework (SAF) directory selection, battery & Wi-Fi rules\n* Built-in browser with bookmarks and ad blocking\n\nLicensed under GNU GPL-3.0-only (based on Download Navi, reworked and maintained by agaruppa)."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.tachibana.downloader/en-US/icon_uo8YGhl1A-irPvMUSbEM78Zmrnh14HE6g5NWeE18tEM=.png",
+            "sha256": "ba8f181a197503e8ab3ef31449b10cefc666ae7875e0713a839356784d7cb443",
+            "size": 67662
+          }
+        },
+        "preferredSigner": "7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d"
+      },
+      "versions": {
+        "8daf26c4cea7ae8b04bd06bf58377269ef89ba0d5cc93a48f8cc0609eaeba668": {
+          "added": 1798289959000,
+          "file": {
+            "name": "/DM-2.2.apk",
+            "sha256": "8daf26c4cea7ae8b04bd06bf58377269ef89ba0d5cc93a48f8cc0609eaeba668",
+            "size": 9432280
+          },
+          "manifest": {
+            "versionName": "2.2",
+            "versionCode": 19,
+            "usesSdk": {
+              "minSdkVersion": 21,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.QUICKBOOT_POWERON"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "com.tachibana.downloader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
