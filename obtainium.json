@@ -1,0 +1,76 @@
+{
+  "apps": [
+    {
+      "id": "io.github.agaruppa.minislauncher",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "Minis Launcher",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"io.github.agaruppa.minislauncher\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    },
+    {
+      "id": "io.github.agaruppa.miniscrm",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "Minis CRM",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"io.github.agaruppa.miniscrm\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    },
+    {
+      "id": "io.github.agaruppa.minissync",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "Minis Sync",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"io.github.agaruppa.minissync\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    },
+    {
+      "id": "io.github.agaruppa.miniswiki",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "Minis Wiki",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"io.github.agaruppa.miniswiki\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    },
+    {
+      "id": "com.minis.weather",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "Minis Weather",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"com.minis.weather\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    },
+    {
+      "id": "io.github.agaruppa.minisnews",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "Minis News",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"io.github.agaruppa.minisnews\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    },
+    {
+      "id": "com.minis.sysline",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "SysLine",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"com.minis.sysline\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    },
+    {
+      "id": "com.tachibana.downloader",
+      "url": "https://agaruppa.github.io/fdroid/repo",
+      "author": "agaruppa",
+      "name": "Minis Downloader (DM)",
+      "preferredApkIndex": 0,
+      "overrideSource": "FDroidRepo",
+      "additionalSettings": "{\"appIdOrName\":\"com.tachibana.downloader\",\"pickHighestVersionCode\":true,\"trySelectingSuggestedVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+    }
+  ]
+}
