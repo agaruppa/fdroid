@@ -36,7 +36,7 @@ Versions are taken from [`repo/index-v1.json`](https://agaruppa.github.io/fdroid
 
 | Package | App | Latest | Source |
 |---|---|---|---|
-| `io.github.agaruppa.minislauncher` | **Minis Launcher** — minimalist, fast Android launcher (GPL-3.0) | 1.0.34 (35) | [agaruppa/minis-launcher](https://github.com/agaruppa/minis-launcher) |
+| `io.github.agaruppa.minislauncher` | **Minis Launcher** — minimalist, fast Android launcher (GPL-3.0) | 1.0.35 (35) | [agaruppa/minis-launcher](https://github.com/agaruppa/minis-launcher) |
 | `com.agaruppa.mynews` | **My News** — magazine-style RSS reader (GPL-3.0) | 0.5.58 (66) | [agaruppa/mynews](https://github.com/agaruppa/mynews) |
 | `com.minis.sysline` | **SysLine** — live system-numbers home-screen widget (GPL-3.0) | 4.8 (12) | [agaruppa/sysline](https://github.com/agaruppa/sysline) |
 | `com.minis.weather` | **Minis Weather** — open-source weather: 10-day interactive charts, radar, ECCC alerts (GPL-3.0) | 1.0.26 (27) | [agaruppa/minis-weather](https://github.com/agaruppa/minis-weather) |
