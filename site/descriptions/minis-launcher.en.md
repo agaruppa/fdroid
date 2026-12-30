@@ -23,16 +23,6 @@ It also serves as the visual hub of the Minis App Suite: other Minis apps (Weath
 - Privacy-first in-memory notification badges and inline previews (zero disk persistence) plus dedicated Work Profile & Private Space sections
 - Theme & font export provider for all Minis App Suite apps, full local JSON backup & restore, and 5 UI languages (EN, RU, IT, ES, PT-BR)
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-home.png` | Home screen with clock, weather, quick chips, SysLine widget and vertical favorites |
-| `screenshots/02-folder-card.png` | Floating folder card with quick app access |
-| `screenshots/03-timeline.png` | Built-in calendar and daily to-do timeline |
-| `screenshots/04-search.png` | Instant ranked fuzzy search across apps, shortcuts and calculator |
-| `screenshots/05-settings.png` | Clean two-level Settings hub shared across the Minis App Suite |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/minis-launcher

@@ -23,15 +23,6 @@ Minis Sync переносит мощь актуального `rclone` (v1.76.1,
 - Единый двухуровневый центр настроек Minis App Suite, синхронизация темы с Minis Launcher, вход по отпечатку пальца (не блокирует MCP) и самообновление APK
 - 100% открытый код: приложение под лицензией GPL-3.0-only (встроенный rclone — MIT), без рекламы и слежки
 
-## Скриншоты
-
-| Файл | Описание |
-|---|---|
-| `screenshots/01-tasks.png` | Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование |
-| `screenshots/02-remotes.png` | Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3) |
-| `screenshots/03-mcp-server.png` | Встроенный Streamable HTTP MCP-сервер для ИИ-агентов с Bearer-токеном и доступом по Tailscale/LAN |
-| `screenshots/04-settings.png` | Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления |
-
 ## Скачать и ссылки
 
 - **Репозиторий GitHub:** https://github.com/agaruppa/minis-sync

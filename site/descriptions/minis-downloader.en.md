@@ -23,15 +23,6 @@ Unique to Minis Downloader is its built-in MCP & Agent API: a foreground loopbac
 - Unified 2-level Minis App Suite Settings hub with Light, Dark, and AMOLED themes and Material You monochrome icon
 - 100% open source under GNU GPL-3.0-only with zero ads and zero analytics
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-add-download.png` | Add download dialog with auto-detected file size, SAF folder picker and queue options |
-| `screenshots/02-categories.png` | Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting |
-| `screenshots/03-settings.png` | Unified Minis Settings hub with live MCP & Agent API status indicator |
-| `screenshots/04-mcp-api.png` | Remote control for AI agents via local loopback HTTP JSON / MCP API with Bearer token |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/minis-downloader

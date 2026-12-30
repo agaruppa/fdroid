@@ -23,15 +23,6 @@ For team and AI workflows, Minis CRM integrates with a Google Sheets Online Disp
 - End-to-end Google Drive folder sync (LWW merge of DB + attachments), full JSON/SQLite backup & import, and `.nomedia` gallery protection
 - Biometric lock (without blocking background MCP), 4×1 quick-search widget, Minis Launcher theme sync, and local folder APK self-updater
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-objects.png` | Commercial buildings & properties list with access codes, roof systems and instant FTS4 search |
-| `screenshots/02-object-detail.png` | Building card: client link, one-tap access code copy, roof notes, visit reports and work plans |
-| `screenshots/03-reports.png` | Visit reports timeline with work order numbers, tenants, units and inspection notes |
-| `screenshots/04-settings.png` | Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/minis-crm

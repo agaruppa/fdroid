@@ -23,15 +23,6 @@ Under the hood, Minis News pairs an 8-thread OkHttp feed refresher (with ETag/30
 - Full OPML import/export (from file or clipboard), folder organization, WorkManager background refresh, and Markdown article export
 - Material You dynamic palette & Minis Launcher theme sync, JSON settings backup, and zero tracking
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-journal.png` | Flipboard-inspired magazine layout with hero stories and two-column image cards |
-| `screenshots/02-reader.png` | Distraction-free full-text article reader with one-tap AI translation & cleanup |
-| `screenshots/03-subscriptions.png` | Folders, RSS/Atom feed management, daily quotas and OPML import/export |
-| `screenshots/04-settings.png` | Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/minisnews

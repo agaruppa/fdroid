@@ -23,15 +23,6 @@ Create bidirectional (`rclone bisync`), upload copy, download copy, or mirror ta
 - Unified 2-level Minis App Suite Settings hub, Minis Launcher theme sync, biometric lock (without interrupting MCP), and local folder APK self-updater
 - 100% open source: app licensed under GPL-3.0-only (embedded rclone under MIT), zero ads and zero telemetry
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-tasks.png` | Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes |
-| `screenshots/02-remotes.png` | Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3) |
-| `screenshots/03-mcp-server.png` | Embedded Streamable HTTP MCP server for AI agents with Bearer token and Tailscale/LAN mode |
-| `screenshots/04-settings.png` | Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/minis-sync

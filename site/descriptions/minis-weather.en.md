@@ -23,16 +23,6 @@ Worldwide forecasts come from Open-Meteo, while Canadian locations automatically
 - Configurable Outside Work Windows (gust & precipitation probability thresholds) plus upcoming rain notifications
 - SysLine-style customizable home-screen widget with live preview, scalable Manila-style condition icons, Canadian metric / US imperial units, and automatic Minis Launcher theme sync
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-home.png` | Current weather, hourly strip, outside work window indicator and 10-day forecast |
-| `screenshots/02-details-gauges.png` | Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data |
-| `screenshots/03-day-charts.png` | Interactive multi-day charts for temperature, feels like, wind, precipitation and UV |
-| `screenshots/04-radar-map.png` | Live ECCC GeoMet animated radar and weather map layers with point inspection |
-| `screenshots/05-settings.png` | Two-level Settings hub with widget preview, radar options, work thresholds and theme sync |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/minis-weather

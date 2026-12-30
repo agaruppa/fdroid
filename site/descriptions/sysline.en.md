@@ -23,15 +23,6 @@ Pair it with Minis Launcher and SysLine automatically mirrors both the launcher'
 - Live System Info window showing RAM/ZRAM breakdown, per-core CPU frequencies, battery voltage/current/wattage/health, and storage
 - Configurable single-tap action (open System Info, refresh, open settings, or launch any app); double tap and right edge open settings
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-widget-home.png` | Compact live system-stats widget seamlessly integrated into the home screen |
-| `screenshots/02-settings-preview.png` | Settings hub with real-time widget preview and quick access to System Info |
-| `screenshots/03-system-info.png` | Live System Info window: RAM/ZRAM, per-core CPU, battery health, power & storage |
-| `screenshots/04-appearance.png` | Appearance controls: bundled & Minis Launcher fonts, text size, shift, alignment and theme |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/sysline

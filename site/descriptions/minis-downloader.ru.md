@@ -23,15 +23,6 @@ Minis Downloader (DM) — свободный менеджер загрузок �
 - Фирменный двухуровневый центр настроек Minis App Suite со светлой, тёмной и AMOLED-темами и монохромной иконкой Material You
 - 100% открытый код под GNU GPL-3.0-only без рекламы и телеметрии
 
-## Скриншоты
-
-| Файл | Описание |
-|---|---|
-| `screenshots/01-add-download.png` | Диалог добавления загрузки с автоопределением размера, выбором SAF-папки и опциями |
-| `screenshots/02-categories.png` | Фильтрация по категориям (документы, видео, APK, архивы), статусу и сортировке |
-| `screenshots/03-settings.png` | Единый центр настроек Minis с индикатором активного MCP & Agent API |
-| `screenshots/04-mcp-api.png` | Удалённое управление для ИИ-агентов через локальный HTTP JSON / MCP API с Bearer-токеном |
-
 ## Скачать и ссылки
 
 - **Репозиторий GitHub:** https://github.com/agaruppa/minis-downloader

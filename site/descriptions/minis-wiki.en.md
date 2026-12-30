@@ -23,16 +23,6 @@ Need Russian translations offline? Minis Wiki optionally downloads compact ONNX 
 - One-line 4×1 search widget tailored for the Minis Launcher carousel + automatic Minis Launcher theme sync (Light / Dark / AMOLED Slate)
 - Local folder APK self-updater, 2-level Settings hub, and 100% open-source GPL-3.0-only codebase
 
-## Screenshots
-
-| Screen | Description |
-|---|---|
-| `screenshots/01-library.png` | Local ZIM library overview with instant volume filters and search bar |
-| `screenshots/02-search.png` | Instant 100% offline full-text search across multiple ZIM archives |
-| `screenshots/03-article.png` | Clean offline article reader with embedded images and one-tap neural translation |
-| `screenshots/04-catalog.png` | Built-in Kiwix OPDS catalog with direct handoff to Minis Downloader |
-| `screenshots/05-settings.png` | Unified Settings hub: reading appearance, ZIM library, ONNX translation and MCP server |
-
 ## Download & Links
 
 - **GitHub Repository:** https://github.com/agaruppa/minis-wiki
