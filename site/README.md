@@ -1,12 +1,23 @@
-# site/ — source of the Minis App Suite catalogue page
+# site/ — source of the Minis App Suite showcase
 
-Everything in the published page is generated from the files in this directory.
+Everything in the published pages is generated from the files in this directory.
+
+Published structure (GitHub Pages, branch `gh-pages`):
+
+| path | role |
+|---|---|
+| `index.html` | showcase landing page: hero, 8 app tiles, “How to install” |
+| `<slug>/index.html` | one page per app: gallery, description, links, other apps |
+| `style.css` | shared stylesheet (dark theme by default, light on toggle) |
+| `fonts/` | self-hosted Inter (woff2, OFL — see `fonts/Inter-LICENSE.txt`) |
+| `assets/{icons,thumbs,screens}` | icons, 360px thumbs, 720px screenshots |
+| `repo/`, `obtainium.json`, `README.md`, `test/` | F-Droid repo and other non-generated files |
 
 | file | role |
 |---|---|
 | `index.json` | catalogue data: suite header, the 8 apps, their links, versions, categories, screenshot list with captions (EN/RU) |
 | `descriptions/<slug>.en.md`, `<slug>.ru.md` | full app descriptions (Markdown) |
-| `build.py` | generates `../index.html` from `index.json` + `descriptions/` (stdlib only) |
+| `build.py` | generates `../index.html` and `../<slug>/index.html` from `index.json` + `descriptions/` (stdlib only) |
 | `make_assets.py` | builds `../assets/{icons,thumbs,screens}` from a content pack (needs Pillow) |
 | `icons/<slug>.png` | icon overrides: used instead of the pack icon when present |
 
@@ -14,11 +25,13 @@ Everything in the published page is generated from the files in this directory.
 
 ```sh
 cd ~/fdroid-pages
-python3 site/build.py            # writes ./index.html
-python3 site/build.py --check    # exit 0 if index.html is already up to date
+python3 site/build.py            # writes ./index.html and ./<slug>/index.html
+python3 site/build.py --check    # exit 0 if every generated page is already up to date
 ```
 
-The script is deterministic: running it twice gives a byte-identical `index.html`.
+The script is deterministic: running it twice gives byte-identical pages. The hero
+screenshot is the first screenshot of the app named in `suite.featured` (falling back to
+the first app by `order`); add that key to `site/index.json` to change it.
 
 ## Updating versions / adding an app
 
@@ -33,9 +46,9 @@ versions stay in sync after a repo publish.
 
 ## What the generator does with the Markdown
 
-* `## Summary` / `## Краткое описание` becomes the visible lede of the card.
-* `## Overview`, `## Key Features`, `## Technical Details` (and the RU twins) go into
-  the collapsible “Full description” block.
+* `## Summary` / `## Краткое описание` becomes the lede paragraph of the app page.
+* `## Overview`, `## Key Features`, `## Technical Details` (and the RU twins) become the
+  description sections of the app page.
 * `## Screenshots` and `## Download & Links` are dropped: the card shows the gallery with
   captions and the link buttons instead. That also keeps screenshots that are deliberately
   **not** published (see below) out of the page text.

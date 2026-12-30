@@ -1,686 +1,224 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en" data-theme="auto"
+<html lang="en" data-lang="en" data-theme="dark"
       data-title-en="Minis App Suite — free, private, open-source Android apps" data-title-ru="Minis App Suite — бесплатные приватные Android-приложения с открытым кодом"
       data-desc-en="Minis App Suite: eight free GPL-3.0 Android apps by agaruppa — launcher, weather, news, wiki, CRM, sync, download manager and system widget. No ads, no trackers. Install from the personal F-Droid repository." data-desc-ru="Minis App Suite: восемь бесплатных Android-приложений под GPL-3.0 от agaruppa — лаунчер, погода, новости, вики, CRM, синхронизация, менеджер загрузок и системный виджет. Без рекламы и слежки. Установка из личного F-Droid репозитория.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
 <title>Minis App Suite — free, private, open-source Android apps</title>
 <meta name="description" content="Minis App Suite: eight free GPL-3.0 Android apps by agaruppa — launcher, weather, news, wiki, CRM, sync, download manager and system widget. No ads, no trackers. Install from the personal F-Droid repository.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Minis App Suite — free, private, open-source Android apps">
 <meta property="og:description" content="Minis App Suite: eight free GPL-3.0 Android apps by agaruppa — launcher, weather, news, wiki, CRM, sync, download manager and system widget. No ads, no trackers. Install from the personal F-Droid repository.">
+<link rel="preload" href="fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="assets/icons/minis-launcher.png">
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("minis-suite-theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);var l=localStorage.getItem("minis-suite-lang");if(l==="ru"||l==="en"){d.setAttribute("data-lang",l);d.setAttribute("lang",l);}}catch(e){}})();</script>
 </head>
 <body>
 <a class="skip" href="#apps"><span data-en="Skip to the app list" data-ru="Перейти к списку приложений">Skip to the app list</span></a>
-
-<header class="hero">
-  <div class="hero-top">
-    <h1>Minis App Suite</h1>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Minis App Suite</span>
+    </a>
     <div class="tools">
-      <nav class="lang" id="lang-switch" hidden aria-label="Language / Язык">
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+      <nav class="seg" id="lang-switch" aria-label="Language / Язык">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
       </nav>
-      <button type="button" class="theme-btn" id="theme-toggle" hidden aria-label="Toggle dark theme" data-aria-en="Toggle dark theme" data-aria-ru="Переключить тёмную тему" title="Light / dark theme" data-title-en="Light / dark theme" data-title-ru="Светлая / тёмная тема">
-        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.34-.02-.67-.05-1A7 7 0 0 1 12 3z"/></svg>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light theme" data-aria-en="Switch to light theme" data-aria-ru="Переключить на светлую тему" title="Light / dark theme" data-title-en="Light / dark theme" data-title-ru="Светлая / тёмная тема">
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.34-.02-.67-.05-1A7 7 0 0 1 12 3z"/></svg><svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></g></svg>
       </button>
     </div>
   </div>
-  <p class="lead"><span data-en="Fast, private, 100% open-source Android apps in a unified minimalist style" data-ru="Быстрые, приватные и полностью открытые Android-приложения в едином минималистичном стиле">Fast, private, 100% open-source Android apps in a unified minimalist style</span></p>
-  <p class="suite-desc"><span data-en="Minis App Suite is a cohesive collection of free, non-commercial, GPL-3.0-only Android applications created by agaruppa. Every app shares a clean minimalist design, two-level Settings hub, Light/Dark/AMOLED themes synchronized with Minis Launcher, Material You monochrome icons, zero ads, and zero telemetry — with native local MCP servers in key apps for seamless AI agent integration." data-ru="Minis App Suite — единая коллекция бесплатных некоммерческих Android-приложений с открытым исходным кодом (GPL-3.0-only) от agaruppa. Все приложения объединены общим лаконичным дизайном, двухуровневым центром настроек, синхронизацией темы Light/Dark/AMOLED с Minis Launcher, монохромными иконками Material You, отсутствием рекламы и слежки, а ключевые приложения оснащены встроенными локальными MCP-серверами для работы с ИИ-агентами.">Minis App Suite is a cohesive collection of free, non-commercial, GPL-3.0-only Android applications created by agaruppa. Every app shares a clean minimalist design, two-level Settings hub, Light/Dark/AMOLED themes synchronized with Minis Launcher, Material You monochrome icons, zero ads, and zero telemetry — with native local MCP servers in key apps for seamless AI agent integration.</span></p>
-  <ul class="badges">
-    <li class="badge badge-accent"><span data-en="no ads · no trackers" data-ru="без рекламы и слежки">no ads · no trackers</span></li>
-    <li class="badge"><span data-en="8 apps" data-ru="приложений: 8">8 apps</span></li>
-    <li class="badge"><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GPL-3.0-only</a></li>
-    <li class="badge"><span data-en="100% open source" data-ru="100% открытый код">100% open source</span></li>
-  </ul>
-  <nav class="hero-links" aria-label="Links / Ссылки">
-    <a href="https://github.com/agaruppa" target="_blank" rel="noopener"><span data-en="GitHub profile" data-ru="Профиль GitHub">GitHub profile</span></a>
-    <a href="https://agaruppa.github.io/fdroid/" target="_blank" rel="noopener"><span data-en="F-Droid landing page" data-ru="F-Droid страница">F-Droid landing page</span></a>
-    <a href="https://github.com/agaruppa/fdroid" target="_blank" rel="noopener"><span data-en="Site &amp;amp; repo source" data-ru="Исходники сайта и репо">Site &amp; repo source</span></a>
-  </nav>
-  <div class="addbox">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="qr" href="repo/index.png" title="Repository QR code" data-title-en="Repository QR code" data-title-ru="QR-код репозитория">
-      <img src="repo/index.png" width="150" height="150" alt="QR code: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" data-alt-en="QR code: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" data-alt-ru="QR-код: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF">
-    </a>
-  </div>
-  <p class="hint"><span data-en="The button opens F-Droid on your phone. The QR code can be scanned in F-Droid: &lt;b&gt;Settings → Repositories → Scan QR&lt;/b&gt;." data-ru="Кнопка открывает F-Droid на телефоне. QR можно отсканировать в F-Droid: &lt;b&gt;Настройки → Репозитории → Сканировать QR&lt;/b&gt;.">The button opens F-Droid on your phone. The QR code can be scanned in F-Droid: <b>Settings → Repositories → Scan QR</b>.</span></p>
 </header>
 
 <main>
-<aside class="notice" role="note">
-  <p><span data-en="These apps are free and non-commercial — I only wanted to share them. They are not in the official F-Droid catalog: it requires at least six months of public development, and I am not playing that game. They are distributed only from my repository: install from there if you want them, or just move on." data-ru="Приложения бесплатные, сделаны не для заработка — я просто хотел ими поделиться. В официальный каталог F-Droid они не попали: там требуют минимум полгода публичной разработки, а в эти игры я не играю. Приложения распространяются только из моего репозитория: кто хочет — ставит оттуда, кому не подходит — проходит мимо.">These apps are free and non-commercial — I only wanted to share them. They are not in the official F-Droid catalog: it requires at least six months of public development, and I am not playing that game. They are distributed only from my repository: install from there if you want them, or just move on.</span></p>
-</aside>
-
-<section class="steps" aria-labelledby="howto">
-  <h2 id="howto"><span data-en="How to install — three steps" data-ru="Как установить — три шага">How to install — three steps</span></h2>
-  <ol>
-    <li><span data-en="&lt;b&gt;Add the repository.&lt;/b&gt; Tap the “Add to F-Droid” button on the phone with F-Droid installed — or scan the QR code in F-Droid: &lt;b&gt;Settings → Repositories → Scan QR&lt;/b&gt; (or manually: &lt;b&gt;Settings → Repositories → +&lt;/b&gt; and paste the address from “Technical details” below)." data-ru="&lt;b&gt;Добавьте репозиторий.&lt;/b&gt; Нажмите кнопку «Добавить в F-Droid» на телефоне с установленным F-Droid — или отсканируйте QR-код в F-Droid: &lt;b&gt;Настройки → Репозитории → Сканировать QR&lt;/b&gt; (либо вручную: &lt;b&gt;Настройки → Репозитории → +&lt;/b&gt; и вставьте адрес из раздела «Технические подробности» внизу)."><b>Add the repository.</b> Tap the “Add to F-Droid” button on the phone with F-Droid installed — or scan the QR code in F-Droid: <b>Settings → Repositories → Scan QR</b> (or manually: <b>Settings → Repositories → +</b> and paste the address from “Technical details” below).</span></li>
-    <li><span data-en="&lt;b&gt;Refresh the list.&lt;/b&gt; In F-Droid open the “Updates” tab and pull down — the repository refreshes and the apps appear in the list." data-ru="&lt;b&gt;Обновите список.&lt;/b&gt; В F-Droid откройте вкладку «Обновления» и потяните вниз — репозиторий обновится, приложения появятся в списке."><b>Refresh the list.</b> In F-Droid open the “Updates” tab and pull down — the repository refreshes and the apps appear in the list.</span></li>
-    <li><span data-en="&lt;b&gt;Install the app.&lt;/b&gt; Find the app in F-Droid and tap “Install”. After that, updates arrive as usual, together with your other repositories." data-ru="&lt;b&gt;Установите приложение.&lt;/b&gt; Найдите нужное приложение в F-Droid и нажмите «Установить». Дальше обновления будут приходить как обычно, вместе с остальными репозиториями."><b>Install the app.</b> Find the app in F-Droid and tap “Install”. After that, updates arrive as usual, together with your other repositories.</span></li>
-  </ol>
-  <p class="nofdroid"><span data-en="No F-Droid? The APK can be downloaded directly from GitHub:" data-ru="F-Droid нет? APK можно скачать напрямую с GitHub:">No F-Droid? The APK can be downloaded directly from GitHub:</span>
-    <a href="https://github.com/agaruppa/minis-launcher/releases/latest" target="_blank" rel="noopener">Minis Launcher</a>, <a href="https://github.com/agaruppa/minis-weather/releases/latest" target="_blank" rel="noopener">Minis Weather</a>, <a href="https://github.com/agaruppa/minisnews/releases/latest" target="_blank" rel="noopener">Minis News</a>, <a href="https://github.com/agaruppa/sysline/releases/latest" target="_blank" rel="noopener">SysLine</a>, <a href="https://github.com/agaruppa/minis-downloader/releases/latest" target="_blank" rel="noopener">Minis Downloader (DM)</a>, <a href="https://github.com/agaruppa/minis-wiki/releases/latest" target="_blank" rel="noopener">Minis Wiki</a>, <a href="https://github.com/agaruppa/minis-crm/releases/latest" target="_blank" rel="noopener">Minis CRM</a>, <a href="https://github.com/agaruppa/minis-sync/releases/latest" target="_blank" rel="noopener">Minis Sync</a>.
-    <span data-en="When installing an APK manually, Android will ask you to allow installation from that source." data-ru="При установке APK вручную Android попросит разрешить установку из этого источника." class="muted">When installing an APK manually, Android will ask you to allow installation from that source.</span>
-  </p>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><i aria-hidden="true"></i><span data-en="Open source · GPL-3.0-only · no ads" data-ru="Открытый код · GPL-3.0-only · без рекламы">Open source · GPL-3.0-only · no ads</span></p>
+      <h1 class="display"><span data-en="Eight apps,&lt;br&gt;one &lt;em&gt;quiet style&lt;/em&gt;." data-ru="Восемь приложений,&lt;br&gt;один &lt;em&gt;спокойный стиль&lt;/em&gt;.">Eight apps,<br>one <em>quiet style</em>.</span></h1>
+      <p class="lede"><span data-en="Fast, private, 100% open-source Android apps in a unified minimalist style" data-ru="Быстрые, приватные и полностью открытые Android-приложения в едином минималистичном стиле">Fast, private, 100% open-source Android apps in a unified minimalist style</span></p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
+        <a class="btn" href="#apps"><span data-en="Browse the apps" data-ru="Смотреть приложения">Browse the apps</span></a>
+      </div>
+      <ul class="facts">
+        <li><span data-en="8 apps" data-ru="приложений: 8">8 apps</span></li>
+        <li><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GPL-3.0-only</a></li>
+        <li><span data-en="no trackers" data-ru="без трекеров">no trackers</span></li>
+        <li><span data-en="install from F-Droid" data-ru="установка из F-Droid">install from F-Droid</span></li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <span class="glow" aria-hidden="true"></span>
+      <span class="phone hero-phone"><img src="assets/screens/minis-launcher-01.png" alt="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-alt-en="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-alt-ru="Главный экран: часы, погода, быстрые чипы, виджет SysLine и вертикальный список избранного" width="527" height="1200"></span>
+    </div>
+  </div>
 </section>
 
-<section id="apps" aria-labelledby="apps-title">
-  <h2 id="apps-title"><span data-en="Apps in this catalog" data-ru="Приложения в каталоге">Apps in this catalog</span></h2>
-  <ul class="app-index">
-    <li><a href="#minis-launcher">Minis Launcher</a></li>
-    <li><a href="#minis-weather">Minis Weather</a></li>
-    <li><a href="#minis-news">Minis News</a></li>
-    <li><a href="#sysline">SysLine</a></li>
-    <li><a href="#minis-downloader">Minis Downloader (DM)</a></li>
-    <li><a href="#minis-wiki">Minis Wiki</a></li>
-    <li><a href="#minis-crm">Minis CRM</a></li>
-    <li><a href="#minis-sync">Minis Sync</a></li>
-  </ul>
-
-<article class="app" id="minis-launcher" aria-labelledby="name-minis-launcher">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/minis-launcher.png" width="72" height="72" alt="Minis Launcher icon" data-alt-en="Minis Launcher icon" data-alt-ru="Иконка Minis Launcher">
-    <div class="app-title">
-      <h3 id="name-minis-launcher">Minis Launcher</h3>
-      <p class="pkg"><code>io.github.agaruppa.minislauncher</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.36 (37)</span></p>
+<section class="section" id="apps">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span data-en="Apps in the suite" data-ru="Приложения в наборе">Apps in the suite</span></h2>
+      <p><span data-en="Minis App Suite is a cohesive collection of free, non-commercial, GPL-3.0-only Android applications created by agaruppa. Every app shares a clean minimalist design, two-level Settings hub, Light/Dark/AMOLED themes synchronized with Minis Launcher, Material You monochrome icons, zero ads, and zero telemetry — with native local MCP servers in key apps for seamless AI agent integration." data-ru="Minis App Suite — единая коллекция бесплатных некоммерческих Android-приложений с открытым исходным кодом (GPL-3.0-only) от agaruppa. Все приложения объединены общим лаконичным дизайном, двухуровневым центром настроек, синхронизацией темы Light/Dark/AMOLED с Minis Launcher, монохромными иконками Material You, отсутствием рекламы и слежки, а ключевые приложения оснащены встроенными локальными MCP-серверами для работы с ИИ-агентами.">Minis App Suite is a cohesive collection of free, non-commercial, GPL-3.0-only Android applications created by agaruppa. Every app shares a clean minimalist design, two-level Settings hub, Light/Dark/AMOLED themes synchronized with Minis Launcher, Material You monochrome icons, zero ads, and zero telemetry — with native local MCP servers in key apps for seamless AI agent integration.</span></p>
+    </div>
+    <div class="grid">
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/minis-launcher.png" width="56" height="56" alt="Minis Launcher" data-alt-en="Minis Launcher icon" data-alt-ru="Иконка Minis Launcher">
+    <div class="card-title">
+      <h3>Minis Launcher</h3>
+      <p><span class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.36 (37)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>Launcher</li><li>Personalization</li></ul>
-  <p class="tagline"><span data-en="Minimalist, fast one-handed Android launcher" data-ru="Минималистичный и быстрый Android-лончер для управления одной рукой">Minimalist, fast one-handed Android launcher</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Lightweight Kotlin &amp; Jetpack Compose launcher with a vertical favorites list, GPU wave A–Z rail, ranked fuzzy search, widget carousel, folders, timeline, and system-wide theme sync for the Minis App Suite.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Лёгкий лончер на Kotlin и Jetpack Compose с вертикальным списком избранного, волновой шкалой A–Z, мгновенным нечётким поиском, каруселью виджетов, папками, таймлайном и синхронизацией темы со всеми приложениями Minis.</p>
-</div>
-<div class="shots" role="group" data-shots="minis-launcher">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-launcher-01.png" data-group="minis-launcher" data-cap-en="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-cap-ru="Главный экран: часы, погода, быстрые чипы, виджет SysLine и вертикальный список избранного">
-      <img src="assets/thumbs/minis-launcher-01.jpg" alt="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-alt-en="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-alt-ru="Главный экран: часы, погода, быстрые чипы, виджет SysLine и вертикальный список избранного" width="360" height="820" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-ru="Главный экран: часы, погода, быстрые чипы, виджет SysLine и вертикальный список избранного">Home screen with clock, weather, quick chips, SysLine widget and vertical favorites</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-launcher-02.png" data-group="minis-launcher" data-cap-en="Floating folder card with quick app access" data-cap-ru="Всплывающая карточка папки с быстрым доступом к приложениям">
-      <img src="assets/thumbs/minis-launcher-02.jpg" alt="Floating folder card with quick app access" data-alt-en="Floating folder card with quick app access" data-alt-ru="Всплывающая карточка папки с быстрым доступом к приложениям" width="360" height="820" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Floating folder card with quick app access" data-ru="Всплывающая карточка папки с быстрым доступом к приложениям">Floating folder card with quick app access</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-launcher-03.png" data-group="minis-launcher" data-cap-en="Instant ranked fuzzy search across apps, shortcuts and calculator" data-cap-ru="Мгновенный нечёткий поиск по приложениям, ярлыкам и встроенный калькулятор">
-      <img src="assets/thumbs/minis-launcher-03.jpg" alt="Instant ranked fuzzy search across apps, shortcuts and calculator" data-alt-en="Instant ranked fuzzy search across apps, shortcuts and calculator" data-alt-ru="Мгновенный нечёткий поиск по приложениям, ярлыкам и встроенный калькулятор" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Instant ranked fuzzy search across apps, shortcuts and calculator" data-ru="Мгновенный нечёткий поиск по приложениям, ярлыкам и встроенный калькулятор">Instant ranked fuzzy search across apps, shortcuts and calculator</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-launcher-04.png" data-group="minis-launcher" data-cap-en="Clean two-level Settings hub shared across the Minis App Suite" data-cap-ru="Чистый двухуровневый центр настроек в едином стиле Minis App Suite">
-      <img src="assets/thumbs/minis-launcher-04.jpg" alt="Clean two-level Settings hub shared across the Minis App Suite" data-alt-en="Clean two-level Settings hub shared across the Minis App Suite" data-alt-ru="Чистый двухуровневый центр настроек в едином стиле Minis App Suite" width="360" height="820" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Clean two-level Settings hub shared across the Minis App Suite" data-ru="Чистый двухуровневый центр настроек в едином стиле Minis App Suite">Clean two-level Settings hub shared across the Minis App Suite</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/minis-launcher/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-launcher" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-launcher/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>Minis Launcher is a fast, distraction-free home screen for Android designed around effortless one-handed use. Instead of cluttered grids of icons, it puts your favorite apps, folders, and a swipeable widget carousel right under your thumb, paired with a fluid GPU-accelerated A–Z wave rail and instant fuzzy search.</p>
-<p>It also serves as the visual hub of the Minis App Suite: other Minis apps (Weather, News, SysLine, Wiki, CRM, Sync) automatically synchronize their color palette, light/dark polarity, and custom font with Minis Launcher via its local theme provider. Built completely open source under GPL-3.0-only with zero ads, zero telemetry, and full local backup &amp; restore.</p>
-<h4>Key Features</h4>
-<ul><li>Vertical favorites list &amp; GPU wave A–Z rail with letter magnification, haptic ticks, and left-hand mode</li><li>Instant fuzzy search with diacritic-aware matching, frequent results, app shortcuts, built-in calculator, and optional contacts/web handoff</li><li>Swipeable Android widget carousel, custom .ttf/.otf fonts, clock styles, calendar &amp; to-do timeline, and bottom media dock</li><li>Floating folder cards, pinned shortcuts, per-app icon overrides, built-in Outline icon pack, and external icon pack (appfilter.xml) support</li><li>Privacy-first in-memory notification badges and inline previews (zero disk persistence) plus dedicated Work Profile &amp; Private Space sections</li><li>Theme &amp; font export provider for all Minis App Suite apps, full local JSON backup &amp; restore, and 5 UI languages (EN, RU, IT, ES, PT-BR)</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>io.github.agaruppa.minislauncher</code></li><li><strong>Latest Version:</strong> <code>1.0.36</code> (versionCode <code>37</code>)</li><li><strong>Minimum Android:</strong> Android 8.0+ (API 26)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> Launcher, Personalization</li><li><strong>Tech Stack:</strong> Kotlin, Jetpack Compose, Material 3, Room, Hilt</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>Minis Launcher — быстрый и лаконичный домашний экран для Android, созданный для комфортной работы одной рукой. Вместо перегруженных сеток иконок он размещает избранные приложения, папки и свайпаемую карусель виджетов прямо под большим пальцем, дополняя их плавной GPU-анимацией алфавитной шкалы A–Z и мгновенным поиском.</p>
-<p>Лончер также выступает единым центром оформления экосистемы Minis App Suite: остальные приложения (Weather, News, SysLine, Wiki, CRM, Sync) автоматически подхватывают его цветовую палитру, светлый/тёмный режим и выбранный шрифт через локальный ContentProvider. Полностью открытый код под лицензией GPL-3.0-only, без рекламы, аналитики и слежки.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>Вертикальный список приложений и волновая алфавитная шкала A–Z с увеличением букв под пальцем, тактильной отдачей и режимом для левши</li><li>Мгновенный нечёткий поиск по приложениям и ярлыкам с учётом раскладки/диакритики, частыми запросами, встроенным калькулятором и поиском в вебе</li><li>Карусель Android-виджетов, загрузка своих шрифтов .ttf/.otf, настраиваемые часы, календарь и таймлайн задач, нижний медиа-док</li><li>Всплывающие карточки папок, встроенный минималистичный пакет контурных иконок Outline и поддержка сторонних icon pack (appfilter.xml)</li><li>Приватные счётчики и встроенные превью уведомлений только в оперативной памяти (без записи на диск), отдельные секции Work Profile и Private Space</li><li>Синхронизация темы и шрифта со всей линейкой Minis App Suite, локальный бэкап и восстановление настроек, 5 языков интерфейса (EN, RU, IT, ES, PT-BR)</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>io.github.agaruppa.minislauncher</code></li><li><strong>Актуальная версия:</strong> <code>1.0.36</code> (versionCode <code>37</code>)</li><li><strong>Минимальный Android:</strong> Android 8.0+ (API 26)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> Launcher, Personalization</li><li><strong>Технологии:</strong> Kotlin, Jetpack Compose, Material 3, Room, Hilt</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="Minimalist, fast one-handed Android launcher" data-ru="Минималистичный и быстрый Android-лончер для управления одной рукой">Minimalist, fast one-handed Android launcher</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/minis-launcher-01.jpg" alt="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-alt-en="Home screen with clock, weather, quick chips, SysLine widget and vertical favorites" data-alt-ru="Главный экран: часы, погода, быстрые чипы, виджет SysLine и вертикальный список избранного" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-launcher-02.jpg" alt="Floating folder card with quick app access" data-alt-en="Floating folder card with quick app access" data-alt-ru="Всплывающая карточка папки с быстрым доступом к приложениям" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-launcher-03.jpg" alt="Instant ranked fuzzy search across apps, shortcuts and calculator" data-alt-en="Instant ranked fuzzy search across apps, shortcuts and calculator" data-alt-ru="Мгновенный нечёткий поиск по приложениям, ярлыкам и встроенный калькулятор" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="minis-launcher/" aria-label="Minis Launcher — open the app page" data-aria-en="Minis Launcher — open the app page — open the app page" data-aria-ru="Minis Launcher — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
-
-<article class="app" id="minis-weather" aria-labelledby="name-minis-weather">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/minis-weather.png" width="72" height="72" alt="Minis Weather icon" data-alt-en="Minis Weather icon" data-alt-ru="Иконка Minis Weather">
-    <div class="app-title">
-      <h3 id="name-minis-weather">Minis Weather</h3>
-      <p class="pkg"><code>com.minis.weather</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="com.minis.weather">1.0.28 (29)</span></p>
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/minis-weather.png" width="56" height="56" alt="Minis Weather" data-alt-en="Minis Weather icon" data-alt-ru="Иконка Minis Weather">
+    <div class="card-title">
+      <h3>Minis Weather</h3>
+      <p><span class="ver-num" data-pkg="com.minis.weather">1.0.28 (29)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>Weather</li><li>Navigation</li></ul>
-  <p class="tagline"><span data-en="Open-source weather with interactive 10-day charts, live GeoMet radar &amp;amp; ECCC alerts" data-ru="Погода с открытым кодом: интерактивные графики на 10 дней, радар GeoMet и предупреждения ECCC">Open-source weather with interactive 10-day charts, live GeoMet radar &amp; ECCC alerts</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Fast, zero-bloat Android weather app powered by Open-Meteo and Environment Canada (ECCC): interactive multi-day charts, visual gauges, animated radar layers, outdoor work windows, and a customizable home-screen widget.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Быстрое погодное приложение на открытых данных Open-Meteo и Environment Canada (ECCC): интерактивные графики, визуальные датчики, анимированный радар осадков, окна для работ на улице и настраиваемый виджет.</p>
-</div>
-<div class="shots" role="group" data-shots="minis-weather">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-weather-01.png" data-group="minis-weather" data-cap-en="Current weather, hourly strip, outside work window indicator and 10-day forecast" data-cap-ru="Текущая погода, почасовой прогноз, окно для наружных работ и прогноз на 10 дней">
-      <img src="assets/thumbs/minis-weather-01.jpg" alt="Current weather, hourly strip, outside work window indicator and 10-day forecast" data-alt-en="Current weather, hourly strip, outside work window indicator and 10-day forecast" data-alt-ru="Текущая погода, почасовой прогноз, окно для наружных работ и прогноз на 10 дней" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Current weather, hourly strip, outside work window indicator and 10-day forecast" data-ru="Текущая погода, почасовой прогноз, окно для наружных работ и прогноз на 10 дней">Current weather, hourly strip, outside work window indicator and 10-day forecast</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-weather-02.png" data-group="minis-weather" data-cap-en="Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data" data-cap-ru="Визуальные датчики: дуга солнца, фаза луны, шкала УФ, барометр и официальная сводка ECCC">
-      <img src="assets/thumbs/minis-weather-02.jpg" alt="Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data" data-alt-en="Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data" data-alt-ru="Визуальные датчики: дуга солнца, фаза луны, шкала УФ, барометр и официальная сводка ECCC" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data" data-ru="Визуальные датчики: дуга солнца, фаза луны, шкала УФ, барометр и официальная сводка ECCC">Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-weather-03.png" data-group="minis-weather" data-cap-en="Interactive multi-day charts for temperature, feels like, wind, precipitation and UV" data-cap-ru="Интерактивные графики по дням: температура, ощущения, ветер, осадки и УФ-индекс">
-      <img src="assets/thumbs/minis-weather-03.jpg" alt="Interactive multi-day charts for temperature, feels like, wind, precipitation and UV" data-alt-en="Interactive multi-day charts for temperature, feels like, wind, precipitation and UV" data-alt-ru="Интерактивные графики по дням: температура, ощущения, ветер, осадки и УФ-индекс" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Interactive multi-day charts for temperature, feels like, wind, precipitation and UV" data-ru="Интерактивные графики по дням: температура, ощущения, ветер, осадки и УФ-индекс">Interactive multi-day charts for temperature, feels like, wind, precipitation and UV</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-weather-04.png" data-group="minis-weather" data-cap-en="Live ECCC GeoMet animated radar and weather map layers with point inspection" data-cap-ru="Живой анимированный радар осадков ECCC GeoMet и погодные слои карты">
-      <img src="assets/thumbs/minis-weather-04.jpg" alt="Live ECCC GeoMet animated radar and weather map layers with point inspection" data-alt-en="Live ECCC GeoMet animated radar and weather map layers with point inspection" data-alt-ru="Живой анимированный радар осадков ECCC GeoMet и погодные слои карты" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Live ECCC GeoMet animated radar and weather map layers with point inspection" data-ru="Живой анимированный радар осадков ECCC GeoMet и погодные слои карты">Live ECCC GeoMet animated radar and weather map layers with point inspection</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-weather-05.png" data-group="minis-weather" data-cap-en="Two-level Settings hub with widget preview, radar options, work thresholds and theme sync" data-cap-ru="Двухуровневые настройки с превью виджета, параметрами радара, порогами ветра и синхронизацией темы">
-      <img src="assets/thumbs/minis-weather-05.jpg" alt="Two-level Settings hub with widget preview, radar options, work thresholds and theme sync" data-alt-en="Two-level Settings hub with widget preview, radar options, work thresholds and theme sync" data-alt-ru="Двухуровневые настройки с превью виджета, параметрами радара, порогами ветра и синхронизацией темы" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Two-level Settings hub with widget preview, radar options, work thresholds and theme sync" data-ru="Двухуровневые настройки с превью виджета, параметрами радара, порогами ветра и синхронизацией темы">Two-level Settings hub with widget preview, radar options, work thresholds and theme sync</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/minis-weather/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-weather" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-weather/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>Minis Weather delivers detailed, accurate weather forecasting with a crisp, unified Minis App Suite interface and zero ads or accounts. Built directly on the Android SDK without heavy third-party frameworks, it opens instantaneously and stays light on battery and storage (~2.7 MB).</p>
-<p>Worldwide forecasts come from Open-Meteo, while Canadian locations automatically gain official Environment and Climate Change Canada (ECCC) weather alerts, citypage station forecasts, AQHI air quality, and animated GeoMet WMS radar with 1-hour precipitation extrapolation, wind, gusts, lightning density, and alert polygons. Includes configurable outdoor/roofing work windows based on gust and rain thresholds.</p>
-<h4>Key Features</h4>
-<ul><li>10-day forecast and interactive touch charts for temperature, feels like, wind &amp; gusts, precipitation, UV, humidity, dew point, pressure, and visibility</li><li>Visual gauges: solar arc (sunrise/sunset), moon phase, circular barometer with trend, UV/AQHI spectrum bars, and wind compass</li><li>Live ECCC GeoMet WMS radar &amp; map layers (rain/snow radar with 1h forecast extrapolation, wind, gusts, precip, lightning, alerts) + tap-to-inspect point values</li><li>Official Environment Canada (ECCC) weather alert banners with full details and nearest station bulletins alongside worldwide Open-Meteo coverage</li><li>Configurable Outside Work Windows (gust &amp; precipitation probability thresholds) plus upcoming rain notifications</li><li>SysLine-style customizable home-screen widget with live preview, scalable Manila-style condition icons, Canadian metric / US imperial units, and automatic Minis Launcher theme sync</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>com.minis.weather</code></li><li><strong>Latest Version:</strong> <code>1.0.28</code> (versionCode <code>29</code>)</li><li><strong>Minimum Android:</strong> Android 8.0+ (API 26)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> Weather, Navigation</li><li><strong>Tech Stack:</strong> Pure Java / Android SDK (no Gradle, zero trackers), Leaflet 1.9.4, Open-Meteo &amp; ECCC GeoMet APIs</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>Minis Weather сочетает подробные метеоданные с лаконичным интерфейсом в стиле Minis App Suite — без рекламы, подписок и аккаунтов. Приложение собрано напрямую на Android SDK без тяжёлых фреймворков, мгновенно запускается и занимает всего ~2,7 МБ.</p>
-<p>Прогноз по всему миру поступает из Open-Meteo, а для Канады дополнительно загружаются официальные предупреждения Environment and Climate Change Canada (ECCC), сводки ближайшей метеостанции, индекс качества воздуха AQHI и живой радар ECCC GeoMet WMS с прогнозом осадков на час вперёд, слоями ветра, порывов, молний и полигонами предупреждений. Встроен расчёт «окон для наружных работ» по допустимым порогам порывов ветра и осадков.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>Прогноз на 10 дней и интерактивные графики (температура, ощущается как, ветер и порывы, осадки, УФ-индекс, влажность, точка росы, давление, видимость)</li><li>Визуальные датчики: солнечная дуга (восход/закат), фаза луны, круговой барометр с трендом, шкалы УФ/AQHI и компас ветра</li><li>Живой радар ECCC GeoMet WMS на OpenStreetMap/Leaflet: дождь и снег с прогнозом +1 ч, ветер, порывы, осадки, молнии, предупреждения и значение в точке по тапу</li><li>Официальные предупреждения и прогнозы Environment Canada (ECCC) для Канады и глобальный прогноз Open-Meteo для любых городов мира</li><li>Плашка «Окна для работы на улице» с настраиваемыми порогами порывов ветра и вероятности дождя, плюс уведомления о приближающихся осадках</li><li>Настраиваемый виджет рабочего стола с живым превью, цветными иконками, переключением метрических/имперских единиц и автосинхронизацией темы с Minis Launcher</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>com.minis.weather</code></li><li><strong>Актуальная версия:</strong> <code>1.0.28</code> (versionCode <code>29</code>)</li><li><strong>Минимальный Android:</strong> Android 8.0+ (API 26)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> Weather, Navigation</li><li><strong>Технологии:</strong> Pure Java / Android SDK (no Gradle, zero trackers), Leaflet 1.9.4, Open-Meteo &amp; ECCC GeoMet APIs</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="Open-source weather with interactive 10-day charts, live GeoMet radar &amp;amp; ECCC alerts" data-ru="Погода с открытым кодом: интерактивные графики на 10 дней, радар GeoMet и предупреждения ECCC">Open-source weather with interactive 10-day charts, live GeoMet radar &amp; ECCC alerts</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/minis-weather-01.jpg" alt="Current weather, hourly strip, outside work window indicator and 10-day forecast" data-alt-en="Current weather, hourly strip, outside work window indicator and 10-day forecast" data-alt-ru="Текущая погода, почасовой прогноз, окно для наружных работ и прогноз на 10 дней" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-weather-02.jpg" alt="Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data" data-alt-en="Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data" data-alt-ru="Визуальные датчики: дуга солнца, фаза луны, шкала УФ, барометр и официальная сводка ECCC" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-weather-03.jpg" alt="Interactive multi-day charts for temperature, feels like, wind, precipitation and UV" data-alt-en="Interactive multi-day charts for temperature, feels like, wind, precipitation and UV" data-alt-ru="Интерактивные графики по дням: температура, ощущения, ветер, осадки и УФ-индекс" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="minis-weather/" aria-label="Minis Weather — open the app page" data-aria-en="Minis Weather — open the app page — open the app page" data-aria-ru="Minis Weather — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
-
-<article class="app" id="minis-news" aria-labelledby="name-minis-news">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/minis-news.png" width="72" height="72" alt="Minis News icon" data-alt-en="Minis News icon" data-alt-ru="Иконка Minis News">
-    <div class="app-title">
-      <h3 id="name-minis-news">Minis News</h3>
-      <p class="pkg"><code>io.github.agaruppa.minisnews</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="io.github.agaruppa.minisnews">0.1.9 (10)</span></p>
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/minis-news.png" width="56" height="56" alt="Minis News" data-alt-en="Minis News icon" data-alt-ru="Иконка Minis News">
+    <div class="card-title">
+      <h3>Minis News</h3>
+      <p><span class="ver-num" data-pkg="io.github.agaruppa.minisnews">0.1.9 (10)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>News &amp; Magazines</li><li>Reading</li></ul>
-  <p class="tagline"><span data-en="Magazine-style RSS/Atom reader with full-text extraction and AI translation" data-ru="Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом">Magazine-style RSS/Atom reader with full-text extraction and AI translation</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Clean, Flipboard-inspired offline RSS &amp; Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor &amp; ad stripper, AI translation, FTS4 full-text search, OPML sync, and fullscreen reading.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Чистый оффлайн RSS/Atom-ридер в стиле Flipboard на Jetpack Compose: журнальная сетка, встроенный экстрактор полного текста и чистка от рекламы, ИИ-перевод, полнотекстовый поиск FTS4, OPML и полноэкранный режим.</p>
-</div>
-<div class="shots" role="group" data-shots="minis-news">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-news-01.png" data-group="minis-news" data-cap-en="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-cap-ru="Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой">
-      <img src="assets/thumbs/minis-news-01.jpg" alt="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-alt-en="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-alt-ru="Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-ru="Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой">Flipboard-inspired magazine layout with hero stories and two-column image cards</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-news-02.png" data-group="minis-news" data-cap-en="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-cap-ru="Чистая читалка полного текста статей с переводом и очисткой в одно нажатие">
-      <img src="assets/thumbs/minis-news-02.jpg" alt="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-alt-en="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-alt-ru="Чистая читалка полного текста статей с переводом и очисткой в одно нажатие" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Distraction-free full-text article reader with one-tap AI translation &amp;amp; cleanup" data-ru="Чистая читалка полного текста статей с переводом и очисткой в одно нажатие">Distraction-free full-text article reader with one-tap AI translation &amp; cleanup</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-news-03.png" data-group="minis-news" data-cap-en="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-cap-ru="Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML">
-      <img src="assets/thumbs/minis-news-03.jpg" alt="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-alt-en="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-alt-ru="Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-ru="Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML">Folders, RSS/Atom feed management, daily quotas and OPML import/export</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-news-04.png" data-group="minis-news" data-cap-en="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-cap-ru="Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап">
-      <img src="assets/thumbs/minis-news-04.jpg" alt="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-alt-en="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-alt-ru="Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-ru="Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап">Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/minisnews/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minisnews" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minisnews/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>Minis News is a modern, self-contained RSS 2.0 / Atom 1.0 / RDF reader designed for fast, pleasant daily reading without third-party cloud accounts. Its magazine view highlights rich cover imagery in a clean Material 3 layout with dynamic Material You colors or automatic Minis Launcher theme sync.</p>
-<p>Under the hood, Minis News pairs an 8-thread OkHttp feed refresher (with ETag/304 caching and automatic feed discovery from site URLs) with a custom in-app full-text extractor, rule-based ad stripper, and optional one-pass AI translation &amp; article cleanup via any OpenAI-compatible provider.</p>
-<h4>Key Features</h4>
-<ul><li>Magazine, card, and compact layouts with customizable corner radius, day grouping, unread/starred filters, and per-feed daily quotas</li><li>Built-in full-text article extractor and ad stripper (jsoup) plus true fullscreen reading mode and configurable swipe gestures</li><li>One-tap AI translation &amp; cleanup for headlines and full articles using configurable OpenAI-compatible endpoints and models</li><li>Instant offline SQLite FTS4 full-text search with feed, folder, starred, and date filters plus saved searches</li><li>Full OPML import/export (from file or clipboard), folder organization, WorkManager background refresh, and Markdown article export</li><li>Material You dynamic palette &amp; Minis Launcher theme sync, JSON settings backup, and zero tracking</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>io.github.agaruppa.minisnews</code></li><li><strong>Latest Version:</strong> <code>0.1.9</code> (versionCode <code>10</code>)</li><li><strong>Minimum Android:</strong> Android 11+ (API 30)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> News &amp; Magazines, Reading</li><li><strong>Tech Stack:</strong> Kotlin, Jetpack Compose, Material 3, Room + FTS4, OkHttp, Coil 3, jsoup</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>Minis News — современный автономный ридер RSS 2.0 / Atom 1.0 / RDF для комфортного чтения новостей без сторонних облачных сервисов и аккаунтов. Журнальная вёрстка подчёркивает иллюстрации и заголовки в чистом стиле Material 3 с поддержкой динамической палитры Material You и синхронизации темы с Minis Launcher.</p>
-<p>Внутри работают 8-поточный загрузчик лент на OkHttp (с ETag/304 и автопоиском RSS по адресу сайта), собственный экстрактор полного текста статей, модуль очистки от рекламных блоков и опциональный ИИ-перевод с очисткой текста в один проход через любой OpenAI-совместимый API.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>Журнальный, карточный и компактный режимы ленты, группировка по дням, фильтры «Все / Непрочитанные / Звёзды» и дневные квоты для каналов</li><li>Собственный экстрактор полного текста статей и чистка от рекламы, настоящий полноэкранный режим и настраиваемые жесты в списке и читалке</li><li>ИИ-перевод и ИИ-очистка заголовков и статей в одно нажатие с выбором провайдера, модели и собственного OpenAI-совместимого адреса</li><li>Мгновенный оффлайн-поиск по всей базе (SQLite FTS4) с фильтрами по папке, каналу, звёздам и периоду, а также сохранённые поиски</li><li>Импорт и экспорт подписок OPML (из файла или буфера обмена), папки, фоновое автообновление через WorkManager и экспорт статей в Markdown</li><li>Динамические цвета Material You, синхронизация темы с Minis Launcher, JSON-бэкап настроек и полное отсутствие рекламы и трекеров</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>io.github.agaruppa.minisnews</code></li><li><strong>Актуальная версия:</strong> <code>0.1.9</code> (versionCode <code>10</code>)</li><li><strong>Минимальный Android:</strong> Android 11+ (API 30)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> News &amp; Magazines, Reading</li><li><strong>Технологии:</strong> Kotlin, Jetpack Compose, Material 3, Room + FTS4, OkHttp, Coil 3, jsoup</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="Magazine-style RSS/Atom reader with full-text extraction and AI translation" data-ru="Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом">Magazine-style RSS/Atom reader with full-text extraction and AI translation</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/minis-news-01.jpg" alt="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-alt-en="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-alt-ru="Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-news-02.jpg" alt="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-alt-en="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-alt-ru="Чистая читалка полного текста статей с переводом и очисткой в одно нажатие" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-news-03.jpg" alt="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-alt-en="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-alt-ru="Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="minis-news/" aria-label="Minis News — open the app page" data-aria-en="Minis News — open the app page — open the app page" data-aria-ru="Minis News — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
-
-<article class="app" id="sysline" aria-labelledby="name-sysline">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/sysline.png" width="72" height="72" alt="SysLine icon" data-alt-en="SysLine icon" data-alt-ru="Иконка SysLine">
-    <div class="app-title">
-      <h3 id="name-sysline">SysLine</h3>
-      <p class="pkg"><code>com.minis.sysline</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="com.minis.sysline">4.8 (12)</span></p>
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/sysline.png" width="56" height="56" alt="SysLine" data-alt-en="SysLine icon" data-alt-ru="Иконка SysLine">
+    <div class="card-title">
+      <h3>SysLine</h3>
+      <p><span class="ver-num" data-pkg="com.minis.sysline">4.8 (12)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>System</li><li>Widgets</li></ul>
-  <p class="tagline"><span data-en="Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp;amp; storage stats" data-ru="Миниатюрный виджет живых системных показателей без единого разрешения">Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp; storage stats</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Ultra-lightweight (~1.7 MB) home-screen widget and live System Info dashboard displaying RAM, storage, CPU load/frequency, battery, uptime, alarm, and traffic — with zero permissions, zero internet access, and Minis Launcher font &amp; theme sync.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Сверхлёгкий (~1,7 МБ) виджет рабочего стола и окно System Info: RAM, память, CPU, батарея, аптайм, трафик и будильник — без разрешений, без доступа в интернет и с автосинхронизацией шрифта и темы с Minis Launcher.</p>
-</div>
-<div class="shots" role="group" data-shots="sysline">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/sysline-01.png" data-group="sysline" data-cap-en="Compact live system-stats widget seamlessly integrated into the home screen" data-cap-ru="Компактный виджет живых системных показателей на рабочем столе">
-      <img src="assets/thumbs/sysline-01.jpg" alt="Compact live system-stats widget seamlessly integrated into the home screen" data-alt-en="Compact live system-stats widget seamlessly integrated into the home screen" data-alt-ru="Компактный виджет живых системных показателей на рабочем столе" width="360" height="820" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Compact live system-stats widget seamlessly integrated into the home screen" data-ru="Компактный виджет живых системных показателей на рабочем столе">Compact live system-stats widget seamlessly integrated into the home screen</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/sysline-02.png" data-group="sysline" data-cap-en="Settings hub with real-time widget preview and quick access to System Info" data-cap-ru="Центр настроек с живым превью виджета и быстрым переходом к системной сводке">
-      <img src="assets/thumbs/sysline-02.jpg" alt="Settings hub with real-time widget preview and quick access to System Info" data-alt-en="Settings hub with real-time widget preview and quick access to System Info" data-alt-ru="Центр настроек с живым превью виджета и быстрым переходом к системной сводке" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Settings hub with real-time widget preview and quick access to System Info" data-ru="Центр настроек с живым превью виджета и быстрым переходом к системной сводке">Settings hub with real-time widget preview and quick access to System Info</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/sysline-03.png" data-group="sysline" data-cap-en="Live System Info window: RAM/ZRAM, per-core CPU, battery health, power &amp; storage" data-cap-ru="Окно живой системной информации: RAM/ZRAM, ядра CPU, батарея, мощность и память">
-      <img src="assets/thumbs/sysline-03.jpg" alt="Live System Info window: RAM/ZRAM, per-core CPU, battery health, power &amp; storage" data-alt-en="Live System Info window: RAM/ZRAM, per-core CPU, battery health, power &amp; storage" data-alt-ru="Окно живой системной информации: RAM/ZRAM, ядра CPU, батарея, мощность и память" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Live System Info window: RAM/ZRAM, per-core CPU, battery health, power &amp;amp; storage" data-ru="Окно живой системной информации: RAM/ZRAM, ядра CPU, батарея, мощность и память">Live System Info window: RAM/ZRAM, per-core CPU, battery health, power &amp; storage</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/sysline-04.png" data-group="sysline" data-cap-en="Appearance controls: bundled &amp; Minis Launcher fonts, text size, shift, alignment and theme" data-cap-ru="Оформление: встроенные шрифты и шрифт Minis Launcher, размер текста, сдвиг, выравнивание и тема">
-      <img src="assets/thumbs/sysline-04.jpg" alt="Appearance controls: bundled &amp; Minis Launcher fonts, text size, shift, alignment and theme" data-alt-en="Appearance controls: bundled &amp; Minis Launcher fonts, text size, shift, alignment and theme" data-alt-ru="Оформление: встроенные шрифты и шрифт Minis Launcher, размер текста, сдвиг, выравнивание и тема" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Appearance controls: bundled &amp;amp; Minis Launcher fonts, text size, shift, alignment and theme" data-ru="Оформление: встроенные шрифты и шрифт Minis Launcher, размер текста, сдвиг, выравнивание и тема">Appearance controls: bundled &amp; Minis Launcher fonts, text size, shift, alignment and theme</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/sysline/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/sysline" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/sysline/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>SysLine is a minimalist Android home-screen widget that places clean, readable system telemetry right where you want it—without clutter, background drain, or a single Android permission. Built purely on the Android SDK with zero Gradle dependencies and no internet permission, it reads only standard values exposed by the OS.</p>
-<p>Pair it with Minis Launcher and SysLine automatically mirrors both the launcher's typeface (verified by SHA-256) and day/night polarity. On its own, it ships with six high-craft SIL OFL fonts (Inter, Nunito, Jost, Poppins, Literata, Atkinson Hyperlegible), a live preview in settings, and a detailed System Info dashboard accessible with a single tap.</p>
-<h4>Key Features</h4>
-<ul><li>12 toggleable telemetry fields: RAM used/total, free RAM, internal &amp; SD storage free, CPU load &amp; frequency, battery level &amp; temperature, traffic since boot, uptime, time, and next alarm</li><li>Zero Android permissions and zero network access — 100% private, offline, and dependency-free (~1.7 MB APK)</li><li>Automatic typeface and day/night theme synchronization with Minis Launcher, plus 6 bundled SIL OFL 1.1 fonts with live picker preview</li><li>Fine-grained layout controls: resizable widget, text size 12–20 sp, left/center/right alignment, and horizontal shift (−24 to +24 dp)</li><li>Live System Info window showing RAM/ZRAM breakdown, per-core CPU frequencies, battery voltage/current/wattage/health, and storage</li><li>Configurable single-tap action (open System Info, refresh, open settings, or launch any app); double tap and right edge open settings</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>com.minis.sysline</code></li><li><strong>Latest Version:</strong> <code>4.8</code> (versionCode <code>12</code>)</li><li><strong>Minimum Android:</strong> Android 8.0+ (API 26)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> System, Widgets</li><li><strong>Tech Stack:</strong> Pure Java / Android SDK (no Gradle, no AndroidX, zero dependencies, zero permissions)</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>SysLine — компактный и аккуратный виджет рабочего стола Android, показывающий живые системные числа ровно тем шрифтом и выравниванием, которые вы выберете. Приложение написано на чистом Java и Android SDK без Gradle, без AndroidX и сторонних библиотек — оно не запрашивает вообще никаких разрешений и не имеет доступа в интернет.</p>
-<p>При установленном Minis Launcher виджет автоматически подхватывает и шрифт лончера (с проверкой SHA-256), и его дневной/ночной режим. Самостоятельно доступны 6 встроенных шрифтов под лицензией SIL OFL 1.1 (Inter, Nunito, Jost, Poppins, Literata, Atkinson Hyperlegible), живое превью в настройках и подробный экран System Info в одно касание.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>12 настраиваемых показателей: RAM (занято/всего и свободно), память телефона и SD-карты, загрузка и частота CPU, заряд и температура батареи, трафик с загрузки, аптайм, время и ближайший будильник</li><li>Ноль разрешений Android и отсутствие доступа в сеть — 100% приватность, минимум потребления и размер APK всего ~1,7 МБ</li><li>Автоматическая синхронизация шрифта и светлой/тёмной темы с Minis Launcher + 6 встроенных шрифтов SIL OFL 1.1 с предпросмотром</li><li>Точная подгонка внешнего вида: масштабируемый виджет, кегль 12–20 sp, выравнивание влево/по центру/вправо и горизонтальный сдвиг (−24…+24 dp)</li><li>Живое окно System Info: детализация RAM/ZRAM, частоты по ядрам CPU, напряжение/ток/мощность/здоровье батареи и состояние хранилища</li><li>Настраиваемое действие на одиночный тап (окно System Info, обновление, настройки или запуск любого приложения); двойной тап и правый край открывают настройки</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>com.minis.sysline</code></li><li><strong>Актуальная версия:</strong> <code>4.8</code> (versionCode <code>12</code>)</li><li><strong>Минимальный Android:</strong> Android 8.0+ (API 26)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> System, Widgets</li><li><strong>Технологии:</strong> Pure Java / Android SDK (no Gradle, no AndroidX, zero dependencies, zero permissions)</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp;amp; storage stats" data-ru="Миниатюрный виджет живых системных показателей без единого разрешения">Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp; storage stats</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/sysline-01.jpg" alt="Compact live system-stats widget seamlessly integrated into the home screen" data-alt-en="Compact live system-stats widget seamlessly integrated into the home screen" data-alt-ru="Компактный виджет живых системных показателей на рабочем столе" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/sysline-02.jpg" alt="Settings hub with real-time widget preview and quick access to System Info" data-alt-en="Settings hub with real-time widget preview and quick access to System Info" data-alt-ru="Центр настроек с живым превью виджета и быстрым переходом к системной сводке" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/sysline-03.jpg" alt="Live System Info window: RAM/ZRAM, per-core CPU, battery health, power &amp; storage" data-alt-en="Live System Info window: RAM/ZRAM, per-core CPU, battery health, power &amp; storage" data-alt-ru="Окно живой системной информации: RAM/ZRAM, ядра CPU, батарея, мощность и память" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="sysline/" aria-label="SysLine — open the app page" data-aria-en="SysLine — open the app page — open the app page" data-aria-ru="SysLine — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
-
-<article class="app" id="minis-downloader" aria-labelledby="name-minis-downloader">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/minis-downloader.png" width="72" height="72" alt="Minis Downloader (DM) icon" data-alt-en="Minis Downloader (DM) icon" data-alt-ru="Иконка Minis Downloader (DM)">
-    <div class="app-title">
-      <h3 id="name-minis-downloader">Minis Downloader (DM)</h3>
-      <p class="pkg"><code>com.tachibana.downloader</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="com.tachibana.downloader">2.2.3 (22)</span></p>
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/minis-downloader.png" width="56" height="56" alt="Minis Downloader (DM)" data-alt-en="Minis Downloader (DM) icon" data-alt-ru="Иконка Minis Downloader (DM)">
+    <div class="card-title">
+      <h3>Minis Downloader (DM)</h3>
+      <p><span class="ver-num" data-pkg="com.tachibana.downloader">2.2.3 (22)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>Internet</li><li>Tools</li></ul>
-  <p class="tagline"><span data-en="Open-source multi-threaded download manager with AI agent remote control via MCP" data-ru="Менеджер загрузок с открытым кодом и управлением для ИИ-агентов через MCP">Open-source multi-threaded download manager with AI agent remote control via MCP</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Reliable Android download manager in the unified Minis App Suite style featuring multi-part HTTP/HTTPS downloads, Android SAF folder storage, built-in browser, and an embedded loopback HTTP JSON / MCP API for AI agents.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Надёжный многопоточный менеджер загрузок для Android в едином стиле Minis App Suite: скачивание в выбранную SAF-папку, пауза/докачка, лимиты скорости, встроенный браузер и локальный HTTP JSON / MCP API для ИИ-агентов.</p>
-</div>
-<div class="shots" role="group" data-shots="minis-downloader">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-downloader-01.png" data-group="minis-downloader" data-cap-en="Add download dialog with auto-detected file size, SAF folder picker and queue options" data-cap-ru="Диалог добавления загрузки с автоопределением размера, выбором SAF-папки и опциями">
-      <img src="assets/thumbs/minis-downloader-01.jpg" alt="Add download dialog with auto-detected file size, SAF folder picker and queue options" data-alt-en="Add download dialog with auto-detected file size, SAF folder picker and queue options" data-alt-ru="Диалог добавления загрузки с автоопределением размера, выбором SAF-папки и опциями" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Add download dialog with auto-detected file size, SAF folder picker and queue options" data-ru="Диалог добавления загрузки с автоопределением размера, выбором SAF-папки и опциями">Add download dialog with auto-detected file size, SAF folder picker and queue options</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-downloader-02.png" data-group="minis-downloader" data-cap-en="Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting" data-cap-ru="Фильтрация по категориям (документы, видео, APK, архивы), статусу и сортировке">
-      <img src="assets/thumbs/minis-downloader-02.jpg" alt="Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting" data-alt-en="Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting" data-alt-ru="Фильтрация по категориям (документы, видео, APK, архивы), статусу и сортировке" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting" data-ru="Фильтрация по категориям (документы, видео, APK, архивы), статусу и сортировке">Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-downloader-03.png" data-group="minis-downloader" data-cap-en="Unified Minis Settings hub with live MCP &amp; Agent API status indicator" data-cap-ru="Единый центр настроек Minis с индикатором активного MCP &amp; Agent API">
-      <img src="assets/thumbs/minis-downloader-03.jpg" alt="Unified Minis Settings hub with live MCP &amp; Agent API status indicator" data-alt-en="Unified Minis Settings hub with live MCP &amp; Agent API status indicator" data-alt-ru="Единый центр настроек Minis с индикатором активного MCP &amp; Agent API" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Unified Minis Settings hub with live MCP &amp;amp; Agent API status indicator" data-ru="Единый центр настроек Minis с индикатором активного MCP &amp;amp; Agent API">Unified Minis Settings hub with live MCP &amp; Agent API status indicator</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/minis-downloader/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-downloader" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-downloader/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>Minis Downloader (DM) is a free, open-source Android download manager reworked in the unified Minis App Suite design (based on the GPL-3.0 Download Navi engine). It handles large files effortlessly with multi-threaded background downloading, pause/resume, automatic retries, speed limits, Wi-Fi-only &amp; battery rules, and privacy-friendly Android Storage Access Framework (SAF) directory selection—no all-files permission required.</p>
-<p>Unique to Minis Downloader is its built-in MCP &amp; Agent API: a foreground loopback HTTP JSON control server (127.0.0.1:8799, secured by a 256-bit Bearer token) that lets local AI agents and apps like Minis Wiki enqueue, pause, resume, limit, and monitor downloads headlessly.</p>
-<h4>Key Features</h4>
-<ul><li>Multi-threaded HTTP/HTTPS downloads with pause/resume, queue limits, speed throttling, auto-retry, and archive extraction</li><li>Embedded MCP &amp; Agent API on 127.0.0.1:8799 (configurable port, 256-bit Bearer token) for headless control by AI agents and companion Minis apps</li><li>Privacy-respecting Android SAF folder selection (works without broad All-Files permission) plus automatic category filtering (APK, Video, Archives, Docs, etc.)</li><li>Smart network &amp; power controls: unmetered/Wi-Fi-only mode, battery-level guards, autostart, and optional built-in browser with ad blocker</li><li>Unified 2-level Minis App Suite Settings hub with Light, Dark, and AMOLED themes and Material You monochrome icon</li><li>100% open source under GNU GPL-3.0-only with zero ads and zero analytics</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>com.tachibana.downloader</code></li><li><strong>Latest Version:</strong> <code>2.2.3</code> (versionCode <code>22</code>)</li><li><strong>Minimum Android:</strong> Android 5.0+ (API 21)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> Internet, Tools</li><li><strong>Tech Stack:</strong> Java / Android SDK, multi-threaded HTTP/HTTPS engine, SAF, embedded HTTP JSON / MCP server</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>Minis Downloader (DM) — свободный менеджер загрузок для Android, переработанный в едином стиле Minis App Suite (на базе открытого движка Download Navi под GPL-3.0). Он уверенно справляется с крупными файлами благодаря многопоточной загрузке, паузе и докачке, автоповторам, ограничению скорости, правилам по Wi-Fi/батарее и сохранению через Android Storage Access Framework (SAF) — доступ ко всем файлам телефона не требуется.</p>
-<p>Ключевая особенность — встроенный MCP &amp; Agent API: фоновый локальный HTTP JSON-сервер (<code>127.0.0.1:8799</code>, защищённый 256-битным Bearer-токеном), через который локальные ИИ-агенты и приложения вроде Minis Wiki могут ставить файлы в очередь, ставить на паузу, регулировать скорость и отслеживать прогресс без открытия UI.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>Многопоточные HTTP/HTTPS-загрузки с паузой и докачкой, управлением очередью, лимитом скорости, автоповторами и распаковкой архивов</li><li>Встроенный MCP &amp; Agent API на <code>127.0.0.1:8799</code> (настраиваемый порт, 256-битный Bearer-токен) для автономного управления ИИ-агентами и передачи загрузок из Minis Wiki</li><li>Безопасная работа с папками через Android SAF без лишних разрешений, удобная фильтрация по категориям (APK, документы, видео, аудио, архивы)</li><li>Умные правила сети и питания: загрузка только по Wi-Fi, контроль заряда батареи, автостарт и встроенный браузер с блокировщиком рекламы</li><li>Фирменный двухуровневый центр настроек Minis App Suite со светлой, тёмной и AMOLED-темами и монохромной иконкой Material You</li><li>100% открытый код под GNU GPL-3.0-only без рекламы и телеметрии</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>com.tachibana.downloader</code></li><li><strong>Актуальная версия:</strong> <code>2.2.3</code> (versionCode <code>22</code>)</li><li><strong>Минимальный Android:</strong> Android 5.0+ (API 21)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> Internet, Tools</li><li><strong>Технологии:</strong> Java / Android SDK, multi-threaded HTTP/HTTPS engine, SAF, embedded HTTP JSON / MCP server</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="Open-source multi-threaded download manager with AI agent remote control via MCP" data-ru="Менеджер загрузок с открытым кодом и управлением для ИИ-агентов через MCP">Open-source multi-threaded download manager with AI agent remote control via MCP</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/minis-downloader-01.jpg" alt="Add download dialog with auto-detected file size, SAF folder picker and queue options" data-alt-en="Add download dialog with auto-detected file size, SAF folder picker and queue options" data-alt-ru="Диалог добавления загрузки с автоопределением размера, выбором SAF-папки и опциями" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-downloader-02.jpg" alt="Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting" data-alt-en="Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting" data-alt-ru="Фильтрация по категориям (документы, видео, APK, архивы), статусу и сортировке" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-downloader-03.jpg" alt="Unified Minis Settings hub with live MCP &amp; Agent API status indicator" data-alt-en="Unified Minis Settings hub with live MCP &amp; Agent API status indicator" data-alt-ru="Единый центр настроек Minis с индикатором активного MCP &amp; Agent API" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="minis-downloader/" aria-label="Minis Downloader (DM) — open the app page" data-aria-en="Minis Downloader (DM) — open the app page — open the app page" data-aria-ru="Minis Downloader (DM) — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
-
-<article class="app" id="minis-wiki" aria-labelledby="name-minis-wiki">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/minis-wiki.png" width="72" height="72" alt="Minis Wiki icon" data-alt-en="Minis Wiki icon" data-alt-ru="Иконка Minis Wiki">
-    <div class="app-title">
-      <h3 id="name-minis-wiki">Minis Wiki</h3>
-      <p class="pkg"><code>io.github.agaruppa.miniswiki</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="io.github.agaruppa.miniswiki">0.2.2 (5)</span></p>
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/minis-wiki.png" width="56" height="56" alt="Minis Wiki" data-alt-en="Minis Wiki icon" data-alt-ru="Иконка Minis Wiki">
+    <div class="card-title">
+      <h3>Minis Wiki</h3>
+      <p><span class="ver-num" data-pkg="io.github.agaruppa.miniswiki">0.2.2 (5)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>Reference</li><li>Education</li><li>Reading</li></ul>
-  <p class="tagline"><span data-en="100% offline Kiwix ZIM knowledge search &amp;amp; reader with on-device ONNX translation" data-ru="100% оффлайн-поисковик и ридер баз Kiwix ZIM с локальным переводом на ONNX">100% offline Kiwix ZIM knowledge search &amp; reader with on-device ONNX translation</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Lightweight offline encyclopedia and documentation reader powered by libkiwix: search and read local .zim archives with images, translate articles offline using ONNX OPUS-MT (no LLM), browse the Kiwix catalog, and expose 13 MCP tools to AI agents.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Лёгкий автономный поисковик и читалка локальных архивов <code>.zim</code> на базе libkiwix: мгновенный поиск по всей библиотеке, статьи с картинками, оффлайн-перевод на русский через ONNX OPUS-MT (без LLM), каталог Kiwix и MCP-сервер на 13 инструментов.</p>
-</div>
-<div class="shots" role="group" data-shots="minis-wiki">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-wiki-01.png" data-group="minis-wiki" data-cap-en="Local ZIM library overview with instant volume filters and search bar" data-cap-ru="Обзор локальной библиотеки ZIM с быстрыми фильтрами по томам и строкой поиска">
-      <img src="assets/thumbs/minis-wiki-01.jpg" alt="Local ZIM library overview with instant volume filters and search bar" data-alt-en="Local ZIM library overview with instant volume filters and search bar" data-alt-ru="Обзор локальной библиотеки ZIM с быстрыми фильтрами по томам и строкой поиска" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Local ZIM library overview with instant volume filters and search bar" data-ru="Обзор локальной библиотеки ZIM с быстрыми фильтрами по томам и строкой поиска">Local ZIM library overview with instant volume filters and search bar</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-wiki-02.png" data-group="minis-wiki" data-cap-en="Instant 100% offline full-text search across multiple ZIM archives" data-cap-ru="Мгновенный 100% оффлайн полнотекстовый поиск сразу по нескольким ZIM-архивам">
-      <img src="assets/thumbs/minis-wiki-02.jpg" alt="Instant 100% offline full-text search across multiple ZIM archives" data-alt-en="Instant 100% offline full-text search across multiple ZIM archives" data-alt-ru="Мгновенный 100% оффлайн полнотекстовый поиск сразу по нескольким ZIM-архивам" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Instant 100% offline full-text search across multiple ZIM archives" data-ru="Мгновенный 100% оффлайн полнотекстовый поиск сразу по нескольким ZIM-архивам">Instant 100% offline full-text search across multiple ZIM archives</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-wiki-03.png" data-group="minis-wiki" data-cap-en="Clean offline article reader with embedded images and one-tap neural translation" data-cap-ru="Чистая оффлайн-читалка статей с изображениями из ZIM и переводом без интернета">
-      <img src="assets/thumbs/minis-wiki-03.jpg" alt="Clean offline article reader with embedded images and one-tap neural translation" data-alt-en="Clean offline article reader with embedded images and one-tap neural translation" data-alt-ru="Чистая оффлайн-читалка статей с изображениями из ZIM и переводом без интернета" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Clean offline article reader with embedded images and one-tap neural translation" data-ru="Чистая оффлайн-читалка статей с изображениями из ZIM и переводом без интернета">Clean offline article reader with embedded images and one-tap neural translation</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-wiki-04.png" data-group="minis-wiki" data-cap-en="Built-in Kiwix OPDS catalog with direct handoff to Minis Downloader" data-cap-ru="Встроенный каталог Kiwix OPDS с прямой передачей загрузки в Minis Downloader">
-      <img src="assets/thumbs/minis-wiki-04.jpg" alt="Built-in Kiwix OPDS catalog with direct handoff to Minis Downloader" data-alt-en="Built-in Kiwix OPDS catalog with direct handoff to Minis Downloader" data-alt-ru="Встроенный каталог Kiwix OPDS с прямой передачей загрузки в Minis Downloader" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Built-in Kiwix OPDS catalog with direct handoff to Minis Downloader" data-ru="Встроенный каталог Kiwix OPDS с прямой передачей загрузки в Minis Downloader">Built-in Kiwix OPDS catalog with direct handoff to Minis Downloader</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-wiki-05.png" data-group="minis-wiki" data-cap-en="Unified Settings hub: reading appearance, ZIM library, ONNX translation and MCP server" data-cap-ru="Единый центр настроек: чтение, библиотека ZIM, оффлайн-перевод ONNX и MCP-сервер">
-      <img src="assets/thumbs/minis-wiki-05.jpg" alt="Unified Settings hub: reading appearance, ZIM library, ONNX translation and MCP server" data-alt-en="Unified Settings hub: reading appearance, ZIM library, ONNX translation and MCP server" data-alt-ru="Единый центр настроек: чтение, библиотека ZIM, оффлайн-перевод ONNX и MCP-сервер" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Unified Settings hub: reading appearance, ZIM library, ONNX translation and MCP server" data-ru="Единый центр настроек: чтение, библиотека ZIM, оффлайн-перевод ONNX и MCP-сервер">Unified Settings hub: reading appearance, ZIM library, ONNX translation and MCP server</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/minis-wiki/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-wiki" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-wiki/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>Minis Wiki turns any folder of Kiwix <code>.zim</code> archives—Wikipedia, DevDocs, Stack Overflow, ArchWiki, iFixit, Vikidia—into an instant, 100% offline personal knowledge base on Android, styled in the clean Minis App Suite aesthetic. Powered natively by <code>libkiwix</code>, it searches across multiple ZIM volumes simultaneously with zero internet connection and renders full articles with original images directly from the archive.</p>
-<p>Need Russian translations offline? Minis Wiki optionally downloads compact ONNX Runtime + OPUS-MT neural translation models (<code>en-ru</code>, <code>de-ru</code>, <code>fr-ru</code>, <code>es-ru</code>, <code>uk-ru</code>) directly on-device with no cloud API or LLM required. It also includes a Kiwix OPDS catalog with one-tap download handoff to Minis Downloader, a 4×1 search widget for Minis Launcher, and an embedded local MCP server with 13 <code>wiki_*</code> tools for AI agents.</p>
-<h4>Key Features</h4>
-<ul><li>Direct 100% offline search and reading across multiple local Kiwix <code>.zim</code> volumes via native <code>libkiwix</code> with real embedded image rendering and LRU cache</li><li>Optional on-device offline Russian translation powered by ONNX Runtime + OPUS-MT (no LLM, no cloud, works completely air-gapped)</li><li>Built-in Kiwix OPDS catalog browser with language/topic filters and direct download handoff to Minis Downloader or Android DownloadManager</li><li>Embedded local Streamable HTTP MCP server (<code>127.0.0.1:8798</code>, Bearer auth) exposing 13 <code>wiki_*</code> tools for AI agents (search, read, translate, catalog, diagnostics)</li><li>One-line 4×1 search widget tailored for the Minis Launcher carousel + automatic Minis Launcher theme sync (Light / Dark / AMOLED Slate)</li><li>Local folder APK self-updater, 2-level Settings hub, and 100% open-source GPL-3.0-only codebase</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>io.github.agaruppa.miniswiki</code></li><li><strong>Latest Version:</strong> <code>0.2.2</code> (versionCode <code>5</code>)</li><li><strong>Minimum Android:</strong> Android 8.0+ (API 26)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> Reference, Education, Reading</li><li><strong>Tech Stack:</strong> Kotlin, Jetpack Compose, libkiwix / libzim, ONNX Runtime (OPUS-MT), Streamable HTTP MCP</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>Minis Wiki превращает любую папку с архивами Kiwix <code>.zim</code> — Википедией, DevDocs, Stack Overflow, ArchWiki, iFixit или Vikidia — в быструю, полностью автономную базу знаний на Android в фирменном стиле Minis App Suite. Нативный движок <code>libkiwix</code> ищет сразу по всем подключённым томам без интернета и показывает статьи вместе с оригинальными изображениями прямо из архива.</p>
-<p>Для чтения иноязычных статей в оффлайне встроена опциональная нейросетевая модель перевода на базе ONNX Runtime + OPUS-MT (<code>en-ru</code>, <code>de-ru</code>, <code>fr-ru</code>, <code>es-ru</code>, <code>uk-ru</code>) — без LLM и облачных серверов. Также есть встроенный каталог Kiwix OPDS с передачей загрузок в Minis Downloader, компактный виджет поиска 4×1 для Minis Launcher и локальный MCP-сервер с 13 инструментами <code>wiki_*</code> для ИИ-агентов.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>Прямой 100% оффлайн-поиск и чтение локальных архивов <code>.zim</code> через нативный <code>libkiwix</code> с отображением настоящих картинок из архива и LRU-кешем</li><li>Опциональный оффлайн-перевод на русский язык без LLM (ONNX Runtime + OPUS-MT): модель скачивается один раз и далее работает полностью без сети</li><li>Встроенный каталог Kiwix OPDS с фильтрами по языкам и темам и прямой отправкой закачек в Minis Downloader или системный загрузчик</li><li>Встроенный локальный MCP-сервер (Streamable HTTP <code>127.0.0.1:8798</code>, Bearer-токен) с 13 инструментами <code>wiki_*</code> для ИИ-агентов</li><li>Однострочный виджет поиска 4×1 для карусели Minis Launcher и автоматическая синхронизация темы оформления (Light / Dark / AMOLED Slate)</li><li>Самообновление APK из локальной папки, двухуровневый центр настроек и полностью открытый код под лицензией GPL-3.0-only</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>io.github.agaruppa.miniswiki</code></li><li><strong>Актуальная версия:</strong> <code>0.2.2</code> (versionCode <code>5</code>)</li><li><strong>Минимальный Android:</strong> Android 8.0+ (API 26)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> Reference, Education, Reading</li><li><strong>Технологии:</strong> Kotlin, Jetpack Compose, libkiwix / libzim, ONNX Runtime (OPUS-MT), Streamable HTTP MCP</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="100% offline Kiwix ZIM knowledge search &amp;amp; reader with on-device ONNX translation" data-ru="100% оффлайн-поисковик и ридер баз Kiwix ZIM с локальным переводом на ONNX">100% offline Kiwix ZIM knowledge search &amp; reader with on-device ONNX translation</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/minis-wiki-01.jpg" alt="Local ZIM library overview with instant volume filters and search bar" data-alt-en="Local ZIM library overview with instant volume filters and search bar" data-alt-ru="Обзор локальной библиотеки ZIM с быстрыми фильтрами по томам и строкой поиска" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-wiki-02.jpg" alt="Instant 100% offline full-text search across multiple ZIM archives" data-alt-en="Instant 100% offline full-text search across multiple ZIM archives" data-alt-ru="Мгновенный 100% оффлайн полнотекстовый поиск сразу по нескольким ZIM-архивам" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-wiki-03.jpg" alt="Clean offline article reader with embedded images and one-tap neural translation" data-alt-en="Clean offline article reader with embedded images and one-tap neural translation" data-alt-ru="Чистая оффлайн-читалка статей с изображениями из ZIM и переводом без интернета" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="minis-wiki/" aria-label="Minis Wiki — open the app page" data-aria-en="Minis Wiki — open the app page — open the app page" data-aria-ru="Minis Wiki — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
-
-<article class="app" id="minis-crm" aria-labelledby="name-minis-crm">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/minis-crm.png" width="72" height="72" alt="Minis CRM icon" data-alt-en="Minis CRM icon" data-alt-ru="Иконка Minis CRM">
-    <div class="app-title">
-      <h3 id="name-minis-crm">Minis CRM</h3>
-      <p class="pkg"><code>io.github.agaruppa.miniscrm</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="io.github.agaruppa.miniscrm">0.1.6 (7)</span></p>
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/minis-crm.png" width="56" height="56" alt="Minis CRM" data-alt-en="Minis CRM icon" data-alt-ru="Иконка Minis CRM">
+    <div class="card-title">
+      <h3>Minis CRM</h3>
+      <p><span class="ver-num" data-pkg="io.github.agaruppa.miniscrm">0.1.6 (7)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>Productivity</li><li>Business</li></ul>
-  <p class="tagline"><span data-en="Offline-first field &amp;amp; property CRM with FTS4 search, dispatch board &amp;amp; built-in MCP server" data-ru="Оффлайн CRM для объектов и выездных работ с поиском FTS4, доской нарядов и MCP-сервером">Offline-first field &amp; property CRM with FTS4 search, dispatch board &amp; built-in MCP server</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Fast local SQLite CRM for field service and commercial property management: clients, buildings, roof access codes, visit reports, work plans, tenants, Google Sheets dispatch board, Drive sync, and a full read/write MCP server for AI agents.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Быстрая локальная SQLite CRM для работы с клиентами и зданиями: объекты, коды доступа, кровельные системы, отчёты о визитах, планы работ, арендаторы, Online Dispatch Board (Google Sheets), синхронизация через Drive и MCP-сервер для ИИ.</p>
-</div>
-<div class="shots" role="group" data-shots="minis-crm">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-crm-01.png" data-group="minis-crm" data-cap-en="Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import" data-cap-ru="Двухуровневые настройки: синхронизация Drive, биометрия, Online Board, MCP-сервер и бэкап/импорт">
-      <img src="assets/thumbs/minis-crm-01.jpg" alt="Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import" data-alt-en="Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import" data-alt-ru="Двухуровневые настройки: синхронизация Drive, биометрия, Online Board, MCP-сервер и бэкап/импорт" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import" data-ru="Двухуровневые настройки: синхронизация Drive, биометрия, Online Board, MCP-сервер и бэкап/импорт">Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/minis-crm/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-crm" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-crm/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>Minis CRM is a lightweight, offline-first Android CRM built for real-world field service and building management. Keep your entire portfolio of clients, commercial properties, access codes, roof systems, visit reports, work plans, tenants, contractors, and roof map photos right in a local SQLite database with instant FTS4 full-text search—no monthly SaaS fees and no cloud lock-in.</p>
-<p>For team and AI workflows, Minis CRM integrates with a Google Sheets Online Dispatch Board (with scheduled morning alerts), supports bidirectional Google Drive folder sync via an open Apps Script bridge, protects sensitive records with fingerprint unlock and <code>.nomedia</code> privacy, and runs an embedded Streamable HTTP MCP server (localhost or Tailscale/LAN) so AI agents can query and update CRM records securely.</p>
-<h4>Key Features</h4>
-<ul><li>Local SQLite + FTS4 instant full-text search across clients, buildings, addresses, access codes, visit reports, work plans, tenants, and contractors</li><li>Rich building cards with one-tap access code copy, roof system specs, contact directory, attachments/roof maps, and linked reports &amp; work plans</li><li>Embedded Streamable HTTP MCP server (JSON-RPC 2.0, Bearer token, localhost + Tailscale/LAN) with full read/write, backup, and dispatch board tools for AI agents</li><li>Google Sheets Online Dispatch Board integration parsing daily crews, work orders, and sites with scheduled morning notifications</li><li>End-to-end Google Drive folder sync (LWW merge of DB + attachments), full JSON/SQLite backup &amp; import, and <code>.nomedia</code> gallery protection</li><li>Biometric lock (without blocking background MCP), 4×1 quick-search widget, Minis Launcher theme sync, and local folder APK self-updater</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>io.github.agaruppa.miniscrm</code></li><li><strong>Latest Version:</strong> <code>0.1.6</code> (versionCode <code>7</code>)</li><li><strong>Minimum Android:</strong> Android 8.0+ (API 26)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> Productivity, Business</li><li><strong>Tech Stack:</strong> Kotlin, Jetpack Compose, SQLite + FTS4, Streamable HTTP MCP, Google Sheets / Drive Bridge</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>Minis CRM — лёгкая оффлайн-CRM для Android, созданная для полевых инженеров, инспекций и обслуживания коммерческих зданий. Вся база клиентов, объектов, кодов доступа, характеристик кровельных систем, отчётов о визитах, планов работ, арендаторов, подрядчиков и карт крыш хранится локально в SQLite с мгновенным полнотекстовым поиском FTS4 — без подписок, облачной привязки и задержек сети.</p>
-<p>Для командной работы и автоматизации с ИИ встроены интеграция с Online Dispatch Board на Google Sheets (с утренними уведомлениями по расписанию), двусторонняя синхронизация через общую папку Google Drive, защита входа по отпечатку пальца, скрытие фото от галереи (<code>.nomedia</code>) и полноценный Streamable HTTP MCP-сервер (локально и по Tailscale/LAN) с правами чтения и записи для ИИ-агентов.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>Локальная база SQLite + мгновенный полнотекстовый поиск FTS4 по клиентам, зданиям, адресам, кодам доступа, отчётам, арендаторам, подрядчикам и планам работ</li><li>Подробная карточка объекта: копирование кода доступа в один тап, тип и состояние кровли, контакты, вложения/карты крыш, связанные отчёты и планы работ</li><li>Встроенный Streamable HTTP MCP-сервер (JSON-RPC 2.0, Bearer-токен, localhost и Tailscale/LAN) с полным набором инструментов чтения/записи и бэкапа для ИИ</li><li>Интеграция с Online Dispatch Board (Google Sheets): разбор бригады, номеров нарядов и объектов, привязка к базе CRM и утренние уведомления</li><li>Сквозная синхронизация через расшаренную папку Google Drive (LWW-merge базы и файлов), полный экспорт/импорт <code>crm-all.json</code> + <code>crm.sqlite</code> + <code>files/</code></li><li>Защита входа по отпечатку пальца (не мешает работе MCP), защита вложений <code>.nomedia</code>, виджет поиска 4×1, синхронизация темы с Minis Launcher и самообновление APK</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>io.github.agaruppa.miniscrm</code></li><li><strong>Актуальная версия:</strong> <code>0.1.6</code> (versionCode <code>7</code>)</li><li><strong>Минимальный Android:</strong> Android 8.0+ (API 26)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> Productivity, Business</li><li><strong>Технологии:</strong> Kotlin, Jetpack Compose, SQLite + FTS4, Streamable HTTP MCP, Google Sheets / Drive Bridge</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="Offline-first field &amp;amp; property CRM with FTS4 search, dispatch board &amp;amp; built-in MCP server" data-ru="Оффлайн CRM для объектов и выездных работ с поиском FTS4, доской нарядов и MCP-сервером">Offline-first field &amp; property CRM with FTS4 search, dispatch board &amp; built-in MCP server</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/minis-crm-01.jpg" alt="Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import" data-alt-en="Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import" data-alt-ru="Двухуровневые настройки: синхронизация Drive, биометрия, Online Board, MCP-сервер и бэкап/импорт" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="minis-crm/" aria-label="Minis CRM — open the app page" data-aria-en="Minis CRM — open the app page — open the app page" data-aria-ru="Minis CRM — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
-
-<article class="app" id="minis-sync" aria-labelledby="name-minis-sync">
-  <div class="app-head">
-    <img class="icon" src="assets/icons/minis-sync.png" width="72" height="72" alt="Minis Sync icon" data-alt-en="Minis Sync icon" data-alt-ru="Иконка Minis Sync">
-    <div class="app-title">
-      <h3 id="name-minis-sync">Minis Sync</h3>
-      <p class="pkg"><code>io.github.agaruppa.minissync</code></p>
-      <p class="ver"><span data-en="Version" data-ru="Версия">Version</span> <span class="ver-num" data-pkg="io.github.agaruppa.minissync">0.1.1 (2)</span></p>
+<article class="card">
+  <div class="card-head">
+    <img class="card-icon" src="assets/icons/minis-sync.png" width="56" height="56" alt="Minis Sync" data-alt-en="Minis Sync icon" data-alt-ru="Иконка Minis Sync">
+    <div class="card-title">
+      <h3>Minis Sync</h3>
+      <p><span class="ver-num" data-pkg="io.github.agaruppa.minissync">0.1.1 (2)</span></p>
     </div>
   </div>
-  <ul class="chips" aria-label="Categories"><li>System</li><li>Internet</li><li>Productivity</li></ul>
-  <p class="tagline"><span data-en="Open-source rclone cloud folder sync for Android with embedded MCP server" data-ru="Open-source синхронизатор облачных папок на встроенном rclone с MCP-сервером">Open-source rclone cloud folder sync for Android with embedded MCP server</span></p>
-<div class="lede" lang="en" data-lang-block="en">
-<p>Lightweight cloud folder synchronizer powered by native embedded rclone (v1.76.1): one-click Google Drive OAuth with shared folders, SFTP/WebDAV/S3 via rclone.conf, bidirectional bisync, scheduler, and an embedded MCP server for AI agents.</p>
-</div>
-<div class="lede" lang="ru" data-lang-block="ru" hidden>
-<p>Лёгкий синхронизатор папок на базе нативного встроенного rclone (v1.76.1): вход в Google Drive в 1 клик с поддержкой расшаренных папок, импорт rclone.conf (SFTP, WebDAV, S3), двусторонний bisync, расписание и MCP-сервер для ИИ.</p>
-</div>
-<div class="shots" role="group" data-shots="minis-sync">
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-sync-01.png" data-group="minis-sync" data-cap-en="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-cap-ru="Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование">
-      <img src="assets/thumbs/minis-sync-01.jpg" alt="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-alt-en="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-alt-ru="Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-ru="Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование">Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-sync-02.png" data-group="minis-sync" data-cap-en="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-cap-ru="Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)">
-      <img src="assets/thumbs/minis-sync-02.jpg" alt="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-alt-en="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-alt-ru="Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-ru="Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)">Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)</span></figcaption>
-  </figure>
-  <figure class="shot">
-    <a class="shot-link" href="assets/screens/minis-sync-03.png" data-group="minis-sync" data-cap-en="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-cap-ru="Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления">
-      <img src="assets/thumbs/minis-sync-03.jpg" alt="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-alt-en="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-alt-ru="Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления" width="360" height="800" loading="lazy" decoding="async">
-    </a>
-    <figcaption><span data-en="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-ru="Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления">Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates</span></figcaption>
-  </figure>
-</div>
-  <p class="links">
-    <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
-    <a class="btn" href="https://github.com/agaruppa/minis-sync/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-sync" target="_blank" rel="noopener"><span data-en="Source code" data-ru="Исходники">Source code</span></a>
-    <a class="btn btn-ghost" href="https://github.com/agaruppa/minis-sync/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
-  </p>
-  <details class="more">
-    <summary><span data-en="Full description" data-ru="Подробное описание">Full description</span></summary>
-<div class="md" lang="en" data-lang-block="en">
-<h4>Overview</h4>
-<p>Minis Sync brings the full power of upstream <code>rclone</code> (v1.76.1 compiled natively as <code>librclone.so</code>) into a clean, modern Android interface built in the unified Minis App Suite style. Connect Google Drive in one tap via browser OAuth—including support for shared folders (<code>root_folder_id</code> / <code>shared_with_me</code>)—or import any existing <code>rclone.conf</code> for SFTP, WebDAV, Nextcloud, S3, Dropbox, and dozens of other backends.</p>
-<p>Create bidirectional (<code>rclone bisync</code>), upload copy, download copy, or mirror tasks with scheduled background runs, <code>.nomedia</code> gallery protection, and detailed run logs. An embedded Streamable HTTP MCP server (<code>port 8798</code>, Bearer auth, localhost + Tailscale/LAN) lets Minis AI and other agents list remotes, manage sync tasks, trigger runs, and copy cloud files directly.</p>
-<h4>Key Features</h4>
-<ul><li>Native embedded <code>rclone</code> (<code>librclone.so</code>, v1.76.1, arm64-v8a) — fast, reliable, and compatible with standard rclone remotes</li><li>One-click Google Drive OAuth login with shared folder support (<code>root_folder_id</code> / <code>shared_with_me</code>) + direct <code>rclone.conf</code> import for SFTP, WebDAV, S3, etc.</li><li>Flexible sync modes: bidirectional (<code>rclone bisync</code>), upload copy, cloud mirror, download copy, and local mirror with background scheduling and <code>.nomedia</code> protection</li><li>Embedded Streamable HTTP MCP server (JSON-RPC 2.0, port 8798, Bearer auth) with 12 tools (<code>sync_status</code>, <code>sync_list_remotes</code>, <code>sync_run</code>, <code>sync_ls</code>, <code>sync_copy</code>, etc.)</li><li>Unified 2-level Minis App Suite Settings hub, Minis Launcher theme sync, biometric lock (without interrupting MCP), and local folder APK self-updater</li><li>100% open source: app licensed under GPL-3.0-only (embedded rclone under MIT), zero ads and zero telemetry</li></ul>
-<h4>Technical Details</h4>
-<ul><li><strong>Package ID:</strong> <code>io.github.agaruppa.minissync</code></li><li><strong>Latest Version:</strong> <code>0.1.1</code> (versionCode <code>2</code>)</li><li><strong>Minimum Android:</strong> Android 8.0+ (API 26)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> System, Internet, Productivity</li><li><strong>Tech Stack:</strong> Kotlin, Jetpack Compose, embedded rclone (v1.76.1 librclone.so), Streamable HTTP MCP</li></ul>
-</div>
-<div class="md" lang="ru" data-lang-block="ru" hidden>
-<h4>Подробнее</h4>
-<p>Minis Sync переносит мощь актуального <code>rclone</code> (v1.76.1, собран нативно как <code>librclone.so</code>) в лёгкий и понятный интерфейс Android в едином стиле Minis App Suite. Подключайте Google Drive в один клик через браузер — включая работу с расшаренными папками (<code>root_folder_id</code> / <code>shared_with_me</code>) — или импортируйте готовый <code>rclone.conf</code> для SFTP, WebDAV, Nextcloud, S3 и десятков других облачных хранилищ.</p>
-<p>Поддерживаются двусторонняя синхронизация (<code>rclone bisync</code>), выгрузка/скачивание без удаления, зеркалирование, фоновое расписание, защита папок от галереи (<code>.nomedia</code>) и подробный журнал операций. Встроенный Streamable HTTP MCP-сервер (порт <code>8798</code>, Bearer-токен, localhost и Tailscale/LAN) даёт Minis AI и другим агентам прямой доступ к управлению задачами, запуску синка и работе с файлами в облаках.</p>
-<h4>Ключевые возможности</h4>
-<ul><li>Встроенный свежий <code>rclone</code> (<code>librclone.so</code>, v1.76.1, arm64-v8a) — высокая скорость и полная совместимость с экосистемой rclone</li><li>Вход в Google Drive в 1 клик с поддержкой расшаренных папок (<code>root_folder_id</code> / <code>shared_with_me</code>) и импорт готового <code>rclone.conf</code> (SFTP, WebDAV, S3 и др.)</li><li>5 режимов синхронизации: двусторонняя (<code>bisync</code>), выгрузка, зеркало в облако, скачивание и зеркало с облака + расписание и автозащита <code>.nomedia</code></li><li>Встроенный Streamable HTTP MCP-сервер (JSON-RPC 2.0, порт 8798, Bearer-токен) с 12 инструментами (<code>sync_status</code>, <code>sync_list_remotes</code>, <code>sync_run</code>, <code>sync_ls</code>, <code>sync_copy</code> и др.)</li><li>Единый двухуровневый центр настроек Minis App Suite, синхронизация темы с Minis Launcher, вход по отпечатку пальца (не блокирует MCP) и самообновление APK</li><li>100% открытый код: приложение под лицензией GPL-3.0-only (встроенный rclone — MIT), без рекламы и слежки</li></ul>
-<h4>Технические характеристики</h4>
-<ul><li><strong>Пакет (Package ID):</strong> <code>io.github.agaruppa.minissync</code></li><li><strong>Актуальная версия:</strong> <code>0.1.1</code> (versionCode <code>2</code>)</li><li><strong>Минимальный Android:</strong> Android 8.0+ (API 26)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> System, Internet, Productivity</li><li><strong>Технологии:</strong> Kotlin, Jetpack Compose, embedded rclone (v1.76.1 librclone.so), Streamable HTTP MCP</li></ul>
-</div>
-  </details>
+  <p class="card-tagline"><span data-en="Open-source rclone cloud folder sync for Android with embedded MCP server" data-ru="Open-source синхронизатор облачных папок на встроенном rclone с MCP-сервером">Open-source rclone cloud folder sync for Android with embedded MCP server</span></p>
+  <div class="card-thumbs" aria-hidden="true"><span class="phone thumb"><img src="assets/thumbs/minis-sync-01.jpg" alt="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-alt-en="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-alt-ru="Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-sync-02.jpg" alt="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-alt-en="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-alt-ru="Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)" loading="lazy" decoding="async"></span><span class="phone thumb"><img src="assets/thumbs/minis-sync-03.jpg" alt="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-alt-en="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-alt-ru="Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления" loading="lazy" decoding="async"></span></div>
+  <div class="card-more">
+    <a class="card-link" href="minis-sync/" aria-label="Minis Sync — open the app page" data-aria-en="Minis Sync — open the app page — open the app page" data-aria-ru="Minis Sync — открыть страницу приложения — открыть страницу приложения"><span data-en="Open app page" data-ru="Открыть страницу">Open app page</span> <span class="card-arrow" aria-hidden="true">→</span></a>
+  </div>
 </article>
+    </div>
+  </div>
 </section>
 
-<section class="tech" aria-labelledby="tech-title">
-  <h2 id="tech-title"><span data-en="Technical details" data-ru="Технические подробности">Technical details</span></h2>
-  <p><span><span data-en="Repository address (to add it manually in F-Droid: &lt;b&gt;Settings → Repositories → +&lt;/b&gt;):" data-ru="Адрес репозитория (для добавления вручную в F-Droid: &lt;b&gt;Настройки → Репозитории → +&lt;/b&gt;):">Repository address (to add it manually in F-Droid: <b>Settings → Repositories → +</b>):</span></span><br>
-    <code class="url">https://agaruppa.github.io/fdroid/repo</code></p>
-  <p><span><span data-en="Repository signing key fingerprint (SHA-256) — verify it in F-Droid after adding:" data-ru="Отпечаток ключа подписи репозитория (SHA-256) — сверьте его в F-Droid после добавления:">Repository signing key fingerprint (SHA-256) — verify it in F-Droid after adding:</span></span><br>
-    <code class="fp">5E:EE:D6:29:49:82:2A:EE:D2:70:74:DF:33:27:EC:41:A0:D9:03:10:59:EF:56:C8:E2:16:B6:88:A7:E1:0D:EF</code></p>
-  <p><span data-en="Index files and service links:" data-ru="Файлы индекса и служебные ссылки:">Index files and service links:</span></p>
-  <ul>
-    <li><a href="repo/index.html">repo/index.html</a> — <span data-en="the repository page generated by fdroidserver" data-ru="страница репозитория, сгенерированная fdroidserver">the repository page generated by fdroidserver</span></li>
-    <li><a href="repo/index-v1.json">repo/index-v1.json</a> · <a href="repo/index-v1.jar">repo/index-v1.jar</a> — <span data-en="index v1 (signed)" data-ru="индекс v1 (подписанный)">index v1 (signed)</span></li>
-    <li><a href="repo/index-v2.json">repo/index-v2.json</a> — <span data-en="index v2" data-ru="индекс v2">index v2</span></li>
-    <li><a href="repo/index.xml">repo/index.xml</a> — <span data-en="the legacy XML index" data-ru="старый XML-индекс">the legacy XML index</span></li>
-    <li><a href="repo/index.png">repo/index.png</a> — <span data-en="repository QR code" data-ru="QR-код репозитория">repository QR code</span></li>
-    <li><a href="obtainium.json">obtainium.json</a> — <span data-en="Obtainium app list" data-ru="список приложений для Obtainium">Obtainium app list</span></li>
-    <li><a href="README.md">README.md</a> — <span data-en="how a new version is published and how to add an app" data-ru="как выпускается новая версия и как добавить приложение">how a new version is published and how to add an app</span></li>
-    <li><a href="site/build.py">site/build.py</a> — <span data-en="the generator that builds this page from site/index.json" data-ru="генератор, собирающий эту страницу из site/index.json">the generator that builds this page from site/index.json</span></li>
-  </ul>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th><span data-en="Package" data-ru="Пакет">Package</span></th><th><span data-en="App" data-ru="Приложение">App</span></th><th><span data-en="Version" data-ru="Версия">Version</span></th></tr></thead>
-    <tbody>
-      <tr><td><code>io.github.agaruppa.minislauncher</code></td><td><a href="#minis-launcher">Minis Launcher</a> — <span data-en="Minimalist, fast one-handed Android launcher" data-ru="Минималистичный и быстрый Android-лончер для управления одной рукой">Minimalist, fast one-handed Android launcher</span></td><td class="ver-num" data-pkg="io.github.agaruppa.minislauncher">1.0.36 (37)</td></tr>
-      <tr><td><code>com.minis.weather</code></td><td><a href="#minis-weather">Minis Weather</a> — <span data-en="Open-source weather with interactive 10-day charts, live GeoMet radar &amp;amp; ECCC alerts" data-ru="Погода с открытым кодом: интерактивные графики на 10 дней, радар GeoMet и предупреждения ECCC">Open-source weather with interactive 10-day charts, live GeoMet radar &amp; ECCC alerts</span></td><td class="ver-num" data-pkg="com.minis.weather">1.0.28 (29)</td></tr>
-      <tr><td><code>io.github.agaruppa.minisnews</code></td><td><a href="#minis-news">Minis News</a> — <span data-en="Magazine-style RSS/Atom reader with full-text extraction and AI translation" data-ru="Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом">Magazine-style RSS/Atom reader with full-text extraction and AI translation</span></td><td class="ver-num" data-pkg="io.github.agaruppa.minisnews">0.1.9 (10)</td></tr>
-      <tr><td><code>com.minis.sysline</code></td><td><a href="#sysline">SysLine</a> — <span data-en="Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp;amp; storage stats" data-ru="Миниатюрный виджет живых системных показателей без единого разрешения">Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp; storage stats</span></td><td class="ver-num" data-pkg="com.minis.sysline">4.8 (12)</td></tr>
-      <tr><td><code>com.tachibana.downloader</code></td><td><a href="#minis-downloader">Minis Downloader (DM)</a> — <span data-en="Open-source multi-threaded download manager with AI agent remote control via MCP" data-ru="Менеджер загрузок с открытым кодом и управлением для ИИ-агентов через MCP">Open-source multi-threaded download manager with AI agent remote control via MCP</span></td><td class="ver-num" data-pkg="com.tachibana.downloader">2.2.3 (22)</td></tr>
-      <tr><td><code>io.github.agaruppa.miniswiki</code></td><td><a href="#minis-wiki">Minis Wiki</a> — <span data-en="100% offline Kiwix ZIM knowledge search &amp;amp; reader with on-device ONNX translation" data-ru="100% оффлайн-поисковик и ридер баз Kiwix ZIM с локальным переводом на ONNX">100% offline Kiwix ZIM knowledge search &amp; reader with on-device ONNX translation</span></td><td class="ver-num" data-pkg="io.github.agaruppa.miniswiki">0.2.2 (5)</td></tr>
-      <tr><td><code>io.github.agaruppa.miniscrm</code></td><td><a href="#minis-crm">Minis CRM</a> — <span data-en="Offline-first field &amp;amp; property CRM with FTS4 search, dispatch board &amp;amp; built-in MCP server" data-ru="Оффлайн CRM для объектов и выездных работ с поиском FTS4, доской нарядов и MCP-сервером">Offline-first field &amp; property CRM with FTS4 search, dispatch board &amp; built-in MCP server</span></td><td class="ver-num" data-pkg="io.github.agaruppa.miniscrm">0.1.6 (7)</td></tr>
-      <tr><td><code>io.github.agaruppa.minissync</code></td><td><a href="#minis-sync">Minis Sync</a> — <span data-en="Open-source rclone cloud folder sync for Android with embedded MCP server" data-ru="Open-source синхронизатор облачных папок на встроенном rclone с MCP-сервером">Open-source rclone cloud folder sync for Android with embedded MCP server</span></td><td class="ver-num" data-pkg="io.github.agaruppa.minissync">0.1.1 (2)</td></tr>
-    </tbody>
-  </table>
+<section class="section" id="install">
+  <div class="wrap">
+    <div class="howto">
+      <div>
+        <h2><span data-en="How to install" data-ru="Как установить">How to install</span></h2>
+        <p class="howto-sub"><span data-en="Three steps, once. After that updates arrive like any other repository." data-ru="Три шага один раз. Дальше обновления приходят как из обычного репозитория.">Three steps, once. After that updates arrive like any other repository.</span></p>
+        <ol class="steps">
+          <li><span data-en="&lt;b&gt;Add the repository.&lt;/b&gt; Tap “Add to F-Droid” on the phone — or scan the QR code in F-Droid: &lt;b&gt;Settings → Repositories → Scan QR&lt;/b&gt;. Manually: &lt;b&gt;Settings → Repositories → +&lt;/b&gt; and paste the address below." data-ru="&lt;b&gt;Добавьте репозиторий.&lt;/b&gt; Нажмите «Добавить в F-Droid» на телефоне — или отсканируйте QR-код в F-Droid: &lt;b&gt;Настройки → Репозитории → Сканировать QR&lt;/b&gt;. Вручную: &lt;b&gt;Настройки → Репозитории → +&lt;/b&gt; и вставьте адрес ниже."><b>Add the repository.</b> Tap “Add to F-Droid” on the phone — or scan the QR code in F-Droid: <b>Settings → Repositories → Scan QR</b>. Manually: <b>Settings → Repositories → +</b> and paste the address below.</span></li>
+          <li><span data-en="&lt;b&gt;Refresh the list.&lt;/b&gt; Open the “Updates” tab in F-Droid and pull down — the apps appear in the catalog." data-ru="&lt;b&gt;Обновите список.&lt;/b&gt; Откройте в F-Droid вкладку «Обновления» и потяните вниз — приложения появятся в каталоге."><b>Refresh the list.</b> Open the “Updates” tab in F-Droid and pull down — the apps appear in the catalog.</span></li>
+          <li><span data-en="&lt;b&gt;Install.&lt;/b&gt; Open an app and tap “Install”. Updates then arrive as usual, together with your other repositories." data-ru="&lt;b&gt;Установите.&lt;/b&gt; Откройте приложение и нажмите «Установить». Обновления дальше приходят как обычно, вместе с остальными репозиториями."><b>Install.</b> Open an app and tap “Install”. Updates then arrive as usual, together with your other repositories.</span></li>
+        </ol>
+      </div>
+      <div class="qr-block">
+        <a class="qr-card" href="repo/index.png" target="_blank" rel="noopener">
+          <img src="repo/index.png" width="148" height="148" alt="QR code: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" data-alt-en="QR code: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" data-alt-ru="QR-код: https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF">
+        </a>
+        <p class="repo-url"><span data-en="Repository address" data-ru="Адрес репозитория">Repository address</span><br><a href="repo/" target="_blank" rel="noopener">https://agaruppa.github.io/fdroid/repo</a></p>
+        <p class="fp"><span data-en="Signing key fingerprint (SHA-256)" data-ru="Отпечаток ключа подписи (SHA-256)">Signing key fingerprint (SHA-256)</span><code>5E:EE:D6:29:49:82:2A:EE:D2:70:74:DF:33:27:EC:41:A0:D9:03:10:59:EF:56:C8:E2:16:B6:88:A7:E1:0D:EF</code></p>
+      </div>
+    </div>
   </div>
-  <p class="muted"><span data-en="All apps are released under GNU GPL-3.0-only; the source code is in the GitHub repositories listed above. The APKs in this repository are signed with the author’s key." data-ru="Все приложения распространяются под GNU GPL-3.0-only, исходный код — в перечисленных выше репозиториях GitHub. APK в этом репозитории подписаны ключом автора.">All apps are released under GNU GPL-3.0-only; the source code is in the GitHub repositories listed above. The APKs in this repository are signed with the author’s key.</span></p>
 </section>
 </main>
 
-<footer>
-  <p>agaruppa · <a href="https://github.com/agaruppa/fdroid" target="_blank" rel="noopener"><span data-en="source of the site and the repository on GitHub" data-ru="исходники сайта и репозитория на GitHub">source of the site and the repository on GitHub</span></a></p>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>© agaruppa · GPL-3.0-only</span>
+    <a href="https://github.com/agaruppa" target="_blank" rel="noopener"><span data-en="GitHub" data-ru="GitHub">GitHub</span></a>
+    <a href="repo/" target="_blank" rel="noopener"><span data-en="F-Droid repository" data-ru="F-Droid репозиторий">F-Droid repository</span></a>
+    <a href="README.md">README.md</a>
+    <span class="spacer"></span>
+    <span><span data-en="No ads, no trackers, no analytics." data-ru="Без рекламы, трекеров и аналитики.">No ads, no trackers, no analytics.</span></span>
+  </div>
 </footer>
+
 
 <div class="lb" id="lightbox" role="dialog" aria-modal="true" hidden aria-label="Screenshot viewer" data-aria-en="Screenshot viewer" data-aria-ru="Просмотр скриншота">
   <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close" data-aria-en="Close" data-aria-ru="Закрыть">×</button>
@@ -688,10 +226,8 @@
     <img id="lb-img" alt="">
     <figcaption id="lb-cap"></figcaption>
   </figure>
-  <div class="lb-nav">
-    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous screenshot" data-aria-en="Previous screenshot" data-aria-ru="Предыдущий скриншот">‹</button>
-    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next screenshot" data-aria-en="Next screenshot" data-aria-ru="Следующий скриншот">›</button>
-  </div>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous screenshot" data-aria-en="Previous screenshot" data-aria-ru="Предыдущий скриншот">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next screenshot" data-aria-en="Next screenshot" data-aria-ru="Следующий скриншот">›</button>
 </div>
 
 <script>
@@ -699,6 +235,7 @@
   var root = document.documentElement;
   var LANG_KEY = 'minis-suite-lang';
   var THEME_KEY = 'minis-suite-theme';
+  var currentLang = root.getAttribute('data-lang') === 'ru' ? 'ru' : 'en';
 
   function store(key, value) {
     try { localStorage.setItem(key, value); } catch (e) {}
@@ -708,8 +245,6 @@
   }
 
   /* ---------------------------------------------------------------- language */
-  var currentLang = 'en';
-
   function applyLang(lang) {
     var ru = lang === 'ru';
     currentLang = ru ? 'ru' : 'en';
@@ -739,17 +274,17 @@
     for (var n = 0; n < blocks.length; n++) {
       blocks[n].hidden = blocks[n].getAttribute('data-lang-block') !== currentLang;
     }
-    var btns = document.querySelectorAll('.lang-btn');
+    var btns = document.querySelectorAll('.seg button[data-lang]');
     for (var b = 0; b < btns.length; b++) {
       btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-lang') === currentLang ? 'true' : 'false');
     }
-    if (typeof refreshLightbox === 'function') refreshLightbox();
+    refreshThemeLabel();
+    refreshLightbox();
   }
 
   var langBox = document.getElementById('lang-switch');
-  applyLang(read(LANG_KEY) === 'ru' ? 'ru' : 'en');
+  applyLang(currentLang);
   if (langBox) {
-    langBox.hidden = false;
     langBox.addEventListener('click', function (ev) {
       var node = ev.target;
       while (node && node !== langBox && !(node.getAttribute && node.getAttribute('data-lang'))) {
@@ -764,33 +299,26 @@
   }
 
   /* ------------------------------------------------------------------- theme */
-  var darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-  function effectiveTheme() {
-    var t = root.getAttribute('data-theme');
-    if (t === 'dark' || t === 'light') return t;
-    return (darkQuery && darkQuery.matches) ? 'dark' : 'light';
+  function refreshThemeLabel() {
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var ru = currentLang === 'ru';
+    var label = dark ? (ru ? 'Переключить на светлую тему' : 'Switch to light theme')
+                     : (ru ? 'Переключить на тёмную тему' : 'Switch to dark theme');
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
   }
   function applyTheme(mode) {
-    root.setAttribute('data-theme', mode);
-    var btn = document.getElementById('theme-toggle');
-    if (btn) {
-      var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
-      btn.setAttribute('data-next', next);
-      btn.setAttribute('aria-pressed', effectiveTheme() === 'dark' ? 'true' : 'false');
-    }
+    root.setAttribute('data-theme', mode === 'light' ? 'light' : 'dark');
+    refreshThemeLabel();
   }
   var storedTheme = read(THEME_KEY);
-  applyTheme(storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : 'auto');
-  if (darkQuery && darkQuery.addEventListener) {
-    darkQuery.addEventListener('change', function () {
-      if (root.getAttribute('data-theme') === 'auto') applyTheme('auto');
-    });
-  }
+  applyTheme(storedTheme === 'light' ? 'light' : 'dark');
   var themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) {
-    themeBtn.hidden = false;
     themeBtn.addEventListener('click', function () {
-      var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next);
       store(THEME_KEY, next);
     });

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark"
+      data-title-en="Minis Sync — Open-source rclone cloud folder sync for Android with embedded MCP server · Minis App Suite" data-title-ru="Minis Sync — Open-source синхронизатор облачных папок на встроенном rclone с MCP-сервером · Minis App Suite"
+      data-desc-en="Lightweight cloud folder synchronizer powered by native embedded rclone (v1.76.1): one-click Google Drive OAuth with shared folders, SFTP/WebDAV/S3 via rclone.conf, bidirectional bisync, scheduler, and an embedded MCP server for AI agents." data-desc-ru="Лёгкий синхронизатор папок на базе нативного встроенного rclone (v1.76.1): вход в Google Drive в 1 клик с поддержкой расшаренных папок, импорт rclone.conf (SFTP, WebDAV, S3), двусторонний bisync, расписание и MCP-сервер для ИИ.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Minis Sync — Open-source rclone cloud folder sync for Android with embedded MCP server · Minis App Suite</title>
+<meta name="description" content="Lightweight cloud folder synchronizer powered by native embedded rclone (v1.76.1): one-click Google Drive OAuth with shared folders, SFTP/WebDAV/S3 via rclone.conf, bidirectional bisync, scheduler, and an embedded MCP server for AI agents.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Minis Sync — Open-source rclone cloud folder sync for Android with embedded MCP server · Minis App Suite">
+<meta property="og:description" content="Lightweight cloud folder synchronizer powered by native embedded rclone (v1.76.1): one-click Google Drive OAuth with shared folders, SFTP/WebDAV/S3 via rclone.conf, bidirectional bisync, scheduler, and an embedded MCP server for AI agents.">
+<link rel="preload" href="../fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" href="../assets/icons/minis-sync.png">
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("minis-suite-theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);var l=localStorage.getItem("minis-suite-lang");if(l==="ru"||l==="en"){d.setAttribute("data-lang",l);d.setAttribute("lang",l);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#screens"><span data-en="Skip to the screenshots" data-ru="Перейти к скриншотам">Skip to the screenshots</span></a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Minis App Suite</span>
+    </a>
+    <div class="tools">
+      <nav class="seg" id="lang-switch" aria-label="Language / Язык">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+      </nav>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light theme" data-aria-en="Switch to light theme" data-aria-ru="Переключить на светлую тему" title="Light / dark theme" data-title-en="Light / dark theme" data-title-ru="Светлая / тёмная тема">
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.34-.02-.67-.05-1A7 7 0 0 1 12 3z"/></svg><svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></g></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="app-hero">
+  <div class="wrap app-hero-inner">
+    <a class="backlink" href="../"><span aria-hidden="true">←</span> <span data-en="All apps" data-ru="Все приложения">All apps</span></a>
+    <div class="app-head">
+      <img class="icon" src="../assets/icons/minis-sync.png" width="84" height="84" alt="Minis Sync" data-alt-en="Minis Sync icon" data-alt-ru="Иконка Minis Sync">
+      <div>
+        <h1>Minis Sync</h1>
+        <p class="app-tagline"><span data-en="Open-source rclone cloud folder sync for Android with embedded MCP server" data-ru="Open-source синхронизатор облачных папок на встроенном rclone с MCP-сервером">Open-source rclone cloud folder sync for Android with embedded MCP server</span></p>
+      </div>
+    </div>
+    <ul class="chips"><li class="chip-ver"><span class="ver-num" data-pkg="io.github.agaruppa.minissync">0.1.1 (2)</span></li><li>System</li><li>Internet</li><li>Productivity</li><li>GPL-3.0-only</li></ul>
+    <div class="app-actions">
+      <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
+      <a class="btn" href="https://github.com/agaruppa/minis-sync/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
+      <a class="btn" href="https://github.com/agaruppa/minis-sync" target="_blank" rel="noopener"><span data-en="GitHub" data-ru="GitHub">GitHub</span></a>
+      <a class="btn" href="https://github.com/agaruppa/minis-sync/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="screens">
+  <div class="wrap">
+    <div class="section-head"><h2><span data-en="Screenshots" data-ru="Скриншоты">Screenshots</span></h2></div>
+  </div>
+  <div class="wrap">
+  <div class="gallery" data-shots="minis-sync">
+    <figure class="shot">
+      <a class="shot-link" href="../assets/screens/minis-sync-01.png" data-group="minis-sync" data-cap-en="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-cap-ru="Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование" aria-label="Enlarge screenshot: Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-aria-en="Enlarge screenshot: Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-aria-ru="Увеличить скриншот: Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование">
+        <span class="phone"><img src="../assets/screens/minis-sync-01.png" alt="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-alt-en="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-alt-ru="Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование" width="720" height="1600" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><span data-en="Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes" data-ru="Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование">Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes</span></figcaption>
+    </figure>
+    <figure class="shot">
+      <a class="shot-link" href="../assets/screens/minis-sync-02.png" data-group="minis-sync" data-cap-en="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-cap-ru="Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)" aria-label="Enlarge screenshot: Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-aria-en="Enlarge screenshot: Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-aria-ru="Увеличить скриншот: Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)">
+        <span class="phone"><img src="../assets/screens/minis-sync-02.png" alt="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-alt-en="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-alt-ru="Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)" width="720" height="1600" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><span data-en="Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)" data-ru="Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)">Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)</span></figcaption>
+    </figure>
+    <figure class="shot">
+      <a class="shot-link" href="../assets/screens/minis-sync-03.png" data-group="minis-sync" data-cap-en="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-cap-ru="Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления" aria-label="Enlarge screenshot: Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-aria-en="Enlarge screenshot: Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-aria-ru="Увеличить скриншот: Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления">
+        <span class="phone"><img src="../assets/screens/minis-sync-03.png" alt="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-alt-en="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-alt-ru="Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления" width="720" height="1600" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><span data-en="Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates" data-ru="Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления">Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates</span></figcaption>
+    </figure>
+  </div>
+    <p class="gallery-hint"><span data-en="Swipe for more · tap a screenshot to enlarge." data-ru="Листайте в сторону · нажмите на скриншот, чтобы увеличить.">Swipe for more · tap a screenshot to enlarge.</span></p>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head"><h2><span data-en="About this app" data-ru="Об этом приложении">About this app</span></h2></div>
+<div class="lede-block" lang="en" data-lang-block="en">
+<p>Lightweight cloud folder synchronizer powered by native embedded rclone (v1.76.1): one-click Google Drive OAuth with shared folders, SFTP/WebDAV/S3 via rclone.conf, bidirectional bisync, scheduler, and an embedded MCP server for AI agents.</p>
+</div>
+<div class="lede-block" lang="ru" data-lang-block="ru" hidden>
+<p>Лёгкий синхронизатор папок на базе нативного встроенного rclone (v1.76.1): вход в Google Drive в 1 клик с поддержкой расшаренных папок, импорт rclone.conf (SFTP, WebDAV, S3), двусторонний bisync, расписание и MCP-сервер для ИИ.</p>
+</div>
+<div class="prose" lang="en" data-lang-block="en">
+<h4>Overview</h4>
+<p>Minis Sync brings the full power of upstream <code>rclone</code> (v1.76.1 compiled natively as <code>librclone.so</code>) into a clean, modern Android interface built in the unified Minis App Suite style. Connect Google Drive in one tap via browser OAuth—including support for shared folders (<code>root_folder_id</code> / <code>shared_with_me</code>)—or import any existing <code>rclone.conf</code> for SFTP, WebDAV, Nextcloud, S3, Dropbox, and dozens of other backends.</p>
+<p>Create bidirectional (<code>rclone bisync</code>), upload copy, download copy, or mirror tasks with scheduled background runs, <code>.nomedia</code> gallery protection, and detailed run logs. An embedded Streamable HTTP MCP server (<code>port 8798</code>, Bearer auth, localhost + Tailscale/LAN) lets Minis AI and other agents list remotes, manage sync tasks, trigger runs, and copy cloud files directly.</p>
+<h4>Key Features</h4>
+<ul><li>Native embedded <code>rclone</code> (<code>librclone.so</code>, v1.76.1, arm64-v8a) — fast, reliable, and compatible with standard rclone remotes</li><li>One-click Google Drive OAuth login with shared folder support (<code>root_folder_id</code> / <code>shared_with_me</code>) + direct <code>rclone.conf</code> import for SFTP, WebDAV, S3, etc.</li><li>Flexible sync modes: bidirectional (<code>rclone bisync</code>), upload copy, cloud mirror, download copy, and local mirror with background scheduling and <code>.nomedia</code> protection</li><li>Embedded Streamable HTTP MCP server (JSON-RPC 2.0, port 8798, Bearer auth) with 12 tools (<code>sync_status</code>, <code>sync_list_remotes</code>, <code>sync_run</code>, <code>sync_ls</code>, <code>sync_copy</code>, etc.)</li><li>Unified 2-level Minis App Suite Settings hub, Minis Launcher theme sync, biometric lock (without interrupting MCP), and local folder APK self-updater</li><li>100% open source: app licensed under GPL-3.0-only (embedded rclone under MIT), zero ads and zero telemetry</li></ul>
+<h4>Technical Details</h4>
+<ul><li><strong>Package ID:</strong> <code>io.github.agaruppa.minissync</code></li><li><strong>Latest Version:</strong> <code>0.1.1</code> (versionCode <code>2</code>)</li><li><strong>Minimum Android:</strong> Android 8.0+ (API 26)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> System, Internet, Productivity</li><li><strong>Tech Stack:</strong> Kotlin, Jetpack Compose, embedded rclone (v1.76.1 librclone.so), Streamable HTTP MCP</li></ul>
+</div>
+<div class="prose" lang="ru" data-lang-block="ru" hidden>
+<h4>Подробнее</h4>
+<p>Minis Sync переносит мощь актуального <code>rclone</code> (v1.76.1, собран нативно как <code>librclone.so</code>) в лёгкий и понятный интерфейс Android в едином стиле Minis App Suite. Подключайте Google Drive в один клик через браузер — включая работу с расшаренными папками (<code>root_folder_id</code> / <code>shared_with_me</code>) — или импортируйте готовый <code>rclone.conf</code> для SFTP, WebDAV, Nextcloud, S3 и десятков других облачных хранилищ.</p>
+<p>Поддерживаются двусторонняя синхронизация (<code>rclone bisync</code>), выгрузка/скачивание без удаления, зеркалирование, фоновое расписание, защита папок от галереи (<code>.nomedia</code>) и подробный журнал операций. Встроенный Streamable HTTP MCP-сервер (порт <code>8798</code>, Bearer-токен, localhost и Tailscale/LAN) даёт Minis AI и другим агентам прямой доступ к управлению задачами, запуску синка и работе с файлами в облаках.</p>
+<h4>Ключевые возможности</h4>
+<ul><li>Встроенный свежий <code>rclone</code> (<code>librclone.so</code>, v1.76.1, arm64-v8a) — высокая скорость и полная совместимость с экосистемой rclone</li><li>Вход в Google Drive в 1 клик с поддержкой расшаренных папок (<code>root_folder_id</code> / <code>shared_with_me</code>) и импорт готового <code>rclone.conf</code> (SFTP, WebDAV, S3 и др.)</li><li>5 режимов синхронизации: двусторонняя (<code>bisync</code>), выгрузка, зеркало в облако, скачивание и зеркало с облака + расписание и автозащита <code>.nomedia</code></li><li>Встроенный Streamable HTTP MCP-сервер (JSON-RPC 2.0, порт 8798, Bearer-токен) с 12 инструментами (<code>sync_status</code>, <code>sync_list_remotes</code>, <code>sync_run</code>, <code>sync_ls</code>, <code>sync_copy</code> и др.)</li><li>Единый двухуровневый центр настроек Minis App Suite, синхронизация темы с Minis Launcher, вход по отпечатку пальца (не блокирует MCP) и самообновление APK</li><li>100% открытый код: приложение под лицензией GPL-3.0-only (встроенный rclone — MIT), без рекламы и слежки</li></ul>
+<h4>Технические характеристики</h4>
+<ul><li><strong>Пакет (Package ID):</strong> <code>io.github.agaruppa.minissync</code></li><li><strong>Актуальная версия:</strong> <code>0.1.1</code> (versionCode <code>2</code>)</li><li><strong>Минимальный Android:</strong> Android 8.0+ (API 26)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> System, Internet, Productivity</li><li><strong>Технологии:</strong> Kotlin, Jetpack Compose, embedded rclone (v1.76.1 librclone.so), Streamable HTTP MCP</li></ul>
+</div>
+    <dl class="meta-strip">
+      <div><dt><span data-en="Package" data-ru="Пакет">Package</span></dt><dd><code>io.github.agaruppa.minissync</code></dd></div>
+      <div><dt><span data-en="Version" data-ru="Версия">Version</span></dt><dd><span class="ver-num" data-pkg="io.github.agaruppa.minissync">0.1.1 (2)</span></dd></div>
+      <div><dt><span data-en="License" data-ru="Лицензия">License</span></dt><dd><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GPL-3.0-only</a></dd></div>
+      <div><dt><span data-en="Source" data-ru="Исходники">Source</span></dt><dd><a href="https://github.com/agaruppa/minis-sync" target="_blank" rel="noopener">https://github.com/agaruppa/minis-sync</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="others">
+  <div class="wrap">
+    <div class="section-head"><h2><span data-en="Other apps" data-ru="Другие приложения">Other apps</span></h2></div>
+    <div class="others">
+      <a class="other" href="../minis-launcher/">
+        <img src="../assets/icons/minis-launcher.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Launcher</b><span><span data-en="Minimalist, fast one-handed Android launcher" data-ru="Минималистичный и быстрый Android-лончер для управления одной рукой">Minimalist, fast one-handed Android launcher</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-weather/">
+        <img src="../assets/icons/minis-weather.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Weather</b><span><span data-en="Open-source weather with interactive 10-day charts, live GeoMet radar &amp;amp; ECCC alerts" data-ru="Погода с открытым кодом: интерактивные графики на 10 дней, радар GeoMet и предупреждения ECCC">Open-source weather with interactive 10-day charts, live GeoMet radar &amp; ECCC alerts</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-news/">
+        <img src="../assets/icons/minis-news.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis News</b><span><span data-en="Magazine-style RSS/Atom reader with full-text extraction and AI translation" data-ru="Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом">Magazine-style RSS/Atom reader with full-text extraction and AI translation</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../sysline/">
+        <img src="../assets/icons/sysline.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>SysLine</b><span><span data-en="Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp;amp; storage stats" data-ru="Миниатюрный виджет живых системных показателей без единого разрешения">Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp; storage stats</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-downloader/">
+        <img src="../assets/icons/minis-downloader.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Downloader (DM)</b><span><span data-en="Open-source multi-threaded download manager with AI agent remote control via MCP" data-ru="Менеджер загрузок с открытым кодом и управлением для ИИ-агентов через MCP">Open-source multi-threaded download manager with AI agent remote control via MCP</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-wiki/">
+        <img src="../assets/icons/minis-wiki.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Wiki</b><span><span data-en="100% offline Kiwix ZIM knowledge search &amp;amp; reader with on-device ONNX translation" data-ru="100% оффлайн-поисковик и ридер баз Kiwix ZIM с локальным переводом на ONNX">100% offline Kiwix ZIM knowledge search &amp; reader with on-device ONNX translation</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-crm/">
+        <img src="../assets/icons/minis-crm.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis CRM</b><span><span data-en="Offline-first field &amp;amp; property CRM with FTS4 search, dispatch board &amp;amp; built-in MCP server" data-ru="Оффлайн CRM для объектов и выездных работ с поиском FTS4, доской нарядов и MCP-сервером">Offline-first field &amp; property CRM with FTS4 search, dispatch board &amp; built-in MCP server</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>© agaruppa · GPL-3.0-only</span>
+    <a href="https://github.com/agaruppa" target="_blank" rel="noopener"><span data-en="GitHub" data-ru="GitHub">GitHub</span></a>
+    <a href="../repo/" target="_blank" rel="noopener"><span data-en="F-Droid repository" data-ru="F-Droid репозиторий">F-Droid repository</span></a>
+    <a href="../README.md">README.md</a>
+    <span class="spacer"></span>
+    <span><span data-en="No ads, no trackers, no analytics." data-ru="Без рекламы, трекеров и аналитики.">No ads, no trackers, no analytics.</span></span>
+  </div>
+</footer>
+
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" hidden aria-label="Screenshot viewer" data-aria-en="Screenshot viewer" data-aria-ru="Просмотр скриншота">
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close" data-aria-en="Close" data-aria-ru="Закрыть">×</button>
+  <figure class="lb-figure">
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous screenshot" data-aria-en="Previous screenshot" data-aria-ru="Предыдущий скриншот">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next screenshot" data-aria-en="Next screenshot" data-aria-ru="Следующий скриншот">›</button>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var LANG_KEY = 'minis-suite-lang';
+  var THEME_KEY = 'minis-suite-theme';
+  var currentLang = root.getAttribute('data-lang') === 'ru' ? 'ru' : 'en';
+
+  function store(key, value) {
+    try { localStorage.setItem(key, value); } catch (e) {}
+  }
+  function read(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  /* ---------------------------------------------------------------- language */
+  function applyLang(lang) {
+    var ru = lang === 'ru';
+    currentLang = ru ? 'ru' : 'en';
+    root.setAttribute('lang', currentLang);
+    root.setAttribute('data-lang', currentLang);
+    document.title = root.getAttribute(ru ? 'data-title-ru' : 'data-title-en');
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute('content', root.getAttribute(ru ? 'data-desc-ru' : 'data-desc-en'));
+
+    var nodes = document.querySelectorAll('[data-en][data-ru]');
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].innerHTML = nodes[i].getAttribute(ru ? 'data-ru' : 'data-en');
+    }
+    var imgs = document.querySelectorAll('[data-alt-en][data-alt-ru]');
+    for (var j = 0; j < imgs.length; j++) {
+      imgs[j].setAttribute('alt', imgs[j].getAttribute(ru ? 'data-alt-ru' : 'data-alt-en'));
+    }
+    var titled = document.querySelectorAll('[data-title-en][data-title-ru]');
+    for (var k = 0; k < titled.length; k++) {
+      titled[k].setAttribute('title', titled[k].getAttribute(ru ? 'data-title-ru' : 'data-title-en'));
+    }
+    var labelled = document.querySelectorAll('[data-aria-en][data-aria-ru]');
+    for (var m = 0; m < labelled.length; m++) {
+      labelled[m].setAttribute('aria-label', labelled[m].getAttribute(ru ? 'data-aria-ru' : 'data-aria-en'));
+    }
+    var blocks = document.querySelectorAll('[data-lang-block]');
+    for (var n = 0; n < blocks.length; n++) {
+      blocks[n].hidden = blocks[n].getAttribute('data-lang-block') !== currentLang;
+    }
+    var btns = document.querySelectorAll('.seg button[data-lang]');
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-lang') === currentLang ? 'true' : 'false');
+    }
+    refreshThemeLabel();
+    refreshLightbox();
+  }
+
+  var langBox = document.getElementById('lang-switch');
+  applyLang(currentLang);
+  if (langBox) {
+    langBox.addEventListener('click', function (ev) {
+      var node = ev.target;
+      while (node && node !== langBox && !(node.getAttribute && node.getAttribute('data-lang'))) {
+        node = node.parentNode;
+      }
+      if (!node || node === langBox || !node.getAttribute) return;
+      var lang = node.getAttribute('data-lang');
+      if (lang !== 'ru' && lang !== 'en') return;
+      applyLang(lang);
+      store(LANG_KEY, lang);
+    });
+  }
+
+  /* ------------------------------------------------------------------- theme */
+  function refreshThemeLabel() {
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var ru = currentLang === 'ru';
+    var label = dark ? (ru ? 'Переключить на светлую тему' : 'Switch to light theme')
+                     : (ru ? 'Переключить на тёмную тему' : 'Switch to dark theme');
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+  }
+  function applyTheme(mode) {
+    root.setAttribute('data-theme', mode === 'light' ? 'light' : 'dark');
+    refreshThemeLabel();
+  }
+  var storedTheme = read(THEME_KEY);
+  applyTheme(storedTheme === 'light' ? 'light' : 'dark');
+  var themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      store(THEME_KEY, next);
+    });
+  }
+
+  /* ---------------------------------------------------------------- lightbox */
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  var lbPrev = document.getElementById('lb-prev');
+  var lbNext = document.getElementById('lb-next');
+  var lbClose = document.getElementById('lb-close');
+  var group = [];
+  var pos = 0;
+  var opener = null;
+
+  function caption(el) {
+    return el.getAttribute(currentLang === 'ru' ? 'data-cap-ru' : 'data-cap-en') || '';
+  }
+  function refreshLightbox() {
+    if (!lb || lb.hidden) return;
+    var el = group[pos];
+    if (!el) return;
+    var cap = caption(el);
+    lbImg.alt = cap;
+    lbCap.textContent = cap;
+  }
+  function show(i) {
+    if (!group.length) return;
+    pos = (i + group.length) % group.length;
+    var el = group[pos];
+    lbImg.src = el.getAttribute('href');
+    var cap = caption(el);
+    lbImg.alt = cap;
+    lbCap.textContent = cap;
+    var many = group.length > 1;
+    lbPrev.hidden = !many;
+    lbNext.hidden = !many;
+  }
+  function openLightbox(link) {
+    group = Array.prototype.slice.call(
+      document.querySelectorAll('.shot-link[data-group="' + link.getAttribute('data-group') + '"]'));
+    var start = group.indexOf(link);
+    opener = link;
+    show(start < 0 ? 0 : start);
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    document.body.classList.remove('lb-open');
+    if (opener && opener.focus) opener.focus();
+    opener = null;
+  }
+
+  if (lb) {
+    document.addEventListener('click', function (ev) {
+      var node = ev.target;
+      while (node && node !== document && !(node.classList && node.classList.contains('shot-link'))) {
+        node = node.parentNode;
+      }
+      if (node && node !== document && node.classList && node.classList.contains('shot-link')) {
+        ev.preventDefault();
+        openLightbox(node);
+      }
+    });
+    lbClose.addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', function () { show(pos - 1); });
+    lbNext.addEventListener('click', function () { show(pos + 1); });
+    lb.addEventListener('click', function (ev) { if (ev.target === lb) closeLightbox(); });
+    document.addEventListener('keydown', function (ev) {
+      if (lb.hidden) return;
+      if (ev.key === 'Escape') { closeLightbox(); }
+      else if (ev.key === 'ArrowLeft') { show(pos - 1); }
+      else if (ev.key === 'ArrowRight') { show(pos + 1); }
+    });
+  }
+})();
+</script>
+</body>
+</html>

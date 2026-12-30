@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark"
+      data-title-en="Minis News — Magazine-style RSS/Atom reader with full-text extraction and AI translation · Minis App Suite" data-title-ru="Minis News — Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом · Minis App Suite"
+      data-desc-en="Clean, Flipboard-inspired offline RSS &amp; Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor &amp; ad stripper, AI translation, FTS4 full-text search, OPML sync, and fullscreen reading." data-desc-ru="Чистый оффлайн RSS/Atom-ридер в стиле Flipboard на Jetpack Compose: журнальная сетка, встроенный экстрактор полного текста и чистка от рекламы, ИИ-перевод, полнотекстовый поиск FTS4, OPML и полноэкранный режим.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Minis News — Magazine-style RSS/Atom reader with full-text extraction and AI translation · Minis App Suite</title>
+<meta name="description" content="Clean, Flipboard-inspired offline RSS &amp; Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor &amp; ad stripper, AI translation, FTS4 full-text search, OPML sync, and fullscreen reading.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Minis News — Magazine-style RSS/Atom reader with full-text extraction and AI translation · Minis App Suite">
+<meta property="og:description" content="Clean, Flipboard-inspired offline RSS &amp; Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor &amp; ad stripper, AI translation, FTS4 full-text search, OPML sync, and fullscreen reading.">
+<link rel="preload" href="../fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" href="../assets/icons/minis-news.png">
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("minis-suite-theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);var l=localStorage.getItem("minis-suite-lang");if(l==="ru"||l==="en"){d.setAttribute("data-lang",l);d.setAttribute("lang",l);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#screens"><span data-en="Skip to the screenshots" data-ru="Перейти к скриншотам">Skip to the screenshots</span></a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Minis App Suite</span>
+    </a>
+    <div class="tools">
+      <nav class="seg" id="lang-switch" aria-label="Language / Язык">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+      </nav>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light theme" data-aria-en="Switch to light theme" data-aria-ru="Переключить на светлую тему" title="Light / dark theme" data-title-en="Light / dark theme" data-title-ru="Светлая / тёмная тема">
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.34-.02-.67-.05-1A7 7 0 0 1 12 3z"/></svg><svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></g></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="app-hero">
+  <div class="wrap app-hero-inner">
+    <a class="backlink" href="../"><span aria-hidden="true">←</span> <span data-en="All apps" data-ru="Все приложения">All apps</span></a>
+    <div class="app-head">
+      <img class="icon" src="../assets/icons/minis-news.png" width="84" height="84" alt="Minis News" data-alt-en="Minis News icon" data-alt-ru="Иконка Minis News">
+      <div>
+        <h1>Minis News</h1>
+        <p class="app-tagline"><span data-en="Magazine-style RSS/Atom reader with full-text extraction and AI translation" data-ru="Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом">Magazine-style RSS/Atom reader with full-text extraction and AI translation</span></p>
+      </div>
+    </div>
+    <ul class="chips"><li class="chip-ver"><span class="ver-num" data-pkg="io.github.agaruppa.minisnews">0.1.9 (10)</span></li><li>News &amp; Magazines</li><li>Reading</li><li>GPL-3.0-only</li></ul>
+    <div class="app-actions">
+      <a class="btn btn-primary" href="https://fdroid.link/#https://agaruppa.github.io/fdroid/repo?fingerprint=5EEED62949822AEED27074DF3327EC41A0D9031059EF56C8E216B688A7E10DEF" target="_blank" rel="noopener"><span data-en="Add to F-Droid" data-ru="Добавить в F-Droid">Add to F-Droid</span></a>
+      <a class="btn" href="https://github.com/agaruppa/minisnews/releases/latest" target="_blank" rel="noopener"><span data-en="Download APK" data-ru="Скачать APK">Download APK</span></a>
+      <a class="btn" href="https://github.com/agaruppa/minisnews" target="_blank" rel="noopener"><span data-en="GitHub" data-ru="GitHub">GitHub</span></a>
+      <a class="btn" href="https://github.com/agaruppa/minisnews/issues" target="_blank" rel="noopener"><span data-en="Issues" data-ru="Ошибки">Issues</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="screens">
+  <div class="wrap">
+    <div class="section-head"><h2><span data-en="Screenshots" data-ru="Скриншоты">Screenshots</span></h2></div>
+  </div>
+  <div class="wrap">
+  <div class="gallery" data-shots="minis-news">
+    <figure class="shot">
+      <a class="shot-link" href="../assets/screens/minis-news-01.png" data-group="minis-news" data-cap-en="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-cap-ru="Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой" aria-label="Enlarge screenshot: Flipboard-inspired magazine layout with hero stories and two-column image cards" data-aria-en="Enlarge screenshot: Flipboard-inspired magazine layout with hero stories and two-column image cards" data-aria-ru="Увеличить скриншот: Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой">
+        <span class="phone"><img src="../assets/screens/minis-news-01.png" alt="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-alt-en="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-alt-ru="Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой" width="720" height="1600" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><span data-en="Flipboard-inspired magazine layout with hero stories and two-column image cards" data-ru="Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой">Flipboard-inspired magazine layout with hero stories and two-column image cards</span></figcaption>
+    </figure>
+    <figure class="shot">
+      <a class="shot-link" href="../assets/screens/minis-news-02.png" data-group="minis-news" data-cap-en="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-cap-ru="Чистая читалка полного текста статей с переводом и очисткой в одно нажатие" aria-label="Enlarge screenshot: Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-aria-en="Enlarge screenshot: Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-aria-ru="Увеличить скриншот: Чистая читалка полного текста статей с переводом и очисткой в одно нажатие">
+        <span class="phone"><img src="../assets/screens/minis-news-02.png" alt="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-alt-en="Distraction-free full-text article reader with one-tap AI translation &amp; cleanup" data-alt-ru="Чистая читалка полного текста статей с переводом и очисткой в одно нажатие" width="720" height="1600" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><span data-en="Distraction-free full-text article reader with one-tap AI translation &amp;amp; cleanup" data-ru="Чистая читалка полного текста статей с переводом и очисткой в одно нажатие">Distraction-free full-text article reader with one-tap AI translation &amp; cleanup</span></figcaption>
+    </figure>
+    <figure class="shot">
+      <a class="shot-link" href="../assets/screens/minis-news-03.png" data-group="minis-news" data-cap-en="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-cap-ru="Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML" aria-label="Enlarge screenshot: Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-aria-en="Enlarge screenshot: Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-aria-ru="Увеличить скриншот: Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML">
+        <span class="phone"><img src="../assets/screens/minis-news-03.png" alt="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-alt-en="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-alt-ru="Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML" width="720" height="1600" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><span data-en="Folders, RSS/Atom feed management, daily quotas and OPML import/export" data-ru="Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML">Folders, RSS/Atom feed management, daily quotas and OPML import/export</span></figcaption>
+    </figure>
+    <figure class="shot">
+      <a class="shot-link" href="../assets/screens/minis-news-04.png" data-group="minis-news" data-cap-en="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-cap-ru="Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап" aria-label="Enlarge screenshot: Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-aria-en="Enlarge screenshot: Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-aria-ru="Увеличить скриншот: Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап">
+        <span class="phone"><img src="../assets/screens/minis-news-04.png" alt="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-alt-en="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-alt-ru="Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап" width="720" height="1600" loading="lazy" decoding="async"></span>
+      </a>
+      <figcaption><span data-en="Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup" data-ru="Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап">Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup</span></figcaption>
+    </figure>
+  </div>
+    <p class="gallery-hint"><span data-en="Swipe for more · tap a screenshot to enlarge." data-ru="Листайте в сторону · нажмите на скриншот, чтобы увеличить.">Swipe for more · tap a screenshot to enlarge.</span></p>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head"><h2><span data-en="About this app" data-ru="Об этом приложении">About this app</span></h2></div>
+<div class="lede-block" lang="en" data-lang-block="en">
+<p>Clean, Flipboard-inspired offline RSS &amp; Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor &amp; ad stripper, AI translation, FTS4 full-text search, OPML sync, and fullscreen reading.</p>
+</div>
+<div class="lede-block" lang="ru" data-lang-block="ru" hidden>
+<p>Чистый оффлайн RSS/Atom-ридер в стиле Flipboard на Jetpack Compose: журнальная сетка, встроенный экстрактор полного текста и чистка от рекламы, ИИ-перевод, полнотекстовый поиск FTS4, OPML и полноэкранный режим.</p>
+</div>
+<div class="prose" lang="en" data-lang-block="en">
+<h4>Overview</h4>
+<p>Minis News is a modern, self-contained RSS 2.0 / Atom 1.0 / RDF reader designed for fast, pleasant daily reading without third-party cloud accounts. Its magazine view highlights rich cover imagery in a clean Material 3 layout with dynamic Material You colors or automatic Minis Launcher theme sync.</p>
+<p>Under the hood, Minis News pairs an 8-thread OkHttp feed refresher (with ETag/304 caching and automatic feed discovery from site URLs) with a custom in-app full-text extractor, rule-based ad stripper, and optional one-pass AI translation &amp; article cleanup via any OpenAI-compatible provider.</p>
+<h4>Key Features</h4>
+<ul><li>Magazine, card, and compact layouts with customizable corner radius, day grouping, unread/starred filters, and per-feed daily quotas</li><li>Built-in full-text article extractor and ad stripper (jsoup) plus true fullscreen reading mode and configurable swipe gestures</li><li>One-tap AI translation &amp; cleanup for headlines and full articles using configurable OpenAI-compatible endpoints and models</li><li>Instant offline SQLite FTS4 full-text search with feed, folder, starred, and date filters plus saved searches</li><li>Full OPML import/export (from file or clipboard), folder organization, WorkManager background refresh, and Markdown article export</li><li>Material You dynamic palette &amp; Minis Launcher theme sync, JSON settings backup, and zero tracking</li></ul>
+<h4>Technical Details</h4>
+<ul><li><strong>Package ID:</strong> <code>io.github.agaruppa.minisnews</code></li><li><strong>Latest Version:</strong> <code>0.1.9</code> (versionCode <code>10</code>)</li><li><strong>Minimum Android:</strong> Android 11+ (API 30)</li><li><strong>License:</strong> <code>GPL-3.0-only</code> (100% FOSS, no ads, no trackers)</li><li><strong>Categories:</strong> News &amp; Magazines, Reading</li><li><strong>Tech Stack:</strong> Kotlin, Jetpack Compose, Material 3, Room + FTS4, OkHttp, Coil 3, jsoup</li></ul>
+</div>
+<div class="prose" lang="ru" data-lang-block="ru" hidden>
+<h4>Подробнее</h4>
+<p>Minis News — современный автономный ридер RSS 2.0 / Atom 1.0 / RDF для комфортного чтения новостей без сторонних облачных сервисов и аккаунтов. Журнальная вёрстка подчёркивает иллюстрации и заголовки в чистом стиле Material 3 с поддержкой динамической палитры Material You и синхронизации темы с Minis Launcher.</p>
+<p>Внутри работают 8-поточный загрузчик лент на OkHttp (с ETag/304 и автопоиском RSS по адресу сайта), собственный экстрактор полного текста статей, модуль очистки от рекламных блоков и опциональный ИИ-перевод с очисткой текста в один проход через любой OpenAI-совместимый API.</p>
+<h4>Ключевые возможности</h4>
+<ul><li>Журнальный, карточный и компактный режимы ленты, группировка по дням, фильтры «Все / Непрочитанные / Звёзды» и дневные квоты для каналов</li><li>Собственный экстрактор полного текста статей и чистка от рекламы, настоящий полноэкранный режим и настраиваемые жесты в списке и читалке</li><li>ИИ-перевод и ИИ-очистка заголовков и статей в одно нажатие с выбором провайдера, модели и собственного OpenAI-совместимого адреса</li><li>Мгновенный оффлайн-поиск по всей базе (SQLite FTS4) с фильтрами по папке, каналу, звёздам и периоду, а также сохранённые поиски</li><li>Импорт и экспорт подписок OPML (из файла или буфера обмена), папки, фоновое автообновление через WorkManager и экспорт статей в Markdown</li><li>Динамические цвета Material You, синхронизация темы с Minis Launcher, JSON-бэкап настроек и полное отсутствие рекламы и трекеров</li></ul>
+<h4>Технические характеристики</h4>
+<ul><li><strong>Пакет (Package ID):</strong> <code>io.github.agaruppa.minisnews</code></li><li><strong>Актуальная версия:</strong> <code>0.1.9</code> (versionCode <code>10</code>)</li><li><strong>Минимальный Android:</strong> Android 11+ (API 30)</li><li><strong>Лицензия:</strong> <code>GPL-3.0-only</code> (100% open-source, без рекламы и трекеров)</li><li><strong>Категории:</strong> News &amp; Magazines, Reading</li><li><strong>Технологии:</strong> Kotlin, Jetpack Compose, Material 3, Room + FTS4, OkHttp, Coil 3, jsoup</li></ul>
+</div>
+    <dl class="meta-strip">
+      <div><dt><span data-en="Package" data-ru="Пакет">Package</span></dt><dd><code>io.github.agaruppa.minisnews</code></dd></div>
+      <div><dt><span data-en="Version" data-ru="Версия">Version</span></dt><dd><span class="ver-num" data-pkg="io.github.agaruppa.minisnews">0.1.9 (10)</span></dd></div>
+      <div><dt><span data-en="License" data-ru="Лицензия">License</span></dt><dd><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GPL-3.0-only</a></dd></div>
+      <div><dt><span data-en="Source" data-ru="Исходники">Source</span></dt><dd><a href="https://github.com/agaruppa/minisnews" target="_blank" rel="noopener">https://github.com/agaruppa/minisnews</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="others">
+  <div class="wrap">
+    <div class="section-head"><h2><span data-en="Other apps" data-ru="Другие приложения">Other apps</span></h2></div>
+    <div class="others">
+      <a class="other" href="../minis-launcher/">
+        <img src="../assets/icons/minis-launcher.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Launcher</b><span><span data-en="Minimalist, fast one-handed Android launcher" data-ru="Минималистичный и быстрый Android-лончер для управления одной рукой">Minimalist, fast one-handed Android launcher</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-weather/">
+        <img src="../assets/icons/minis-weather.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Weather</b><span><span data-en="Open-source weather with interactive 10-day charts, live GeoMet radar &amp;amp; ECCC alerts" data-ru="Погода с открытым кодом: интерактивные графики на 10 дней, радар GeoMet и предупреждения ECCC">Open-source weather with interactive 10-day charts, live GeoMet radar &amp; ECCC alerts</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../sysline/">
+        <img src="../assets/icons/sysline.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>SysLine</b><span><span data-en="Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp;amp; storage stats" data-ru="Миниатюрный виджет живых системных показателей без единого разрешения">Tiny zero-permission home-screen widget with live RAM, CPU, battery &amp; storage stats</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-downloader/">
+        <img src="../assets/icons/minis-downloader.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Downloader (DM)</b><span><span data-en="Open-source multi-threaded download manager with AI agent remote control via MCP" data-ru="Менеджер загрузок с открытым кодом и управлением для ИИ-агентов через MCP">Open-source multi-threaded download manager with AI agent remote control via MCP</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-wiki/">
+        <img src="../assets/icons/minis-wiki.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Wiki</b><span><span data-en="100% offline Kiwix ZIM knowledge search &amp;amp; reader with on-device ONNX translation" data-ru="100% оффлайн-поисковик и ридер баз Kiwix ZIM с локальным переводом на ONNX">100% offline Kiwix ZIM knowledge search &amp; reader with on-device ONNX translation</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-crm/">
+        <img src="../assets/icons/minis-crm.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis CRM</b><span><span data-en="Offline-first field &amp;amp; property CRM with FTS4 search, dispatch board &amp;amp; built-in MCP server" data-ru="Оффлайн CRM для объектов и выездных работ с поиском FTS4, доской нарядов и MCP-сервером">Offline-first field &amp; property CRM with FTS4 search, dispatch board &amp; built-in MCP server</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="other" href="../minis-sync/">
+        <img src="../assets/icons/minis-sync.png" width="40" height="40" alt="" aria-hidden="true">
+        <span><b>Minis Sync</b><span><span data-en="Open-source rclone cloud folder sync for Android with embedded MCP server" data-ru="Open-source синхронизатор облачных папок на встроенном rclone с MCP-сервером">Open-source rclone cloud folder sync for Android with embedded MCP server</span></span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>© agaruppa · GPL-3.0-only</span>
+    <a href="https://github.com/agaruppa" target="_blank" rel="noopener"><span data-en="GitHub" data-ru="GitHub">GitHub</span></a>
+    <a href="../repo/" target="_blank" rel="noopener"><span data-en="F-Droid repository" data-ru="F-Droid репозиторий">F-Droid repository</span></a>
+    <a href="../README.md">README.md</a>
+    <span class="spacer"></span>
+    <span><span data-en="No ads, no trackers, no analytics." data-ru="Без рекламы, трекеров и аналитики.">No ads, no trackers, no analytics.</span></span>
+  </div>
+</footer>
+
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" hidden aria-label="Screenshot viewer" data-aria-en="Screenshot viewer" data-aria-ru="Просмотр скриншота">
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close" data-aria-en="Close" data-aria-ru="Закрыть">×</button>
+  <figure class="lb-figure">
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous screenshot" data-aria-en="Previous screenshot" data-aria-ru="Предыдущий скриншот">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next screenshot" data-aria-en="Next screenshot" data-aria-ru="Следующий скриншот">›</button>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var LANG_KEY = 'minis-suite-lang';
+  var THEME_KEY = 'minis-suite-theme';
+  var currentLang = root.getAttribute('data-lang') === 'ru' ? 'ru' : 'en';
+
+  function store(key, value) {
+    try { localStorage.setItem(key, value); } catch (e) {}
+  }
+  function read(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  /* ---------------------------------------------------------------- language */
+  function applyLang(lang) {
+    var ru = lang === 'ru';
+    currentLang = ru ? 'ru' : 'en';
+    root.setAttribute('lang', currentLang);
+    root.setAttribute('data-lang', currentLang);
+    document.title = root.getAttribute(ru ? 'data-title-ru' : 'data-title-en');
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute('content', root.getAttribute(ru ? 'data-desc-ru' : 'data-desc-en'));
+
+    var nodes = document.querySelectorAll('[data-en][data-ru]');
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].innerHTML = nodes[i].getAttribute(ru ? 'data-ru' : 'data-en');
+    }
+    var imgs = document.querySelectorAll('[data-alt-en][data-alt-ru]');
+    for (var j = 0; j < imgs.length; j++) {
+      imgs[j].setAttribute('alt', imgs[j].getAttribute(ru ? 'data-alt-ru' : 'data-alt-en'));
+    }
+    var titled = document.querySelectorAll('[data-title-en][data-title-ru]');
+    for (var k = 0; k < titled.length; k++) {
+      titled[k].setAttribute('title', titled[k].getAttribute(ru ? 'data-title-ru' : 'data-title-en'));
+    }
+    var labelled = document.querySelectorAll('[data-aria-en][data-aria-ru]');
+    for (var m = 0; m < labelled.length; m++) {
+      labelled[m].setAttribute('aria-label', labelled[m].getAttribute(ru ? 'data-aria-ru' : 'data-aria-en'));
+    }
+    var blocks = document.querySelectorAll('[data-lang-block]');
+    for (var n = 0; n < blocks.length; n++) {
+      blocks[n].hidden = blocks[n].getAttribute('data-lang-block') !== currentLang;
+    }
+    var btns = document.querySelectorAll('.seg button[data-lang]');
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-lang') === currentLang ? 'true' : 'false');
+    }
+    refreshThemeLabel();
+    refreshLightbox();
+  }
+
+  var langBox = document.getElementById('lang-switch');
+  applyLang(currentLang);
+  if (langBox) {
+    langBox.addEventListener('click', function (ev) {
+      var node = ev.target;
+      while (node && node !== langBox && !(node.getAttribute && node.getAttribute('data-lang'))) {
+        node = node.parentNode;
+      }
+      if (!node || node === langBox || !node.getAttribute) return;
+      var lang = node.getAttribute('data-lang');
+      if (lang !== 'ru' && lang !== 'en') return;
+      applyLang(lang);
+      store(LANG_KEY, lang);
+    });
+  }
+
+  /* ------------------------------------------------------------------- theme */
+  function refreshThemeLabel() {
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var ru = currentLang === 'ru';
+    var label = dark ? (ru ? 'Переключить на светлую тему' : 'Switch to light theme')
+                     : (ru ? 'Переключить на тёмную тему' : 'Switch to dark theme');
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+  }
+  function applyTheme(mode) {
+    root.setAttribute('data-theme', mode === 'light' ? 'light' : 'dark');
+    refreshThemeLabel();
+  }
+  var storedTheme = read(THEME_KEY);
+  applyTheme(storedTheme === 'light' ? 'light' : 'dark');
+  var themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      store(THEME_KEY, next);
+    });
+  }
+
+  /* ---------------------------------------------------------------- lightbox */
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  var lbPrev = document.getElementById('lb-prev');
+  var lbNext = document.getElementById('lb-next');
+  var lbClose = document.getElementById('lb-close');
+  var group = [];
+  var pos = 0;
+  var opener = null;
+
+  function caption(el) {
+    return el.getAttribute(currentLang === 'ru' ? 'data-cap-ru' : 'data-cap-en') || '';
+  }
+  function refreshLightbox() {
+    if (!lb || lb.hidden) return;
+    var el = group[pos];
+    if (!el) return;
+    var cap = caption(el);
+    lbImg.alt = cap;
+    lbCap.textContent = cap;
+  }
+  function show(i) {
+    if (!group.length) return;
+    pos = (i + group.length) % group.length;
+    var el = group[pos];
+    lbImg.src = el.getAttribute('href');
+    var cap = caption(el);
+    lbImg.alt = cap;
+    lbCap.textContent = cap;
+    var many = group.length > 1;
+    lbPrev.hidden = !many;
+    lbNext.hidden = !many;
+  }
+  function openLightbox(link) {
+    group = Array.prototype.slice.call(
+      document.querySelectorAll('.shot-link[data-group="' + link.getAttribute('data-group') + '"]'));
+    var start = group.indexOf(link);
+    opener = link;
+    show(start < 0 ? 0 : start);
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    document.body.classList.remove('lb-open');
+    if (opener && opener.focus) opener.focus();
+    opener = null;
+  }
+
+  if (lb) {
+    document.addEventListener('click', function (ev) {
+      var node = ev.target;
+      while (node && node !== document && !(node.classList && node.classList.contains('shot-link'))) {
+        node = node.parentNode;
+      }
+      if (node && node !== document && node.classList && node.classList.contains('shot-link')) {
+        ev.preventDefault();
+        openLightbox(node);
+      }
+    });
+    lbClose.addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', function () { show(pos - 1); });
+    lbNext.addEventListener('click', function () { show(pos + 1); });
+    lb.addEventListener('click', function (ev) { if (ev.target === lb) closeLightbox(); });
+    document.addEventListener('keydown', function (ev) {
+      if (lb.hidden) return;
+      if (ev.key === 'Escape') { closeLightbox(); }
+      else if (ev.key === 'ArrowLeft') { show(pos - 1); }
+      else if (ev.key === 'ArrowRight') { show(pos + 1); }
+    });
+  }
+})();
+</script>
+</body>
+</html>

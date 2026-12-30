@@ -425,6 +425,7 @@
     }
   ],
   "site": {
+    "featured": "minis-launcher",
     "langStorageKey": "minis-suite-lang",
     "themeStorageKey": "minis-suite-theme",
     "title": {
