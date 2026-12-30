@@ -288,8 +288,6 @@ def card(app, suite):
                  % (attr(links['github']), bi('Source code', 'Исходники')))
     parts.append('    <a class="btn btn-ghost" href="%s" target="_blank" rel="noopener">%s</a>'
                  % (attr(links['issues']), bi('Issues', 'Ошибки')))
-    parts.append('    <a class="btn btn-ghost" href="%s">%s</a>'
-                 % (attr(links['fdroidAppPage']), bi('F-Droid page', 'Страница в F-Droid')))
     parts.append('  </p>')
     if body_en or body_ru:
         parts.append('  <details class="more">')
