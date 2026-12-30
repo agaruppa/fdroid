@@ -551,7 +551,7 @@ def build_page(data):
     H.append('  <button type="button" class="lb-btn lb-close" id="lb-close"'
              ' aria-label="Close" data-aria-en="Close" data-aria-ru="Закрыть">×</button>')
     H.append('  <figure class="lb-figure">')
-    H.append('    <img id="lb-img" src="" alt="">')
+    H.append('    <img id="lb-img" alt="">')
     H.append('    <figcaption id="lb-cap"></figcaption>')
     H.append('  </figure>')
     H.append('  <div class="lb-nav">')
