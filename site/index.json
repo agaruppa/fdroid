@@ -1,0 +1,439 @@
+{
+  "suite": {
+    "name": "Minis App Suite",
+    "author": "agaruppa",
+    "githubProfile": "https://github.com/agaruppa",
+    "license": "GPL-3.0-only",
+    "fdroid": {
+      "landingPage": "https://agaruppa.github.io/fdroid/",
+      "repoUrl": "https://agaruppa.github.io/fdroid/repo",
+      "fingerprintSha256": "5E:EE:D6:29:49:82:2A:EE:D2:70:74:DF:33:27:EC:41:A0:D9:03:10:59:EF:56:C8:E2:16:B6:88:A7:E1:0D:EF",
+      "githubRepo": "https://github.com/agaruppa/fdroid"
+    },
+    "en": {
+      "tagline": "Fast, private, 100% open-source Android apps in a unified minimalist style",
+      "description": "Minis App Suite is a cohesive collection of free, non-commercial, GPL-3.0-only Android applications created by agaruppa. Every app shares a clean minimalist design, two-level Settings hub, Light/Dark/AMOLED themes synchronized with Minis Launcher, Material You monochrome icons, zero ads, and zero telemetry — with native local MCP servers in key apps for seamless AI agent integration."
+    },
+    "ru": {
+      "tagline": "Быстрые, приватные и полностью открытые Android-приложения в едином минималистичном стиле",
+      "description": "Minis App Suite — единая коллекция бесплатных некоммерческих Android-приложений с открытым исходным кодом (GPL-3.0-only) от agaruppa. Все приложения объединены общим лаконичным дизайном, двухуровневым центром настроек, синхронизацией темы Light/Dark/AMOLED с Minis Launcher, монохромными иконками Material You, отсутствием рекламы и слежки, а ключевые приложения оснащены встроенными локальными MCP-серверами для работы с ИИ-агентами."
+    }
+  },
+  "apps": [
+    {
+      "order": 1,
+      "slug": "minis-launcher",
+      "name": "Minis Launcher",
+      "packageId": "io.github.agaruppa.minislauncher",
+      "version": "1.0.36",
+      "versionCode": 37,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "Launcher",
+        "Personalization"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minis-launcher",
+        "releases": "https://github.com/agaruppa/minis-launcher/releases/latest",
+        "issues": "https://github.com/agaruppa/minis-launcher/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-launcher",
+        "obtainium": "https://github.com/agaruppa/minis-launcher"
+      },
+      "icon": "minis-launcher/icon.png",
+      "meta": "minis-launcher/meta.json",
+      "descriptionEn": "minis-launcher/description.en.md",
+      "descriptionRu": "minis-launcher/description.ru.md",
+      "tagline_en": "Minimalist, fast one-handed Android launcher",
+      "tagline_ru": "Минималистичный и быстрый Android-лончер для управления одной рукой",
+      "shortDescription_en": "Lightweight Kotlin & Jetpack Compose launcher with a vertical favorites list, GPU wave A–Z rail, ranked fuzzy search, widget carousel, folders, timeline, and system-wide theme sync for the Minis App Suite.",
+      "shortDescription_ru": "Лёгкий лончер на Kotlin и Jetpack Compose с вертикальным списком избранного, волновой шкалой A–Z, мгновенным нечётким поиском, каруселью виджетов, папками, таймлайном и синхронизацией темы со всеми приложениями Minis.",
+      "screenshots": [
+        {
+          "file": "minis-launcher/screenshots/01-home.png",
+          "caption_en": "Home screen with clock, weather, quick chips, SysLine widget and vertical favorites",
+          "caption_ru": "Главный экран: часы, погода, быстрые чипы, виджет SysLine и вертикальный список избранного"
+        },
+        {
+          "file": "minis-launcher/screenshots/02-folder-card.png",
+          "caption_en": "Floating folder card with quick app access",
+          "caption_ru": "Всплывающая карточка папки с быстрым доступом к приложениям"
+        },
+        {
+          "file": "minis-launcher/screenshots/04-search.png",
+          "caption_en": "Instant ranked fuzzy search across apps, shortcuts and calculator",
+          "caption_ru": "Мгновенный нечёткий поиск по приложениям, ярлыкам и встроенный калькулятор"
+        },
+        {
+          "file": "minis-launcher/screenshots/05-settings.png",
+          "caption_en": "Clean two-level Settings hub shared across the Minis App Suite",
+          "caption_ru": "Чистый двухуровневый центр настроек в едином стиле Minis App Suite"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "minis-weather",
+      "name": "Minis Weather",
+      "packageId": "com.minis.weather",
+      "version": "1.0.28",
+      "versionCode": 29,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "Weather",
+        "Navigation"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minis-weather",
+        "releases": "https://github.com/agaruppa/minis-weather/releases/latest",
+        "issues": "https://github.com/agaruppa/minis-weather/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-weather",
+        "obtainium": "https://github.com/agaruppa/minis-weather"
+      },
+      "icon": "minis-weather/icon.png",
+      "meta": "minis-weather/meta.json",
+      "descriptionEn": "minis-weather/description.en.md",
+      "descriptionRu": "minis-weather/description.ru.md",
+      "tagline_en": "Open-source weather with interactive 10-day charts, live GeoMet radar & ECCC alerts",
+      "tagline_ru": "Погода с открытым кодом: интерактивные графики на 10 дней, радар GeoMet и предупреждения ECCC",
+      "shortDescription_en": "Fast, zero-bloat Android weather app powered by Open-Meteo and Environment Canada (ECCC): interactive multi-day charts, visual gauges, animated radar layers, outdoor work windows, and a customizable home-screen widget.",
+      "shortDescription_ru": "Быстрое погодное приложение на открытых данных Open-Meteo и Environment Canada (ECCC): интерактивные графики, визуальные датчики, анимированный радар осадков, окна для работ на улице и настраиваемый виджет.",
+      "screenshots": [
+        {
+          "file": "minis-weather/screenshots/01-home.png",
+          "caption_en": "Current weather, hourly strip, outside work window indicator and 10-day forecast",
+          "caption_ru": "Текущая погода, почасовой прогноз, окно для наружных работ и прогноз на 10 дней"
+        },
+        {
+          "file": "minis-weather/screenshots/02-details-gauges.png",
+          "caption_en": "Visual gauges: solar arc, moon phase, UV spectrum, barometer and official ECCC station data",
+          "caption_ru": "Визуальные датчики: дуга солнца, фаза луны, шкала УФ, барометр и официальная сводка ECCC"
+        },
+        {
+          "file": "minis-weather/screenshots/03-day-charts.png",
+          "caption_en": "Interactive multi-day charts for temperature, feels like, wind, precipitation and UV",
+          "caption_ru": "Интерактивные графики по дням: температура, ощущения, ветер, осадки и УФ-индекс"
+        },
+        {
+          "file": "minis-weather/screenshots/04-radar-map.png",
+          "caption_en": "Live ECCC GeoMet animated radar and weather map layers with point inspection",
+          "caption_ru": "Живой анимированный радар осадков ECCC GeoMet и погодные слои карты"
+        },
+        {
+          "file": "minis-weather/screenshots/05-settings.png",
+          "caption_en": "Two-level Settings hub with widget preview, radar options, work thresholds and theme sync",
+          "caption_ru": "Двухуровневые настройки с превью виджета, параметрами радара, порогами ветра и синхронизацией темы"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "minis-news",
+      "name": "Minis News",
+      "packageId": "io.github.agaruppa.minisnews",
+      "version": "0.1.9",
+      "versionCode": 10,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "News & Magazines",
+        "Reading"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minisnews",
+        "releases": "https://github.com/agaruppa/minisnews/releases/latest",
+        "issues": "https://github.com/agaruppa/minisnews/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-news",
+        "obtainium": "https://github.com/agaruppa/minisnews"
+      },
+      "icon": "minis-news/icon.png",
+      "meta": "minis-news/meta.json",
+      "descriptionEn": "minis-news/description.en.md",
+      "descriptionRu": "minis-news/description.ru.md",
+      "tagline_en": "Magazine-style RSS/Atom reader with full-text extraction and AI translation",
+      "tagline_ru": "Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом",
+      "shortDescription_en": "Clean, Flipboard-inspired offline RSS & Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor & ad stripper, AI translation, FTS4 full-text search, OPML sync, and fullscreen reading.",
+      "shortDescription_ru": "Чистый оффлайн RSS/Atom-ридер в стиле Flipboard на Jetpack Compose: журнальная сетка, встроенный экстрактор полного текста и чистка от рекламы, ИИ-перевод, полнотекстовый поиск FTS4, OPML и полноэкранный режим.",
+      "screenshots": [
+        {
+          "file": "minis-news/screenshots/01-journal.png",
+          "caption_en": "Flipboard-inspired magazine layout with hero stories and two-column image cards",
+          "caption_ru": "Журнальная вёрстка в стиле Flipboard с крупными обложками и двухколоночной сеткой"
+        },
+        {
+          "file": "minis-news/screenshots/02-reader.png",
+          "caption_en": "Distraction-free full-text article reader with one-tap AI translation & cleanup",
+          "caption_ru": "Чистая читалка полного текста статей с переводом и очисткой в одно нажатие"
+        },
+        {
+          "file": "minis-news/screenshots/03-subscriptions.png",
+          "caption_en": "Folders, RSS/Atom feed management, daily quotas and OPML import/export",
+          "caption_ru": "Папки, управление RSS/Atom-каналами, дневные квоты и импорт/экспорт OPML"
+        },
+        {
+          "file": "minis-news/screenshots/04-settings.png",
+          "caption_en": "Unified Minis Settings hub: appearance, layouts, gestures, AI translation and backup",
+          "caption_ru": "Единый центр настроек Minis: оформление, макеты, жесты, ИИ-перевод и бэкап"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "sysline",
+      "name": "SysLine",
+      "packageId": "com.minis.sysline",
+      "version": "4.8",
+      "versionCode": 12,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "System",
+        "Widgets"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/sysline",
+        "releases": "https://github.com/agaruppa/sysline/releases/latest",
+        "issues": "https://github.com/agaruppa/sysline/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#sysline",
+        "obtainium": "https://github.com/agaruppa/sysline"
+      },
+      "icon": "sysline/icon.png",
+      "meta": "sysline/meta.json",
+      "descriptionEn": "sysline/description.en.md",
+      "descriptionRu": "sysline/description.ru.md",
+      "tagline_en": "Tiny zero-permission home-screen widget with live RAM, CPU, battery & storage stats",
+      "tagline_ru": "Миниатюрный виджет живых системных показателей без единого разрешения",
+      "shortDescription_en": "Ultra-lightweight (~1.7 MB) home-screen widget and live System Info dashboard displaying RAM, storage, CPU load/frequency, battery, uptime, alarm, and traffic — with zero permissions, zero internet access, and Minis Launcher font & theme sync.",
+      "shortDescription_ru": "Сверхлёгкий (~1,7 МБ) виджет рабочего стола и окно System Info: RAM, память, CPU, батарея, аптайм, трафик и будильник — без разрешений, без доступа в интернет и с автосинхронизацией шрифта и темы с Minis Launcher.",
+      "screenshots": [
+        {
+          "file": "sysline/screenshots/01-widget-home.png",
+          "caption_en": "Compact live system-stats widget seamlessly integrated into the home screen",
+          "caption_ru": "Компактный виджет живых системных показателей на рабочем столе"
+        },
+        {
+          "file": "sysline/screenshots/02-settings-preview.png",
+          "caption_en": "Settings hub with real-time widget preview and quick access to System Info",
+          "caption_ru": "Центр настроек с живым превью виджета и быстрым переходом к системной сводке"
+        },
+        {
+          "file": "sysline/screenshots/03-system-info.png",
+          "caption_en": "Live System Info window: RAM/ZRAM, per-core CPU, battery health, power & storage",
+          "caption_ru": "Окно живой системной информации: RAM/ZRAM, ядра CPU, батарея, мощность и память"
+        },
+        {
+          "file": "sysline/screenshots/04-appearance.png",
+          "caption_en": "Appearance controls: bundled & Minis Launcher fonts, text size, shift, alignment and theme",
+          "caption_ru": "Оформление: встроенные шрифты и шрифт Minis Launcher, размер текста, сдвиг, выравнивание и тема"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "minis-downloader",
+      "name": "Minis Downloader (DM)",
+      "packageId": "com.tachibana.downloader",
+      "version": "2.2.3",
+      "versionCode": 22,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "Internet",
+        "Tools"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minis-downloader",
+        "releases": "https://github.com/agaruppa/minis-downloader/releases/latest",
+        "issues": "https://github.com/agaruppa/minis-downloader/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-downloader",
+        "obtainium": "https://github.com/agaruppa/minis-downloader"
+      },
+      "icon": "minis-downloader/icon.png",
+      "meta": "minis-downloader/meta.json",
+      "descriptionEn": "minis-downloader/description.en.md",
+      "descriptionRu": "minis-downloader/description.ru.md",
+      "tagline_en": "Open-source multi-threaded download manager with AI agent remote control via MCP",
+      "tagline_ru": "Менеджер загрузок с открытым кодом и управлением для ИИ-агентов через MCP",
+      "shortDescription_en": "Reliable Android download manager in the unified Minis App Suite style featuring multi-part HTTP/HTTPS downloads, Android SAF folder storage, built-in browser, and an embedded loopback HTTP JSON / MCP API for AI agents.",
+      "shortDescription_ru": "Надёжный многопоточный менеджер загрузок для Android в едином стиле Minis App Suite: скачивание в выбранную SAF-папку, пауза/докачка, лимиты скорости, встроенный браузер и локальный HTTP JSON / MCP API для ИИ-агентов.",
+      "screenshots": [
+        {
+          "file": "minis-downloader/screenshots/01-add-download.png",
+          "caption_en": "Add download dialog with auto-detected file size, SAF folder picker and queue options",
+          "caption_ru": "Диалог добавления загрузки с автоопределением размера, выбором SAF-папки и опциями"
+        },
+        {
+          "file": "minis-downloader/screenshots/02-categories.png",
+          "caption_en": "Category filters (Documents, Images, Video, APK, Audio, Archives), status and sorting",
+          "caption_ru": "Фильтрация по категориям (документы, видео, APK, архивы), статусу и сортировке"
+        },
+        {
+          "file": "minis-downloader/screenshots/03-settings.png",
+          "caption_en": "Unified Minis Settings hub with live MCP & Agent API status indicator",
+          "caption_ru": "Единый центр настроек Minis с индикатором активного MCP & Agent API"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "minis-wiki",
+      "name": "Minis Wiki",
+      "packageId": "io.github.agaruppa.miniswiki",
+      "version": "0.2.2",
+      "versionCode": 5,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "Reference",
+        "Education",
+        "Reading"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minis-wiki",
+        "releases": "https://github.com/agaruppa/minis-wiki/releases/latest",
+        "issues": "https://github.com/agaruppa/minis-wiki/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-wiki",
+        "obtainium": "https://github.com/agaruppa/minis-wiki"
+      },
+      "icon": "minis-wiki/icon.png",
+      "meta": "minis-wiki/meta.json",
+      "descriptionEn": "minis-wiki/description.en.md",
+      "descriptionRu": "minis-wiki/description.ru.md",
+      "tagline_en": "100% offline Kiwix ZIM knowledge search & reader with on-device ONNX translation",
+      "tagline_ru": "100% оффлайн-поисковик и ридер баз Kiwix ZIM с локальным переводом на ONNX",
+      "shortDescription_en": "Lightweight offline encyclopedia and documentation reader powered by libkiwix: search and read local .zim archives with images, translate articles offline using ONNX OPUS-MT (no LLM), browse the Kiwix catalog, and expose 13 MCP tools to AI agents.",
+      "shortDescription_ru": "Лёгкий автономный поисковик и читалка локальных архивов `.zim` на базе libkiwix: мгновенный поиск по всей библиотеке, статьи с картинками, оффлайн-перевод на русский через ONNX OPUS-MT (без LLM), каталог Kiwix и MCP-сервер на 13 инструментов.",
+      "screenshots": [
+        {
+          "file": "minis-wiki/screenshots/01-library.png",
+          "caption_en": "Local ZIM library overview with instant volume filters and search bar",
+          "caption_ru": "Обзор локальной библиотеки ZIM с быстрыми фильтрами по томам и строкой поиска"
+        },
+        {
+          "file": "minis-wiki/screenshots/02-search.png",
+          "caption_en": "Instant 100% offline full-text search across multiple ZIM archives",
+          "caption_ru": "Мгновенный 100% оффлайн полнотекстовый поиск сразу по нескольким ZIM-архивам"
+        },
+        {
+          "file": "minis-wiki/screenshots/03-article.png",
+          "caption_en": "Clean offline article reader with embedded images and one-tap neural translation",
+          "caption_ru": "Чистая оффлайн-читалка статей с изображениями из ZIM и переводом без интернета"
+        },
+        {
+          "file": "minis-wiki/screenshots/04-catalog.png",
+          "caption_en": "Built-in Kiwix OPDS catalog with direct handoff to Minis Downloader",
+          "caption_ru": "Встроенный каталог Kiwix OPDS с прямой передачей загрузки в Minis Downloader"
+        },
+        {
+          "file": "minis-wiki/screenshots/05-settings.png",
+          "caption_en": "Unified Settings hub: reading appearance, ZIM library, ONNX translation and MCP server",
+          "caption_ru": "Единый центр настроек: чтение, библиотека ZIM, оффлайн-перевод ONNX и MCP-сервер"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "minis-crm",
+      "name": "Minis CRM",
+      "packageId": "io.github.agaruppa.miniscrm",
+      "version": "0.1.6",
+      "versionCode": 7,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "Productivity",
+        "Business"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minis-crm",
+        "releases": "https://github.com/agaruppa/minis-crm/releases/latest",
+        "issues": "https://github.com/agaruppa/minis-crm/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-crm",
+        "obtainium": "https://github.com/agaruppa/minis-crm"
+      },
+      "icon": "minis-crm/icon.png",
+      "meta": "minis-crm/meta.json",
+      "descriptionEn": "minis-crm/description.en.md",
+      "descriptionRu": "minis-crm/description.ru.md",
+      "tagline_en": "Offline-first field & property CRM with FTS4 search, dispatch board & built-in MCP server",
+      "tagline_ru": "Оффлайн CRM для объектов и выездных работ с поиском FTS4, доской нарядов и MCP-сервером",
+      "shortDescription_en": "Fast local SQLite CRM for field service and commercial property management: clients, buildings, roof access codes, visit reports, work plans, tenants, Google Sheets dispatch board, Drive sync, and a full read/write MCP server for AI agents.",
+      "shortDescription_ru": "Быстрая локальная SQLite CRM для работы с клиентами и зданиями: объекты, коды доступа, кровельные системы, отчёты о визитах, планы работ, арендаторы, Online Dispatch Board (Google Sheets), синхронизация через Drive и MCP-сервер для ИИ.",
+      "screenshots": [
+        {
+          "file": "minis-crm/screenshots/04-settings.png",
+          "caption_en": "Two-level Settings hub: Drive sync, biometrics, Online Board, MCP server and backup/import",
+          "caption_ru": "Двухуровневые настройки: синхронизация Drive, биометрия, Online Board, MCP-сервер и бэкап/импорт"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "minis-sync",
+      "name": "Minis Sync",
+      "packageId": "io.github.agaruppa.minissync",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "license": "GPL-3.0-only",
+      "categories": [
+        "System",
+        "Internet",
+        "Productivity"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minis-sync",
+        "releases": "https://github.com/agaruppa/minis-sync/releases/latest",
+        "issues": "https://github.com/agaruppa/minis-sync/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-sync",
+        "obtainium": "https://github.com/agaruppa/minis-sync"
+      },
+      "icon": "minis-sync/icon.png",
+      "meta": "minis-sync/meta.json",
+      "descriptionEn": "minis-sync/description.en.md",
+      "descriptionRu": "minis-sync/description.ru.md",
+      "tagline_en": "Open-source rclone cloud folder sync for Android with embedded MCP server",
+      "tagline_ru": "Open-source синхронизатор облачных папок на встроенном rclone с MCP-сервером",
+      "shortDescription_en": "Lightweight cloud folder synchronizer powered by native embedded rclone (v1.76.1): one-click Google Drive OAuth with shared folders, SFTP/WebDAV/S3 via rclone.conf, bidirectional bisync, scheduler, and an embedded MCP server for AI agents.",
+      "shortDescription_ru": "Лёгкий синхронизатор папок на базе нативного встроенного rclone (v1.76.1): вход в Google Drive в 1 клик с поддержкой расшаренных папок, импорт rclone.conf (SFTP, WebDAV, S3), двусторонний bisync, расписание и MCP-сервер для ИИ.",
+      "screenshots": [
+        {
+          "file": "minis-sync/screenshots/01-tasks.png",
+          "caption_en": "Sync tasks dashboard supporting bidirectional rclone bisync, upload/download copy and mirror modes",
+          "caption_ru": "Панель задач синхронизации: двусторонний rclone bisync, выгрузка/скачивание и зеркалирование"
+        },
+        {
+          "file": "minis-sync/screenshots/02-remotes.png",
+          "caption_en": "Connected clouds: one-click Google Drive OAuth plus imported rclone.conf (SFTP, WebDAV, S3)",
+          "caption_ru": "Подключённые облака: вход в Google Drive в 1 клик и импорт rclone.conf (SFTP, WebDAV, S3)"
+        },
+        {
+          "file": "minis-sync/screenshots/04-settings.png",
+          "caption_en": "Unified Minis Settings hub: appearance, rclone scheduler, MCP server, biometrics and updates",
+          "caption_ru": "Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления"
+        }
+      ]
+    }
+  ],
+  "site": {
+    "langStorageKey": "minis-suite-lang",
+    "themeStorageKey": "minis-suite-theme",
+    "title": {
+      "en": "Minis App Suite — free, private, open-source Android apps",
+      "ru": "Minis App Suite — бесплатные приватные Android-приложения с открытым кодом"
+    },
+    "description": {
+      "en": "Minis App Suite: eight free GPL-3.0 Android apps by agaruppa — launcher, weather, news, wiki, CRM, sync, download manager and system widget. No ads, no trackers. Install from the personal F-Droid repository.",
+      "ru": "Minis App Suite: восемь бесплатных Android-приложений под GPL-3.0 от agaruppa — лаунчер, погода, новости, вики, CRM, синхронизация, менеджер загрузок и системный виджет. Без рекламы и слежки. Установка из личного F-Droid репозитория."
+    }
+  }
+}

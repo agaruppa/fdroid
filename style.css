@@ -1,31 +1,56 @@
-/* agaruppa F-Droid repo — верхняя страница. Только локальные файлы, без внешних шрифтов и CDN. */
+/* Minis App Suite — catalog page.
+   Only local files: no external fonts, CDNs or trackers. */
 
 :root {
   --bg: #ffffff;
+  --bg-soft: #f6f7f9;
   --fg: #1b1d21;
   --muted: #5c636e;
   --card: #f6f7f9;
+  --card-2: #ffffff;
   --line: #dfe3e8;
   --accent: #1f6feb;
   --accent-fg: #ffffff;
+  --accent-soft: #e8f0fe;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 8px 24px rgba(16, 24, 40, .06);
   --radius: 14px;
+  --radius-sm: 10px;
+  --maxw: 52rem;
 }
 
+/* dark palette — used by the system preference and by the manual toggle */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #14161a;
+    --bg-soft: #101215;
     --fg: #e8eaed;
     --muted: #9aa2ae;
     --card: #1d2026;
+    --card-2: #191c21;
     --line: #2c3138;
     --accent: #4d8ef7;
-    --accent-fg: #0b1220;
+    --accent-fg: #08111f;
+    --accent-soft: #1b2740;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 28px rgba(0, 0, 0, .35);
   }
+}
+:root[data-theme="dark"] {
+  --bg: #14161a;
+  --bg-soft: #101215;
+  --fg: #e8eaed;
+  --muted: #9aa2ae;
+  --card: #1d2026;
+  --card-2: #191c21;
+  --line: #2c3138;
+  --accent: #4d8ef7;
+  --accent-fg: #08111f;
+  --accent-soft: #1b2740;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 28px rgba(0, 0, 0, .35);
 }
 
 * { box-sizing: border-box; }
-
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
   margin: 0;
@@ -34,14 +59,43 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.55;
+  overflow-wrap: break-word;
+}
+body.lb-open { overflow: hidden; }
+
+a { color: var(--accent); }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+img { max-width: 100%; }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .88em;
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: .05em .3em;
+  border-radius: 5px;
 }
 
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--accent);
+  color: var(--accent-fg);
+  padding: .5rem .8rem;
+  border-radius: 0 0 8px 0;
+  z-index: 30;
+}
+.skip:focus { left: 0; }
+
 .hero, main, footer {
-  max-width: 44rem;
+  max-width: var(--maxw);
   margin: 0 auto;
   padding: 0 1rem;
 }
 
+/* ------------------------------------------------------------------- header */
 .hero { padding-top: 1.75rem; }
 .hero-top {
   display: flex;
@@ -50,15 +104,18 @@ body {
   gap: .5rem .75rem;
   margin-bottom: .5rem;
 }
-.hero-top h1 { flex: 1 1 auto; min-width: 0; }
-.hero h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; }
-.lead { margin: 0 0 1.1rem; font-size: 1.02rem; }
+.hero h1 {
+  font-size: 1.75rem;
+  line-height: 1.15;
+  margin: 0;
+  letter-spacing: -.01em;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.tools { display: flex; align-items: center; gap: .4rem; flex: none; margin-top: .15rem; }
 
-/* переключатель языка RU / EN */
 .lang {
   display: inline-flex;
-  flex: none;
-  margin-top: .2rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   overflow: hidden;
@@ -73,37 +130,104 @@ body {
   font-size: .8rem;
   font-weight: 700;
   letter-spacing: .03em;
-  padding: .3rem .65rem;
+  padding: .32rem .68rem;
   cursor: pointer;
   line-height: 1.3;
 }
 .lang-btn:hover { color: var(--fg); }
-.lang-btn[aria-pressed="true"] {
-  background: var(--accent);
-  color: var(--accent-fg);
+.lang-btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg); }
+
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+}
+.theme-btn[hidden] { display: none; }
+.theme-btn:hover { color: var(--fg); border-color: var(--accent); }
+.theme-btn[aria-pressed="true"] { color: var(--accent); }
+
+.lead { margin: 0 0 .6rem; font-size: 1.04rem; font-weight: 600; }
+.suite-desc { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+.badge {
+  font-size: .78rem;
+  font-weight: 600;
+  padding: .25rem .6rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+}
+.badge a { color: inherit; text-decoration: none; }
+.badge a:hover { text-decoration: underline; }
+.badge-accent {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
 }
 
-.addbox {
+.hero-links {
   display: flex;
-  align-items: center;
-  gap: 1rem;
   flex-wrap: wrap;
+  gap: .35rem .9rem;
+  margin: 0 0 1.1rem;
+  font-size: .92rem;
 }
+
+.addbox { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .qr {
   display: block;
   padding: 6px;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
   background: #fff;
   line-height: 0;
 }
 .qr img { display: block; width: 150px; height: 150px; }
-
 .hint { font-size: .88rem; color: var(--muted); margin: .75rem 0 0; }
 
-/* объявление: приложений нет в официальном каталоге F-Droid */
+.btn {
+  display: inline-block;
+  padding: .55rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .92rem;
+  line-height: 1.35;
+}
+.btn:hover { border-color: var(--accent); }
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+  font-size: 1rem;
+  padding: .7rem 1.2rem;
+}
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-ghost { background: transparent; }
+
+/* --------------------------------------------------------------------- main */
 .notice {
-  margin: 0 0 1.25rem;
+  margin: 1.5rem 0 0;
   padding: .75rem .95rem;
   background: var(--card);
   border: 1px solid var(--line);
@@ -115,30 +239,9 @@ body {
 }
 .notice p { margin: 0; }
 
-.btn {
-  display: inline-block;
-  padding: .6rem 1.05rem;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--card);
-  color: var(--fg);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: .95rem;
-}
-.btn:hover { border-color: var(--accent); }
-.btn-primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-fg);
-  font-size: 1.02rem;
-  padding: .75rem 1.3rem;
-}
-.btn-primary:hover { filter: brightness(1.06); }
-.btn-ghost { background: transparent; }
-
-h2 { font-size: 1.2rem; margin: 2rem 0 .75rem; }
-.apps-title { margin-top: 2.25rem; }
+h2 { font-size: 1.22rem; margin: 2rem 0 .75rem; letter-spacing: -.01em; }
+h3 { font-size: 1.15rem; margin: 0; }
+h4 { font-size: .95rem; margin: 1.1rem 0 .35rem; color: var(--fg); }
 
 .steps ol { margin: 0; padding-left: 1.3rem; }
 .steps li { margin-bottom: .55rem; }
@@ -149,75 +252,148 @@ h2 { font-size: 1.2rem; margin: 2rem 0 .75rem; }
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  font-size: .95rem;
+  font-size: .92rem;
 }
 .muted { color: var(--muted); }
 
+.app-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+}
+.app-index a {
+  display: inline-block;
+  padding: .28rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--fg);
+  font-size: .85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.app-index a:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ----------------------------------------------------------------- app card */
 .app {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.1rem;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 1rem;
 }
 .app-head { display: flex; gap: .9rem; align-items: center; }
 .app-head .icon {
-  width: 72px; height: 72px;
+  width: 72px;
+  height: 72px;
   border-radius: 16px;
   flex: none;
-  background: #fff;
+  background: var(--card-2);
 }
-.app h3 { margin: 0; font-size: 1.15rem; }
-.pkg { margin: .1rem 0 0; font-size: .8rem; color: var(--muted); }
-.pkg code { font-size: .8rem; word-break: break-all; }
-.ver { margin: .1rem 0 0; font-size: .88rem; color: var(--muted); }
-.desc { margin: .75rem 0 .75rem; }
-.links { display: flex; gap: .6rem; flex-wrap: wrap; margin: 0 0 .9rem; }
+.app-title { min-width: 0; }
+.pkg { margin: .1rem 0 0; font-size: .78rem; color: var(--muted); }
+.pkg code { background: transparent; border: 0; padding: 0; word-break: break-all; }
+.ver { margin: .1rem 0 0; font-size: .86rem; color: var(--muted); }
+.ver-num { font-variant-numeric: tabular-nums; }
 
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  list-style: none;
+  margin: .7rem 0 0;
+  padding: 0;
+}
+.chips li {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: .12rem .4rem;
+}
+
+.tagline { margin: .7rem 0 .4rem; font-weight: 600; font-size: .98rem; }
+
+.lede { font-size: .95rem; }
+.lede p { margin: .4rem 0; }
+.lede > :first-child { margin-top: 0; }
+
+/* screenshot gallery */
 .shots {
   display: flex;
   gap: .6rem;
   overflow-x: auto;
-  padding-bottom: .35rem;
+  padding: .7rem .1rem .45rem;
   -webkit-overflow-scrolling: touch;
   scroll-snap-type: x proximity;
+  scrollbar-width: thin;
 }
-.shots a { flex: none; scroll-snap-align: start; }
-/* широкий скриншот (обрезанный виджет): на всю ширину карточки */
-.shot-wide { display: block; margin-top: .6rem; }
-.shot-wide img {
+.shot { margin: 0; flex: none; width: 8.6rem; scroll-snap-align: start; }
+.shot-link { display: block; }
+.shot img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 8px;
+  aspect-ratio: 1080 / 2400;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
   border: 1px solid var(--line);
-  background: #000;
+  background: var(--card-2);
+  transition: transform .12s ease, border-color .12s ease;
 }
-.shots img {
-  display: block;
-  height: 210px;
-  width: auto;
-  border-radius: 8px;
-  border: 1px solid var(--line);
-  background: #fff;
+.shot-link:hover img { border-color: var(--accent); transform: translateY(-2px); }
+.shot figcaption {
+  margin-top: .3rem;
+  font-size: .76rem;
+  line-height: 1.3;
+  color: var(--muted);
 }
 
-.tech { margin-top: 2rem; border-top: 1px solid var(--line); padding-top: .25rem; }
-.tech code {
-  background: var(--card);
-  border: 1px solid var(--line);
-  padding: .1rem .3rem;
-  border-radius: 5px;
-  font-size: .85rem;
+.links { display: flex; gap: .5rem; flex-wrap: wrap; margin: .6rem 0 .2rem; }
+
+.more { margin-top: .6rem; }
+.more > summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .9rem;
+  color: var(--accent);
+  padding: .3rem 0;
 }
-.tech .fp, .tech .url { word-break: break-all; }
-.tech ul { padding-left: 1.2rem; font-size: .95rem; }
-.tech a { color: var(--accent); }
-table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+.more > summary:hover { text-decoration: underline; }
+.md { font-size: .93rem; padding-top: .2rem; }
+.md p { margin: .5rem 0; }
+.md ul { margin: .4rem 0 .7rem; padding-left: 1.15rem; }
+.md li { margin-bottom: .3rem; }
+.md h4 { color: var(--muted); text-transform: uppercase; font-size: .78rem; letter-spacing: .04em; }
+.md table { font-size: .85rem; }
+.md blockquote {
+  margin: .5rem 0;
+  padding: .3rem .7rem;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------ technical block */
+.tech { margin-top: 2rem; border-top: 1px solid var(--line); padding-top: .25rem; }
+.tech code { word-break: break-all; }
+.tech .fp, .tech .url { display: inline-block; margin-top: .15rem; }
+.tech ul { padding-left: 1.2rem; font-size: .93rem; }
+.tech li { margin-bottom: .25rem; }
+
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .86rem; }
 td, th { border: 1px solid var(--line); padding: .35rem .5rem; text-align: left; vertical-align: top; }
 td code { border: 0; background: transparent; padding: 0; word-break: break-all; }
-/* колонка с именем пакета шире, чтобы код ломался реже */
-table th:first-child, table td:first-child { width: 44%; }
+table th:first-child, table td:first-child { width: 40%; }
 
 footer {
   margin-top: 2rem;
@@ -225,10 +401,63 @@ footer {
   font-size: .85rem;
   color: var(--muted);
 }
-footer a { color: var(--accent); }
 
+/* ------------------------------------------------------------------ lightbox */
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .8rem;
+  padding: 1rem;
+  background: rgba(8, 10, 14, .92);
+}
+.lb[hidden] { display: none; }
+.lb-figure { margin: 0; flex: 0 1 auto; min-width: 0; min-height: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; }
+.lb-figure img {
+  max-width: 100%;
+  max-height: 74vh;
+  width: auto;
+  height: auto;
+  border-radius: var(--radius-sm);
+  background: #000;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .6);
+}
+.lb-figure figcaption {
+  margin-top: .6rem;
+  color: #e8eaed;
+  font-size: .86rem;
+  text-align: center;
+  max-width: 32rem;
+}
+.lb-btn {
+  border: 0;
+  background: rgba(255, 255, 255, .1);
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  cursor: pointer;
+  flex: none;
+}
+.lb-btn:hover { background: rgba(255, 255, 255, .22); }
+.lb-btn[hidden] { display: none; }
+.lb-close { position: absolute; top: .8rem; right: .8rem; }
+.lb-nav { display: flex; gap: .75rem; flex: none; }
+
+/* ------------------------------------------------------------------ responsive */
 @media (min-width: 640px) {
-  .hero h1 { font-size: 2.1rem; }
-  .shots img { height: 260px; }
-  .app { padding: 1.25rem; }
+  .hero h1 { font-size: 2.15rem; }
+  .app { padding: 1.3rem; }
+  .shot { width: 11rem; }
+  h2 { font-size: 1.35rem; }
+}
+@media (max-width: 380px) {
+  .shot { width: 7.6rem; }
+  .app-head .icon { width: 60px; height: 60px; }
 }
