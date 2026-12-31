@@ -296,8 +296,10 @@ def footer(base, suite):
         % (base, bi('F-Droid repository', 'F-Droid репозиторий')),
         '    <a href="%sREADME.md">README.md</a>' % base,
         '    <span class="spacer"></span>',
-        '    <span>%s</span>' % bi('No ads, no trackers, no analytics.',
-                                  'Без рекламы, трекеров и аналитики.'),
+        '    <span>%s</span>' % bi('No ads, no trackers. Page counter is first-party:'
+                                  ' no cookies, no IP stored.',
+                                  'Без рекламы и трекеров. Счётчик посещений — свой:'
+                                  ' без cookies и без хранения IP.'),
         '  </div>',
         '</footer>',
     ])
@@ -335,6 +337,8 @@ def shell(base, lang_key, theme_key, title_en, title_ru, desc_en, desc_ru,
     H.append(body)
     H.append('')
     H.append(lightbox())
+    H.append('')
+    H.append('@@COUNTER@@')
     H.append('')
     H.append('@@SCRIPT@@')
     H.append('</body>')
@@ -840,6 +844,52 @@ SCRIPT = r'''<script>
 </script>'''
 
 
+COUNTER = r'''<script>
+(function () {
+  var EP = 'https://198.245.56.107.sslip.io/c/hit';
+  var PAGE = '__PAGE__';
+  function lang() {
+    try {
+      var d = document.documentElement.getAttribute('data-lang');
+      if (d === 'ru' || d === 'en') return d;
+      var l = localStorage.getItem('minis-suite-lang');
+      if (l === 'ru' || l === 'en') return l;
+    } catch (e) {}
+    return 'en';
+  }
+  function send(event) {
+    try {
+      var body = JSON.stringify({p: PAGE, e: event, l: lang()});
+      if (navigator.sendBeacon) {
+        var blob = new Blob([body], {type: 'text/plain;charset=UTF-8'});
+        if (navigator.sendBeacon(EP, blob)) return;
+      }
+      if (window.fetch) {
+        fetch(EP, {method: 'POST', body: body, keepalive: true, mode: 'cors',
+                   headers: {'Content-Type': 'text/plain;charset=UTF-8'}})
+          .catch(function () {});
+      }
+    } catch (e) {}
+  }
+  send('view');
+  try {
+    document.addEventListener('click', function (ev) {
+      var node = ev.target;
+      while (node && node !== document && !(node.tagName === 'A' && node.href)) {
+        node = node.parentNode;
+      }
+      if (!node || node === document) return;
+      var href = node.href || '';
+      if ((href.indexOf('github.com/agaruppa/') >= 0 && href.indexOf('/releases') >= 0) ||
+          href.indexOf('agaruppa.github.io/fdroid/repo/') >= 0 ||
+          /\.apk([?#]|$)/i.test(href)) {
+        send('dl');
+      }
+    }, true);
+  } catch (e) {}
+})();
+</script>'''
+
 def render_all(data):
     """Return {relative path: html} for every generated page."""
     meta = data.get('site', {})
@@ -847,9 +897,12 @@ def render_all(data):
               .replace('__LANG_KEY__', meta.get('langStorageKey', 'minis-suite-lang'))
               .replace('__THEME_KEY__', meta.get('themeStorageKey', 'minis-suite-theme')))
     apps = sorted(data['apps'], key=lambda a: a.get('order', 0))
-    pages = {'index.html': build_index(data).replace('@@SCRIPT@@', script)}
+    pages = {'index.html': build_index(data).replace('@@SCRIPT@@', script)
+             .replace('@@COUNTER@@', COUNTER.replace('__PAGE__', 'index'))}
     for app in apps:
-        pages['%s/index.html' % app['slug']] = build_app(data, app, apps).replace('@@SCRIPT@@', script)
+        pages['%s/index.html' % app['slug']] = (
+            build_app(data, app, apps).replace('@@SCRIPT@@', script)
+            .replace('@@COUNTER@@', COUNTER.replace('__PAGE__', app['slug'])))
     return pages
 
 

@@ -173,7 +173,7 @@
     <a href="../repo/" target="_blank" rel="noopener"><span data-en="F-Droid repository" data-ru="F-Droid репозиторий">F-Droid repository</span></a>
     <a href="../README.md">README.md</a>
     <span class="spacer"></span>
-    <span><span data-en="No ads, no trackers, no analytics." data-ru="Без рекламы, трекеров и аналитики.">No ads, no trackers, no analytics.</span></span>
+    <span><span data-en="No ads, no trackers. Page counter is first-party: no cookies, no IP stored." data-ru="Без рекламы и трекеров. Счётчик посещений — свой: без cookies и без хранения IP.">No ads, no trackers. Page counter is first-party: no cookies, no IP stored.</span></span>
   </div>
 </footer>
 
@@ -187,6 +187,52 @@
   <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous screenshot" data-aria-en="Previous screenshot" data-aria-ru="Предыдущий скриншот">‹</button>
   <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next screenshot" data-aria-en="Next screenshot" data-aria-ru="Следующий скриншот">›</button>
 </div>
+
+<script>
+(function () {
+  var EP = 'https://198.245.56.107.sslip.io/c/hit';
+  var PAGE = 'minis-downloader';
+  function lang() {
+    try {
+      var d = document.documentElement.getAttribute('data-lang');
+      if (d === 'ru' || d === 'en') return d;
+      var l = localStorage.getItem('minis-suite-lang');
+      if (l === 'ru' || l === 'en') return l;
+    } catch (e) {}
+    return 'en';
+  }
+  function send(event) {
+    try {
+      var body = JSON.stringify({p: PAGE, e: event, l: lang()});
+      if (navigator.sendBeacon) {
+        var blob = new Blob([body], {type: 'text/plain;charset=UTF-8'});
+        if (navigator.sendBeacon(EP, blob)) return;
+      }
+      if (window.fetch) {
+        fetch(EP, {method: 'POST', body: body, keepalive: true, mode: 'cors',
+                   headers: {'Content-Type': 'text/plain;charset=UTF-8'}})
+          .catch(function () {});
+      }
+    } catch (e) {}
+  }
+  send('view');
+  try {
+    document.addEventListener('click', function (ev) {
+      var node = ev.target;
+      while (node && node !== document && !(node.tagName === 'A' && node.href)) {
+        node = node.parentNode;
+      }
+      if (!node || node === document) return;
+      var href = node.href || '';
+      if ((href.indexOf('github.com/agaruppa/') >= 0 && href.indexOf('/releases') >= 0) ||
+          href.indexOf('agaruppa.github.io/fdroid/repo/') >= 0 ||
+          /\.apk([?#]|$)/i.test(href)) {
+        send('dl');
+      }
+    }, true);
+  } catch (e) {}
+})();
+</script>
 
 <script>
 (function () {
