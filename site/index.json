@@ -77,8 +77,8 @@
       "slug": "minis-weather",
       "name": "Minis Weather",
       "packageId": "com.minis.weather",
-      "version": "1.0.28",
-      "versionCode": 29,
+      "version": "1.0.30",
+      "versionCode": 31,
       "license": "GPL-3.0-only",
       "categories": [
         "Weather",
@@ -99,8 +99,8 @@
       "descriptionRu": "minis-weather/description.ru.md",
       "tagline_en": "Open-source weather with interactive 10-day charts, live GeoMet radar & ECCC alerts",
       "tagline_ru": "Погода с открытым кодом: интерактивные графики на 10 дней, радар GeoMet и предупреждения ECCC",
-      "shortDescription_en": "Fast, zero-bloat Android weather app powered by Open-Meteo and Environment Canada (ECCC): interactive multi-day charts, visual gauges, animated radar layers, outdoor work windows, and a customizable home-screen widget.",
-      "shortDescription_ru": "Быстрое погодное приложение на открытых данных Open-Meteo и Environment Canada (ECCC): интерактивные графики, визуальные датчики, анимированный радар осадков, окна для работ на улице и настраиваемый виджет.",
+      "shortDescription_en": "Fast, zero-bloat Android weather app powered by Open-Meteo and Environment Canada (ECCC): interactive multi-day charts, visual gauges, animated radar layers, outdoor work windows with temperature, feels-like and work-hour limits, and a customizable home-screen widget.",
+      "shortDescription_ru": "Быстрое погодное приложение на открытых данных Open-Meteo и Environment Canada (ECCC): интерактивные графики, визуальные датчики, анимированный радар осадков, окна для работ на улице с порогами температуры, «ощущается как» и рабочими часами, и настраиваемый виджет.",
       "screenshots": [
         {
           "file": "minis-weather/screenshots/01-home.png",
@@ -134,8 +134,8 @@
       "slug": "minis-news",
       "name": "Minis News",
       "packageId": "io.github.agaruppa.minisnews",
-      "version": "0.1.9",
-      "versionCode": 10,
+      "version": "0.1.12",
+      "versionCode": 13,
       "license": "GPL-3.0-only",
       "categories": [
         "News & Magazines",
@@ -154,10 +154,10 @@
       "meta": "minis-news/meta.json",
       "descriptionEn": "minis-news/description.en.md",
       "descriptionRu": "minis-news/description.ru.md",
-      "tagline_en": "Magazine-style RSS/Atom reader with full-text extraction and AI translation",
-      "tagline_ru": "Журнальный RSS/Atom-ридер с полным текстом, очисткой и ИИ-переводом",
-      "shortDescription_en": "Clean, Flipboard-inspired offline RSS & Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor & ad stripper, AI translation, FTS4 full-text search, OPML sync, and fullscreen reading.",
-      "shortDescription_ru": "Чистый оффлайн RSS/Atom-ридер в стиле Flipboard на Jetpack Compose: журнальная сетка, встроенный экстрактор полного текста и чистка от рекламы, ИИ-перевод, полнотекстовый поиск FTS4, OPML и полноэкранный режим.",
+      "tagline_en": "Magazine-style RSS/Atom reader with full-text extraction, AI translation and tracked news topics",
+      "tagline_ru": "Журнальный RSS/Atom-ридер с полным текстом, ИИ-переводом и отслеживанием сюжетов",
+      "shortDescription_en": "Clean, Flipboard-inspired offline RSS & Atom reader built with Jetpack Compose: magazine and card layouts, built-in full-text extractor & ad stripper, AI translation, tracked news topics with a living chronicle, FTS4 full-text search, OPML sync, and fullscreen reading.",
+      "shortDescription_ru": "Чистый оффлайн RSS/Atom-ридер в стиле Flipboard на Jetpack Compose: журнальная сетка, встроенный экстрактор полного текста и чистка от рекламы, ИИ-перевод, отслеживаемые новостные сюжеты с живой хроникой, полнотекстовый поиск FTS4, OPML и полноэкранный режим.",
       "screenshots": [
         {
           "file": "minis-news/screenshots/01-journal.png",
@@ -206,10 +206,10 @@
       "meta": "sysline/meta.json",
       "descriptionEn": "sysline/description.en.md",
       "descriptionRu": "sysline/description.ru.md",
-      "tagline_en": "Tiny zero-permission home-screen widget with live RAM, CPU, battery & storage stats",
-      "tagline_ru": "Миниатюрный виджет живых системных показателей без единого разрешения",
-      "shortDescription_en": "Ultra-lightweight (~1.7 MB) home-screen widget and live System Info dashboard displaying RAM, storage, CPU load/frequency, battery, uptime, alarm, and traffic — with zero permissions, zero internet access, and Minis Launcher font & theme sync.",
-      "shortDescription_ru": "Сверхлёгкий (~1,7 МБ) виджет рабочего стола и окно System Info: RAM, память, CPU, батарея, аптайм, трафик и будильник — без разрешений, без доступа в интернет и с автосинхронизацией шрифта и темы с Minis Launcher.",
+      "tagline_en": "Tiny home-screen widget with live RAM, CPU, battery & storage stats — plus smart auto-brightness",
+      "tagline_ru": "Миниатюрный виджет живых системных показателей и умная автояркость",
+      "shortDescription_en": "Ultra-lightweight (~1.7 MB) home-screen widget and live System Info dashboard displaying RAM, storage, CPU load/frequency, battery, uptime, alarm, and traffic — with zero permissions, zero internet access, and Minis Launcher font & theme sync. Plus an optional smart auto-brightness curve.",
+      "shortDescription_ru": "Сверхлёгкий (~1,7 МБ) виджет рабочего стола и окно System Info: RAM, память, CPU, батарея, аптайм, трафик и будильник — без разрешений, без доступа в интернет и с автосинхронизацией шрифта и темы с Minis Launcher. Плюс опциональная умная автояркость по своей кривой.",
       "screenshots": [
         {
           "file": "sysline/screenshots/01-widget-home.png",

@@ -12,7 +12,7 @@ Fast, zero-bloat Android weather app powered by Open-Meteo and Environment Canad
 
 Minis Weather delivers detailed, accurate weather forecasting with a crisp, unified Minis App Suite interface and zero ads or accounts. Built directly on the Android SDK without heavy third-party frameworks, it opens instantaneously and stays light on battery and storage (~2.7 MB).
 
-Worldwide forecasts come from Open-Meteo, while Canadian locations automatically gain official Environment and Climate Change Canada (ECCC) weather alerts, citypage station forecasts, AQHI air quality, and animated GeoMet WMS radar with 1-hour precipitation extrapolation, wind, gusts, lightning density, and alert polygons. Includes configurable outdoor/roofing work windows based on gust and rain thresholds.
+Worldwide forecasts come from Open-Meteo, while Canadian locations automatically gain official Environment and Climate Change Canada (ECCC) weather alerts, citypage station forecasts, AQHI air quality, and animated GeoMet WMS radar with 1-hour precipitation extrapolation, wind, gusts, lightning density, and alert polygons. Includes configurable Outside Work windows with gust and precipitation thresholds, lower and upper temperature and feels-like limits, custom work hours, and a plain-language reason for the current status.
 
 ## Key Features
 
@@ -20,7 +20,7 @@ Worldwide forecasts come from Open-Meteo, while Canadian locations automatically
 - Visual gauges: solar arc (sunrise/sunset), moon phase, circular barometer with trend, UV/AQHI spectrum bars, and wind compass
 - Live ECCC GeoMet WMS radar & map layers (rain/snow radar with 1h forecast extrapolation, wind, gusts, precip, lightning, alerts) + tap-to-inspect point values
 - Official Environment Canada (ECCC) weather alert banners with full details and nearest station bulletins alongside worldwide Open-Meteo coverage
-- Configurable Outside Work Windows (gust & precipitation probability thresholds) plus upcoming rain notifications
+- Configurable Outside Work Windows: gust and precipitation probability limits, min/max temperature and feels-like thresholds, custom work hours, and an explanation of what blocks work right now; plus upcoming rain notifications
 - SysLine-style customizable home-screen widget with live preview, scalable Manila-style condition icons, Canadian metric / US imperial units, and automatic Minis Launcher theme sync
 
 ## Download & Links
@@ -36,7 +36,7 @@ Worldwide forecasts come from Open-Meteo, while Canadian locations automatically
 ## Technical Details
 
 - **Package ID:** `com.minis.weather`
-- **Latest Version:** `1.0.28` (versionCode `29`)
+- **Latest Version:** `1.0.30` (versionCode `31`)
 - **Minimum Android:** Android 8.0+ (API 26)
 - **License:** `GPL-3.0-only` (100% FOSS, no ads, no trackers)
 - **Categories:** Weather, Navigation
