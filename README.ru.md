@@ -43,6 +43,7 @@ Repo signing key (SHA-256):
 | `com.minis.weather` | **Minis Weather** — открытая погода: интерактивные графики на 10 дней, радар, предупреждения ECCC (GPL-3.0) | 1.0.30 (31) | [agaruppa/minis-weather](https://github.com/agaruppa/minis-weather) |
 | `io.github.agaruppa.minisnews` | **Minis News** — журнальный RSS/Atom-ридер с переводом и полноэкранным режимом (GPL-3.0) | 0.1.9 (10) | [agaruppa/minisnews](https://github.com/agaruppa/minisnews) |
 | `com.tachibana.downloader` | **Minis Downloader (DM)** — свободный менеджер загрузок с удалённым управлением ИИ-агентами через MCP (GPL-3.0) | 2.2 (19) | [agaruppa/minis-downloader](https://github.com/agaruppa/minis-downloader) |
+| `io.github.agaruppa.minisagent` | **Minis Agent** — открытый Android-клиент и пульт управления агентом Minis AI / Hermes (GPL-3.0) | 0.9.1 (31) | [agaruppa/minis-agent](https://github.com/agaruppa/minis-agent) |
 
 Страницы приложений в этом репозитории: <https://agaruppa.github.io/fdroid/repo/> — клиент видит
 тот же индекс и предлагает к установке самый новый `versionCode`.
