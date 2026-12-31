@@ -37,12 +37,15 @@ Repo signing key (SHA-256):
 
 | Пакет | Приложение | Актуальная версия | Исходники |
 |---|---|---|---|
-| `io.github.agaruppa.minislauncher` | **Minis Launcher** — минималистичный быстрый лаунчер для Android (GPL-3.0) | 1.0.34 (35) | [agaruppa/minis-launcher](https://github.com/agaruppa/minis-launcher) |
+| `io.github.agaruppa.minislauncher` | **Minis Launcher** — минималистичный быстрый лаунчер для Android (GPL-3.0) | 1.0.36 (37) | [agaruppa/minis-launcher](https://github.com/agaruppa/minis-launcher) |
 | `com.agaruppa.mynews` | **My News** — RSS-читалка в журнальном стиле (GPL-3.0) | 0.5.58 (66) | [agaruppa/mynews](https://github.com/agaruppa/mynews) |
-| `com.minis.sysline` | **SysLine** — виджет на главный экран с живыми системными числами (GPL-3.0) | 4.7 (11) | [agaruppa/sysline](https://github.com/agaruppa/sysline) |
+| `com.minis.sysline` | **SysLine** — виджет на главный экран с живыми системными числами (GPL-3.0) | 4.8 (12) | [agaruppa/sysline](https://github.com/agaruppa/sysline) |
 | `com.minis.weather` | **Minis Weather** — открытая погода: интерактивные графики на 10 дней, радар, предупреждения ECCC (GPL-3.0) | 1.0.30 (31) | [agaruppa/minis-weather](https://github.com/agaruppa/minis-weather) |
-| `io.github.agaruppa.minisnews` | **Minis News** — журнальный RSS/Atom-ридер с переводом и полноэкранным режимом (GPL-3.0) | 0.1.9 (10) | [agaruppa/minisnews](https://github.com/agaruppa/minisnews) |
-| `com.tachibana.downloader` | **Minis Downloader (DM)** — свободный менеджер загрузок с удалённым управлением ИИ-агентами через MCP (GPL-3.0) | 2.2 (19) | [agaruppa/minis-downloader](https://github.com/agaruppa/minis-downloader) |
+| `io.github.agaruppa.minisnews` | **Minis News** — журнальный RSS/Atom-ридер с переводом и полноэкранным режимом (GPL-3.0) | 0.1.12 (13) | [agaruppa/minisnews](https://github.com/agaruppa/minisnews) |
+| `com.tachibana.downloader` | **Minis Downloader (DM)** — свободный менеджер загрузок с удалённым управлением ИИ-агентами через MCP (GPL-3.0) | 2.2.3 (22) | [agaruppa/minis-downloader](https://github.com/agaruppa/minis-downloader) |
+| `io.github.agaruppa.miniswiki` | **Minis Wiki** — офлайн-поиск и чтение ZIM-библиотеки Kiwix с ONNX-переводом (GPL-3.0) | 0.2.2 (5) | [agaruppa/minis-wiki](https://github.com/agaruppa/minis-wiki) |
+| `io.github.agaruppa.miniscrm` | **Minis CRM** — офлайн SQLite-CRM с MCP-сервером и доской диспетчеризации Google Sheets (GPL-3.0) | 0.1.6 (7) | [agaruppa/minis-crm](https://github.com/agaruppa/minis-crm) |
+| `io.github.agaruppa.minissync` | **Minis Sync** — синхронизация rclone (Google Drive, SFTP, WebDAV) с MCP-сервером для ИИ Minis (GPL-3.0) | 0.1.1 (2) | [agaruppa/minis-sync](https://github.com/agaruppa/minis-sync) |
 
 Страницы приложений в этом репозитории: <https://agaruppa.github.io/fdroid/repo/> — клиент видит
 тот же индекс и предлагает к установке самый новый `versionCode`.
