@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en" data-lang="en" data-theme="dark"
       data-title-en="Minis Photo — Gallery and full-featured photo editor — crop, draw, annotate, blur, no network · Minis App Suite" data-title-ru="Minis Photo — Галерея и полноценный фоторедактор — кроп, рисование, пометки, блюр, без сети · Minis App Suite"
-      data-desc-en="Fast Android gallery with a built-in editor: crop, rotate, freehand pen, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0." data-desc-ru="Быстрая Android-галерея со встроенным редактором: кроп, поворот, перо, стрелки, линии, прямоугольник и овал, текст, блюр и пикселизация, undo/redo, синхронизация темы с Minis Launcher и 14 языков. Без разрешения INTERNET, рекламы и трекеров; Apache-2.0.">
+      data-desc-en="Fast Android gallery with a built-in editor: crop, rotate, freehand pen, eraser, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, folder move/copy/rename, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0." data-desc-ru="Быстрая Android-галерея со встроенным редактором: кроп, поворот, перо, ластик, стрелки, линии, прямоугольник и овал, текст, блюр и пикселизация, undo/redo, перемещение/копирование/переименование папок, синхронизация темы с Minis Launcher и 14 языков. Без разрешения INTERNET, рекламы и трекеров; Apache-2.0.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <title>Minis Photo — Gallery and full-featured photo editor — crop, draw, annotate, blur, no network · Minis App Suite</title>
-<meta name="description" content="Fast Android gallery with a built-in editor: crop, rotate, freehand pen, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.">
+<meta name="description" content="Fast Android gallery with a built-in editor: crop, rotate, freehand pen, eraser, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, folder move/copy/rename, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Minis Photo — Gallery and full-featured photo editor — crop, draw, annotate, blur, no network · Minis App Suite">
-<meta property="og:description" content="Fast Android gallery with a built-in editor: crop, rotate, freehand pen, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.">
+<meta property="og:description" content="Fast Android gallery with a built-in editor: crop, rotate, freehand pen, eraser, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, folder move/copy/rename, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.">
 <link rel="preload" href="../fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/png" href="../assets/icons/minis-photo.png">
@@ -68,17 +68,19 @@
 </div>
 <div class="prose" lang="en" data-lang-block="en">
 <h4>Overview</h4>
-<p>Browse local photos and videos in a clean grid, open any image and edit it right there — no round-trips through other apps. The editor covers everyday tasks: crop and straighten, rotate and flip, freehand pen, arrows, lines, rectangles and ovals, text labels, plus blur and pixelation to censor sensitive details. Every step is reversible with undo/redo.</p>
+<p>Browse local photos and videos in a clean grid, open any image and edit it right there — no round-trips through other apps. The editor covers everyday tasks: crop and straighten, rotate and flip, freehand pen, arrows, lines, rectangles and ovals, text labels, plus blur and pixelation to censor sensitive details. An eraser removes parts of a stroke without discarding the whole shape, text labels stay centered in their backing, and every step is reversible with undo/redo.</p>
+<p>Folders are first-class too: move, copy and rename them right from the folder browser, and rename from the selection menu. The folder filter narrows the Photos grid only, so other sections keep the full folder list.</p>
 <p>The interface follows the Minis Suite style: the palette is read from Minis Launcher so the app matches the rest of the suite, with a built-in fallback (#141318 background / #D0BCFF accent). It is localized into 14 languages, ships its own maple-leaf icon, and is built directly on the Android SDK without heavy third-party frameworks. No ads, no telemetry, no accounts, no network permission.</p>
 <h4>Key Features</h4>
-<ul><li>Fast local gallery: photo grid, full-screen viewer, pinch-to-zoom</li><li>Editor: crop, rotate, flip, freehand pen, arrows, lines, rectangle, oval, text</li><li>Privacy tools: blur and pixelation (censor) for faces, addresses, documents</li><li>Undo / redo history, Minis Launcher theme sync, 14 locales, Apache-2.0 license</li></ul>
+<ul><li>Fast local gallery: photo grid, full-screen viewer, pinch-to-zoom; the folder filter applies to the Photos grid only</li><li>Folder browser: move, copy and rename folders; "Rename" in the selection menu</li><li>Editor: crop, rotate, flip, freehand pen, eraser (partial erase), arrows, lines, rectangle, oval, text</li><li>Privacy tools: blur and pixelation (censor) for faces, addresses, documents</li><li>Undo / redo history, Minis Launcher theme sync, 14 locales, Apache-2.0 license</li></ul>
 </div>
 <div class="prose" lang="ru" data-lang-block="ru" hidden>
 <h4>Обзор</h4>
-<p>Просмотр локальных фото и видео в аккуратной сетке: откройте снимок и правьте его прямо на месте, без пересылки в другие приложения. В редакторе есть всё для повседневных задач: кроп и выравнивание, поворот и отражение, перо, стрелки, линии, прямоугольник и овал, текст, а также блюр и пикселизация, чтобы скрыть чувствительные детали. Любой шаг отменяется — работает undo/redo.</p>
+<p>Просмотр локальных фото и видео в аккуратной сетке: откройте снимок и правьте его прямо на месте, без пересылки в другие приложения. В редакторе есть всё для повседневных задач: кроп и выравнивание, поворот и отражение, перо, стрелки, линии, прямоугольник и овал, текст, а также блюр и пикселизация, чтобы скрыть чувствительные детали. Ластик стирает часть мазка, не убирая фигуру целиком, текст в подложке выравнивается по центру, а любой шаг отменяется — работает undo/redo.</p>
+<p>Папки тоже полноценные: их можно перемещать, копировать и переименовывать прямо в просмотре папок, а команда «Переименовать» есть и в меню выделения. Фильтр папок сужает только сетку Photos — в остальных разделах список папок остаётся полным.</p>
 <p>Интерфейс выдержан в стиле Minis Suite: палитра читается из Minis Launcher, поэтому приложение выглядит как остальные приложения коллекции; есть встроенный фолбэк (#141318 фон / #D0BCFF акцент). Локализация — 14 языков, своя иконка с кленовым листом, сборка прямо на Android SDK без тяжёлых сторонних фреймворков. Ни рекламы, ни телеметрии, ни аккаунтов, ни доступа в сеть.</p>
 <h4>Ключевые возможности</h4>
-<ul><li>Быстрая локальная галерея: сетка снимков, полноэкранный просмотр, масштабирование жестами</li><li>Редактор: кроп, поворот, отражение, перо, стрелки, линии, прямоугольник, овал, текст</li><li>Приватность: блюр и пикселизация (цензура) для лиц, адресов и документов</li><li>Отмена и повтор правок (undo/redo), тема Minis Launcher, 14 локалей, лицензия Apache-2.0</li></ul>
+<ul><li>Быстрая локальная галерея: сетка снимков, полноэкранный просмотр, масштабирование жестами; фильтр папок действует только на сетке Photos</li><li>Просмотр папок: перемещение, копирование и переименование папок; «Переименовать» в меню выделения</li><li>Редактор: кроп, поворот, отражение, перо, ластик (частичное стирание), стрелки, линии, прямоугольник, овал, текст</li><li>Приватность: блюр и пикселизация (цензура) для лиц, адресов и документов</li><li>Отмена и повтор правок (undo/redo), тема Minis Launcher, 14 локалей, лицензия Apache-2.0</li></ul>
 </div>
     <dl class="meta-strip">
       <div><dt><span data-en="Package" data-ru="Пакет">Package</span></dt><dd><code>io.github.agaruppa.minisphoto</code></dd></div>

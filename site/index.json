@@ -436,8 +436,8 @@
       "slug": "minis-photo",
       "name": "Minis Photo",
       "packageId": "io.github.agaruppa.minisphoto",
-      "version": "1.0.1",
-      "versionCode": 2,
+      "version": "1.0.2",
+      "versionCode": 3,
       "mcp": false,
       "license": "Apache-2.0",
       "categories": [
@@ -459,8 +459,8 @@
       "descriptionRu": "minis-photo/description.ru.md",
       "tagline_en": "Gallery and full-featured photo editor — crop, draw, annotate, blur, no network",
       "tagline_ru": "Галерея и полноценный фоторедактор — кроп, рисование, пометки, блюр, без сети",
-      "shortDescription_en": "Fast Android gallery with a built-in editor: crop, rotate, freehand pen, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.",
-      "shortDescription_ru": "Быстрая Android-галерея со встроенным редактором: кроп, поворот, перо, стрелки, линии, прямоугольник и овал, текст, блюр и пикселизация, undo/redo, синхронизация темы с Minis Launcher и 14 языков. Без разрешения INTERNET, рекламы и трекеров; Apache-2.0.",
+      "shortDescription_en": "Fast Android gallery with a built-in editor: crop, rotate, freehand pen, eraser, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, folder move/copy/rename, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.",
+      "shortDescription_ru": "Быстрая Android-галерея со встроенным редактором: кроп, поворот, перо, ластик, стрелки, линии, прямоугольник и овал, текст, блюр и пикселизация, undo/redo, перемещение/копирование/переименование папок, синхронизация темы с Minis Launcher и 14 языков. Без разрешения INTERNET, рекламы и трекеров; Apache-2.0.",
       "screenshots": []
     }
   ],
