@@ -45,7 +45,7 @@ Versions are taken from [`repo/index-v1.json`](https://agaruppa.github.io/fdroid
 | `io.github.agaruppa.miniswiki` | **Minis Wiki** — offline Kiwix ZIM search & reader with ONNX translation (GPL-3.0) | 0.2.2 (5) | [agaruppa/minis-wiki](https://github.com/agaruppa/minis-wiki) |
 | `io.github.agaruppa.miniscrm` | **Minis CRM** — offline SQLite CRM with MCP server & Google Sheets dispatch board (GPL-3.0) | 0.1.6 (7) | [agaruppa/minis-crm](https://github.com/agaruppa/minis-crm) |
 | `io.github.agaruppa.minissync` | **Minis Sync** — open-source rclone cloud sync (Google Drive, SFTP, WebDAV) with MCP server for Minis AI (GPL-3.0) | 0.1.1 (2) | [agaruppa/minis-sync](https://github.com/agaruppa/minis-sync) |
-| `io.github.agaruppa.minisphoto` | **Minis Photo** — gallery and photo editor in Minis style, fully offline (Apache-2.0) | 1.0.1 (2) | [agaruppa/minis-photo](https://github.com/agaruppa/minis-photo) |
+| `io.github.agaruppa.minisphoto` | **Minis Photo** — gallery and photo editor in Minis style, fully offline (Apache-2.0) | 1.0.2 (3) | [agaruppa/minis-photo](https://github.com/agaruppa/minis-photo) |
 
 Each app's own page in this repository: <https://agaruppa.github.io/fdroid/repo/> — the client
 shows the same index, with the newest `versionCode` offered for installation.
