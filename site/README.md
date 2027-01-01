@@ -15,7 +15,7 @@ Published structure (GitHub Pages, branch `gh-pages`):
 
 | file | role |
 |---|---|
-| `index.json` | catalogue data: suite header, the 8 apps, their links, versions, categories, screenshot list with captions (EN/RU) |
+| `index.json` | catalogue data: suite header, the 8 apps, their links, versions (reference only), categories, `mcp` flag, screenshot list with captions (EN/RU) |
 | `descriptions/<slug>.en.md`, `<slug>.ru.md` | full app descriptions (Markdown) |
 | `build.py` | generates `../index.html` and `../<slug>/index.html` from `index.json` + `descriptions/` (stdlib only) |
 | `make_assets.py` | builds `../assets/{icons,thumbs,screens}` from a content pack (needs Pillow) |
@@ -35,10 +35,24 @@ the first app by `order`); add that key to `site/index.json` to change it.
 
 ## Updating versions / adding an app
 
-1. Edit `site/index.json` (bump `version` / `versionCode`, add an app entry).
+Versions come from the repository index, not from `site/index.json`: `build.py`
+(`load_repo_versions()`) reads `../repo/index-v1.json` and takes the highest
+`versionCode` per `packageId`, then rewrites `version` / `versionCode` for every app.
+If the index file or a package is missing, the build fails with exit 2.
+
+The `version` / `versionCode` fields in `site/index.json` are kept for reference only:
+when they drift away from the repo index, `build.py` prints a `WARNING` on stderr and
+`python3 site/build.py --check` exits 1 (the pages are still generated from the index).
+
+1. Add an app entry to `site/index.json` (slug, name, packageId, links, tagline,
+   screenshots). No version bump needed — bump the repo (`fdroid update` + `publish.sh`)
+   and rebuild.
+   `"mcp": true` adds the **MCP** chip to the card and to the app page (with a legend
+   line) — for apps that ship a built-in local MCP server: currently `minis-downloader`,
+   `minis-wiki`, `minis-crm`, `minis-sync`. `false` or no key — no chip.
 2. Optional: add `descriptions/<slug>.en.md` and `.ru.md`.
 3. Optional: `python3 site/make_assets.py <content-pack-dir>` to refresh icons and screenshots.
-4. `python3 site/build.py` and commit.
+4. `python3 site/build.py`, then `python3 site/build.py --check` (must exit 0), and commit.
 
 `publish.sh` still runs `update_site_versions.py`, which rewrites the text of
 `<span class="ver-num" data-pkg="…">` — the same markup this generator emits, so

@@ -38,6 +38,9 @@ REPO_INDEX = os.path.join(ROOT, 'repo', 'index-v1.json')
 
 MCP_TIP_EN = 'Local MCP server'
 MCP_TIP_RU = 'Локальный MCP-сервер'
+# Same explanation for screen readers and touch devices (no hover): aria-label.
+MCP_ARIA_EN = 'MCP — built-in local MCP server'
+MCP_ARIA_RU = 'MCP — встроенный локальный MCP-сервер'
 
 # Sections of description.*.md that the site drops: the gallery and the link block are
 # rendered from index.json instead (and the gallery only lists approved screenshots).
@@ -117,10 +120,16 @@ def load_repo_versions():
 
 
 def mcp_badge(cls):
-    """Small 'MCP' chip marking an app that ships a built-in local MCP server."""
-    return ('<span class="%s" title="%s" data-title-en="%s" data-title-ru="%s"'
+    """Small 'MCP' chip marking an app that ships a built-in local MCP server.
+
+    The explanation is available both on hover (title) and without hover:
+    role="img" + aria-label, translated by the same data-* mechanism as the title.
+    """
+    return ('<span class="%s" role="img" aria-label="%s" data-aria-en="%s"'
+            ' data-aria-ru="%s" title="%s" data-title-en="%s" data-title-ru="%s"'
             ' data-en="MCP" data-ru="MCP">MCP</span>'
-            % (cls, attr(MCP_TIP_EN), attr(MCP_TIP_EN), attr(MCP_TIP_RU)))
+            % (cls, attr(MCP_ARIA_EN), attr(MCP_ARIA_EN), attr(MCP_ARIA_RU),
+               attr(MCP_TIP_EN), attr(MCP_TIP_EN), attr(MCP_TIP_RU)))
 
 
 # ----------------------------------------------------------------------- markdown
@@ -628,11 +637,19 @@ def build_app(data, app, apps):
              % (attr(app['packageId']), esc(app['version']), esc(app['versionCode']))]
     if app.get('mcp'):
         chips.append('<li class="chip-mcp" title="%s" data-title-en="%s" data-title-ru="%s"'
+                     ' aria-label="%s" data-aria-en="%s" data-aria-ru="%s"'
                      ' data-en="MCP" data-ru="MCP">MCP</li>'
-                     % (attr(MCP_TIP_EN), attr(MCP_TIP_EN), attr(MCP_TIP_RU)))
+                     % (attr(MCP_TIP_EN), attr(MCP_TIP_EN), attr(MCP_TIP_RU),
+                        attr(MCP_ARIA_EN), attr(MCP_ARIA_EN), attr(MCP_ARIA_RU)))
     chips += ['<li>%s</li>' % esc(c) for c in app.get('categories', [])]
     chips.append('<li>%s</li>' % esc(app['license']))
     B.append('    <ul class="chips">%s</ul>' % ''.join(chips))
+    if app.get('mcp'):
+        # Legend under the chips: the meaning of the chip must be readable without hover.
+        B.append('    <p class="legend mcp-legend">%s%s</p>'
+                 % (mcp_badge('mcp-badge'),
+                    bi(' — this app ships a built-in local MCP server for AI agents.',
+                       ' — у приложения есть встроенный локальный MCP-сервер для ИИ-агентов.')))
     B.append('    <div class="app-actions">')
     B.append('      <a class="btn btn-primary" href="%s" target="_blank" rel="noopener">%s</a>'
              % (attr(add_url), bi('Add to F-Droid', 'Добавить в F-Droid')))

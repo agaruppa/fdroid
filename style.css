@@ -664,6 +664,14 @@ html[data-theme="dark"] .icon-btn .sun { display: none; }
   color: var(--muted);
 }
 .section-head .legend .mcp-badge { margin-left: 0; vertical-align: 1px; }
+/* Same legend on the app page, right under the chip row */
+.mcp-legend {
+  margin: -12px 0 20px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.mcp-legend .mcp-badge { margin-left: 0; vertical-align: 1px; }
 
 .app-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
 
