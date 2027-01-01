@@ -37,6 +37,7 @@ html[data-theme="dark"] {
   --topbar-bg: rgba(10, 12, 17, 0.80);
   --accent-hi: #9184ff;
   --accent-border: rgba(124, 108, 255, 0.45);
+  --mcp-ink: #d6cfff;
 }
 
 html[data-theme="light"] {
@@ -64,6 +65,7 @@ html[data-theme="light"] {
   --topbar-bg: rgba(244, 245, 250, 0.84);
   --accent-hi: #6d5aff;
   --accent-border: rgba(91, 69, 240, 0.45);
+  --mcp-ink: #452fd0;
 }
 
 /* ------------------------------------------------------------------- reset */
@@ -634,6 +636,35 @@ html[data-theme="dark"] .icon-btn .sun { display: none; }
   color: var(--text-soft);
 }
 .chips li.chip-ver { color: var(--accent); border-color: var(--accent-border); }
+/* MCP chip: marks an app with a built-in local MCP server (card, app page, legend) */
+.mcp-badge,
+.chips li.chip-mcp {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--accent-border);
+  background: linear-gradient(135deg, var(--glow-a), var(--glow-b));
+  color: var(--mcp-ink);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  cursor: help;
+}
+.mcp-badge {
+  padding: 1px 7px;
+  font-size: 0.66rem;
+  line-height: 1.5;
+  margin-left: 2px;
+  vertical-align: baseline;
+}
+.chips li.chip-mcp { padding: 6px 12px; font-size: 0.78rem; }
+.section-head .legend {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.section-head .legend .mcp-badge { margin-left: 0; vertical-align: 1px; }
+
 .app-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
 
 /* gallery */

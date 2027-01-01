@@ -6,13 +6,20 @@ Outputs (all deterministic, stdlib only):
     <site-root>/index.html            — showcase landing page (hero + app tiles + install)
     <site-root>/<slug>/index.html     — one page per app (gallery, description, links)
 
+Versions (version/versionCode) are NOT taken from index.json: the single source of
+truth is the published F-Droid index at <site-root>/repo/index-v1.json (newest build
+per packageId).  index.json keeps the fields for reference only; --check warns when
+they drift away from the repository index.
+
 Usage:
     python3 site/build.py            # writes index.html and <slug>/index.html for every app
-    python3 site/build.py --check    # exit 1 if any generated page would change
+    python3 site/build.py --check    # exit 1 if any generated page would change, or if
+                                     # site/index.json versions differ from repo/index-v1.json
 
 Layout expected:
     <site-root>/site/index.json
     <site-root>/site/descriptions/<slug>.en.md, <slug>.ru.md
+    <site-root>/repo/index-v1.json      (source of truth for versions; required)
     <site-root>/style.css               (hand-written, not generated)
     <site-root>/assets/{icons,thumbs,screens}/...
     <site-root>/fonts/InterVariable.woff2
@@ -27,6 +34,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, 'site')
 OUT = os.path.join(ROOT, 'index.html')
+REPO_INDEX = os.path.join(ROOT, 'repo', 'index-v1.json')
+
+MCP_TIP_EN = 'Local MCP server'
+MCP_TIP_RU = 'Локальный MCP-сервер'
 
 # Sections of description.*.md that the site drops: the gallery and the link block are
 # rendered from index.json instead (and the gallery only lists approved screenshots).
@@ -69,6 +80,47 @@ def png_size(path):
         return None
     w, h = struct.unpack('>II', head[16:24])
     return w, h
+
+
+def die(message):
+    """Abort the build with a readable error instead of writing half a site."""
+    sys.stderr.write('build.py: error: %s\n' % message)
+    raise SystemExit(2)
+
+
+def load_repo_versions():
+    """{packageId: (versionName, versionCode)} from repo/index-v1.json (newest build).
+
+    The F-Droid repository index is the single source of truth for versions; the
+    showcase must never publish a version that is not in the repository.
+    """
+    rel = os.path.relpath(REPO_INDEX, ROOT)
+    if not os.path.isfile(REPO_INDEX):
+        die('repository index not found: %s (expected the published F-Droid index at '
+            '%s; run publish.sh or check out the gh-pages branch first)' % (REPO_INDEX, rel))
+    try:
+        with open(REPO_INDEX, encoding='utf-8') as fh:
+            index = json.load(fh)
+    except Exception as exc:  # noqa: BLE001
+        die('cannot parse %s: %s' % (rel, exc))
+    packages = index.get('packages') if isinstance(index, dict) else None
+    if not isinstance(packages, dict) or not packages:
+        die('%s has no "packages" map' % rel)
+    versions = {}
+    for package_id, builds in packages.items():
+        if not isinstance(builds, list) or not builds:
+            continue
+        best = max(builds, key=lambda b: b.get('versionCode') or 0)
+        versions[package_id] = (str(best.get('versionName', '?')),
+                                best.get('versionCode', '?'))
+    return versions
+
+
+def mcp_badge(cls):
+    """Small 'MCP' chip marking an app that ships a built-in local MCP server."""
+    return ('<span class="%s" title="%s" data-title-en="%s" data-title-ru="%s"'
+            ' data-en="MCP" data-ru="MCP">MCP</span>'
+            % (cls, attr(MCP_TIP_EN), attr(MCP_TIP_EN), attr(MCP_TIP_RU)))
 
 
 # ----------------------------------------------------------------------- markdown
@@ -385,8 +437,9 @@ def app_card(app, suite):
                  % (slug, attr(name), attr(app['name']), attr(app['name'])))
     parts.append('    <div class="card-title">')
     parts.append('      <h3>%s</h3>' % name)
-    parts.append('      <p><span class="ver-num" data-pkg="%s">%s (%s)</span></p>'
-                 % (attr(app['packageId']), esc(app['version']), esc(app['versionCode'])))
+    parts.append('      <p><span class="ver-num" data-pkg="%s">%s (%s)</span>%s</p>'
+                 % (attr(app['packageId']), esc(app['version']), esc(app['versionCode']),
+                    (' ' + mcp_badge('mcp-badge')) if app.get('mcp') else ''))
     parts.append('    </div>')
     parts.append('  </div>')
     parts.append('  <p class="card-tagline">%s</p>'
@@ -475,6 +528,10 @@ def build_index(data):
     B.append('      <h2>%s</h2>' % bi('Apps in the suite', 'Приложения в наборе'))
     B.append('      <p>%s</p>' % bi(esc(suite['en']['description']),
                                       esc(suite['ru']['description'])))
+    B.append('      <p class="legend">%s%s</p>'
+             % (mcp_badge('mcp-badge'),
+                bi(' — this app ships a built-in local MCP server for AI agents.',
+                   ' — у приложения есть встроенный локальный MCP-сервер для ИИ-агентов.')))
     B.append('    </div>')
     B.append('    <div class="grid">')
     for a in apps:
@@ -569,6 +626,10 @@ def build_app(data, app, apps):
     B.append('    </div>')
     chips = ['<li class="chip-ver"><span class="ver-num" data-pkg="%s">%s (%s)</span></li>'
              % (attr(app['packageId']), esc(app['version']), esc(app['versionCode']))]
+    if app.get('mcp'):
+        chips.append('<li class="chip-mcp" title="%s" data-title-en="%s" data-title-ru="%s"'
+                     ' data-en="MCP" data-ru="MCP">MCP</li>'
+                     % (attr(MCP_TIP_EN), attr(MCP_TIP_EN), attr(MCP_TIP_RU)))
     chips += ['<li>%s</li>' % esc(c) for c in app.get('categories', [])]
     chips.append('<li>%s</li>' % esc(app['license']))
     B.append('    <ul class="chips">%s</ul>' % ''.join(chips))
@@ -906,9 +967,33 @@ def render_all(data):
     return pages
 
 
+def apply_repo_versions(data):
+    """Overwrite every app's version/versionCode with the repo index values.
+
+    Returns a list of human-readable drift notes (index.json vs repo/index-v1.json).
+    """
+    repo = load_repo_versions()
+    drift = []
+    for app in data['apps']:
+        pkg = app['packageId']
+        if pkg not in repo:
+            die('package %s (%s) is not present in %s — the showcase cannot show a '
+                'version that the repository does not publish'
+                % (pkg, app['slug'], os.path.relpath(REPO_INDEX, ROOT)))
+        version, code = repo[pkg]
+        if str(app.get('version')) != version or app.get('versionCode') != code:
+            drift.append('%s (%s): site/index.json says %s (%s), repo/index-v1.json has %s (%s)'
+                         % (app['slug'], pkg, app.get('version'), app.get('versionCode'),
+                            version, code))
+        app['version'] = version
+        app['versionCode'] = code
+    return drift
+
+
 def main():
     with open(os.path.join(SITE, 'index.json'), encoding='utf-8') as fh:
         data = json.load(fh)
+    drift = apply_repo_versions(data)
     pages = render_all(data)
     if '--check' in sys.argv:
         bad = 0
@@ -923,10 +1008,19 @@ def main():
             if old != page:
                 print('%s DIFFERS from the generated output' % rel)
                 bad += 1
+        if drift:
+            print('WARNING: site/index.json is out of sync with repo/index-v1.json '
+                  '(pages are built from the repository index anyway):')
+            for line in drift:
+                print('  ' + line)
+            bad += 1
         if bad:
             return 1
-        print('%d pages up to date' % len(pages))
+        print('%d pages up to date, versions match repo/index-v1.json' % len(pages))
         return 0
+    for line in drift:
+        sys.stderr.write('build.py: warning: %s (page uses the repository index value)\n'
+                         % line)
     for rel, page in sorted(pages.items()):
         path = os.path.join(ROOT, rel)
         os.makedirs(os.path.dirname(path) or ROOT, exist_ok=True)
