@@ -46,6 +46,7 @@ Repo signing key (SHA-256):
 | `io.github.agaruppa.miniswiki` | **Minis Wiki** — офлайн-поиск и чтение ZIM-библиотеки Kiwix с ONNX-переводом (GPL-3.0) | 0.2.2 (5) | [agaruppa/minis-wiki](https://github.com/agaruppa/minis-wiki) |
 | `io.github.agaruppa.miniscrm` | **Minis CRM** — офлайн SQLite-CRM с MCP-сервером и доской диспетчеризации Google Sheets (GPL-3.0) | 0.1.6 (7) | [agaruppa/minis-crm](https://github.com/agaruppa/minis-crm) |
 | `io.github.agaruppa.minissync` | **Minis Sync** — синхронизация rclone (Google Drive, SFTP, WebDAV) с MCP-сервером для ИИ Minis (GPL-3.0) | 0.1.1 (2) | [agaruppa/minis-sync](https://github.com/agaruppa/minis-sync) |
+| `io.github.agaruppa.minisphoto` | **Minis Photo** — галерея и редактор фото в стиле Minis, полностью офлайн (Apache-2.0) | 1.0.0 (1) | [agaruppa/minis-photo](https://github.com/agaruppa/minis-photo) |
 
 Страницы приложений в этом репозитории: <https://agaruppa.github.io/fdroid/repo/> — клиент видит
 тот же индекс и предлагает к установке самый новый `versionCode`.
