@@ -6,7 +6,7 @@ Published structure (GitHub Pages, branch `gh-pages`):
 
 | path | role |
 |---|---|
-| `index.html` | showcase landing page: hero, 8 app tiles, “How to install” |
+| `index.html` | showcase landing page: hero, 9 app tiles, “How to install” |
 | `<slug>/index.html` | one page per app: gallery, description, links, other apps |
 | `style.css` | shared stylesheet (dark theme by default, light on toggle) |
 | `fonts/` | self-hosted Inter (woff2, OFL — see `fonts/Inter-LICENSE.txt`) |
@@ -15,7 +15,7 @@ Published structure (GitHub Pages, branch `gh-pages`):
 
 | file | role |
 |---|---|
-| `index.json` | catalogue data: suite header, the 8 apps, their links, versions (reference only), categories, `mcp` flag, screenshot list with captions (EN/RU) |
+| `index.json` | catalogue data: suite header, the 9 apps, their links, versions (reference only), categories, `mcp` flag, screenshot list with captions (EN/RU) |
 | `descriptions/<slug>.en.md`, `<slug>.ru.md` | full app descriptions (Markdown) |
 | `build.py` | generates `../index.html` and `../<slug>/index.html` from `index.json` + `descriptions/` (stdlib only) |
 | `make_assets.py` | builds `../assets/{icons,thumbs,screens}` from a content pack (needs Pillow) |

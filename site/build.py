@@ -51,6 +51,14 @@ DROP_SECTIONS = {
 LEDE_SECTIONS = {'summary', 'краткое описание'}
 
 LICENSE_URL = 'https://www.gnu.org/licenses/gpl-3.0.html'
+LICENSE_URLS = {
+    'Apache-2.0': 'https://www.apache.org/licenses/LICENSE-2.0',
+    'MIT': 'https://opensource.org/licenses/MIT',
+}
+
+def license_url(license_id):
+    """Canonical license text URL for the license named in the catalogue."""
+    return LICENSE_URLS.get(str(license_id), LICENSE_URL)
 
 
 # --------------------------------------------------------------------------- helpers
@@ -714,7 +722,8 @@ def build_app(data, app, apps):
              % (bi('Version', 'Версия'), attr(app['packageId']),
                 esc(app['version']), esc(app['versionCode'])))
     B.append('      <div><dt>%s</dt><dd><a href="%s" target="_blank" rel="noopener">%s</a></dd></div>'
-             % (bi('License', 'Лицензия'), LICENSE_URL, esc(app['license'])))
+             % (bi('License', 'Лицензия'), license_url(app['license']),
+                esc(app['license'])))
     B.append('      <div><dt>%s</dt><dd><a href="%s" target="_blank" rel="noopener">%s</a></dd></div>'
              % (bi('Source', 'Исходники'), attr(links['github']), esc(links['github'])))
     B.append('    </dl>')

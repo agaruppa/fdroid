@@ -430,6 +430,38 @@
           "caption_ru": "Единый центр настроек Minis: оформление, расписание rclone, MCP-сервер, биометрия и обновления"
         }
       ]
+    },
+    {
+      "order": 9,
+      "slug": "minis-photo",
+      "name": "Minis Photo",
+      "packageId": "io.github.agaruppa.minisphoto",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "mcp": false,
+      "license": "Apache-2.0",
+      "categories": [
+        "Multimedia",
+        "Photography"
+      ],
+      "links": {
+        "github": "https://github.com/agaruppa/minis-photo",
+        "releases": "https://github.com/agaruppa/minis-photo/releases/latest",
+        "issues": "https://github.com/agaruppa/minis-photo/issues",
+        "fdroidRepo": "https://agaruppa.github.io/fdroid/repo",
+        "fdroidLanding": "https://agaruppa.github.io/fdroid/",
+        "fdroidAppPage": "https://agaruppa.github.io/fdroid/#minis-photo",
+        "obtainium": "https://github.com/agaruppa/minis-photo"
+      },
+      "icon": "minis-photo/icon.png",
+      "meta": "minis-photo/meta.json",
+      "descriptionEn": "minis-photo/description.en.md",
+      "descriptionRu": "minis-photo/description.ru.md",
+      "tagline_en": "Gallery and full-featured photo editor — crop, draw, annotate, blur, no network",
+      "tagline_ru": "Галерея и полноценный фоторедактор — кроп, рисование, пометки, блюр, без сети",
+      "shortDescription_en": "Fast Android gallery with a built-in editor: crop, rotate, freehand pen, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.",
+      "shortDescription_ru": "Быстрая Android-галерея со встроенным редактором: кроп, поворот, перо, стрелки, линии, прямоугольник и овал, текст, блюр и пикселизация, undo/redo, синхронизация темы с Minis Launcher и 14 языков. Без разрешения INTERNET, рекламы и трекеров; Apache-2.0.",
+      "screenshots": []
     }
   ],
   "site": {
@@ -441,8 +473,8 @@
       "ru": "Minis App Suite — бесплатные приватные Android-приложения с открытым кодом"
     },
     "description": {
-      "en": "Minis App Suite: eight free GPL-3.0 Android apps by agaruppa — launcher, weather, news, wiki, CRM, sync, download manager and system widget. No ads, no trackers. Install from the personal F-Droid repository.",
-      "ru": "Minis App Suite: восемь бесплатных Android-приложений под GPL-3.0 от agaruppa — лаунчер, погода, новости, вики, CRM, синхронизация, менеджер загрузок и системный виджет. Без рекламы и слежки. Установка из личного F-Droid репозитория."
+      "en": "Minis App Suite: nine free open-source Android apps by agaruppa — launcher, weather, news, wiki, CRM, sync, download manager, system widget and photo gallery/editor. No ads, no trackers. Install from the personal F-Droid repository.",
+      "ru": "Minis App Suite: девять бесплатных Android-приложений с открытым кодом от agaruppa — лаунчер, погода, новости, вики, CRM, синхронизация, менеджер загрузок, системный виджет и галерея с фоторедактором. Без рекламы и слежки. Установка из личного F-Droid репозитория."
     }
   }
 }
