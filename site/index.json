@@ -78,8 +78,8 @@
       "slug": "minis-weather",
       "name": "Minis Weather",
       "packageId": "com.minis.weather",
-      "version": "1.0.30",
-      "versionCode": 31,
+      "version": "1.0.33",
+      "versionCode": 34,
       "mcp": false,
       "license": "GPL-3.0-only",
       "categories": [
@@ -436,8 +436,8 @@
       "slug": "minis-photo",
       "name": "Minis Photo",
       "packageId": "io.github.agaruppa.minisphoto",
-      "version": "1.0.2",
-      "versionCode": 3,
+      "version": "1.0.5",
+      "versionCode": 6,
       "mcp": false,
       "license": "Apache-2.0",
       "categories": [
@@ -457,11 +457,37 @@
       "meta": "minis-photo/meta.json",
       "descriptionEn": "minis-photo/description.en.md",
       "descriptionRu": "minis-photo/description.ru.md",
-      "tagline_en": "Gallery and full-featured photo editor — crop, draw, annotate, blur, no network",
-      "tagline_ru": "Галерея и полноценный фоторедактор — кроп, рисование, пометки, блюр, без сети",
-      "shortDescription_en": "Fast Android gallery with a built-in editor: crop, rotate, freehand pen, eraser, arrows, lines, rectangles and ovals, text labels, blur and pixelation, undo/redo, folder move/copy/rename, Minis Launcher theme sync and 14 languages. No INTERNET permission, no ads, no trackers; Apache-2.0.",
-      "shortDescription_ru": "Быстрая Android-галерея со встроенным редактором: кроп, поворот, перо, ластик, стрелки, линии, прямоугольник и овал, текст, блюр и пикселизация, undo/redo, перемещение/копирование/переименование папок, синхронизация темы с Minis Launcher и 14 языков. Без разрешения INTERNET, рекламы и трекеров; Apache-2.0.",
-      "screenshots": []
+      "tagline_en": "Open-source gallery with a built-in annotation editor, private vault and zero network access",
+      "tagline_ru": "Галерея с открытым кодом: встроенный редактор аннотаций, личный сейф и полное отсутствие сетевых разрешений",
+      "shortDescription_en": "Fast, private Android gallery: photo and video grid, albums and folder browser, batch selection, a full annotation editor (crop, rotate, pen, arrows, shapes, text, blur, eraser, undo/redo), a PIN-protected vault, trash, duplicate finder, memories and a widget — no ads, no trackers, no INTERNET permission.",
+      "shortDescription_ru": "Быстрая и приватная галерея для Android: сетка фото и видео, альбомы и обозреватель папок, пакетное выделение, полноценный редактор аннотаций (кроп, поворот, перо, стрелки, фигуры, текст, блюр, ластик, отмена/повтор), сейф с PIN, корзина, поиск дубликатов, воспоминания и виджет — без рекламы, трекеров и разрешения INTERNET.",
+      "screenshots": [
+        {
+          "file": "minis-photo/screenshots/01-media.png",
+          "caption_en": "Media tab: date-grouped grid, search, folder filter and settings in the top bar; bottom navigation — Media, Albums, Favourites, Library",
+          "caption_ru": "Вкладка «Медиа»: сетка по датам, поиск, фильтр папок и настройки в верхней панели; внизу — Медиа, Альбомы, Избранное, Библиотека"
+        },
+        {
+          "file": "minis-photo/screenshots/02-albums.png",
+          "caption_en": "Albums with filter chips (All / Camera & system / Apps / Video) — the active chip is filled, not just outlined",
+          "caption_ru": "Альбомы с чипами-фильтрами «Все / Камера и система / Приложения / Видео»: активный чип залит, а не только обведён"
+        },
+        {
+          "file": "minis-photo/screenshots/03-library.png",
+          "caption_en": "Library tab: memories, duplicates, vault, trash, editor, formats, folders",
+          "caption_ru": "Вкладка «Библиотека»: воспоминания, дубликаты, личное, корзина, редактор, форматы, папки"
+        },
+        {
+          "file": "minis-photo/screenshots/04-settings.png",
+          "caption_en": "Two-level settings in the Minis App Suite style (Minis Photo 1.0.5, Apache-2.0)",
+          "caption_ru": "Двухуровневые настройки в стиле Minis App Suite (Minis Photo 1.0.5, Apache-2.0)"
+        },
+        {
+          "file": "minis-photo/screenshots/05-language.png",
+          "caption_en": "App language picker: system default plus 14 languages",
+          "caption_ru": "Выбор языка: системный по умолчанию и 14 языков"
+        }
+      ]
     }
   ],
   "site": {
